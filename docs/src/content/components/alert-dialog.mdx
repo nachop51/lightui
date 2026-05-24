@@ -1,0 +1,75 @@
+---
+name: Alert Dialog
+description: A modal for destructive or critical confirmations. Stricter focus trap than Dialog, no click-outside dismiss.
+group: overlays
+subpath: lightui/alert-dialog
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/alert-dialog/default.tsx'
+import DefaultSrc from '../../examples/alert-dialog/default.tsx?raw'
+
+AlertDialog wraps the separate `@radix-ui/react-alert-dialog` primitive (not
+regular Dialog). The focus trap is stricter — clicks outside don't dismiss —
+and the type signature enforces explicit `Action` + `Cancel` children.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import {
+  AlertDialog, AlertDialogTrigger, AlertDialogContent,
+  AlertDialogHeader, AlertDialogTitle, AlertDialogDescription,
+  AlertDialogFooter, AlertDialogAction, AlertDialogCancel,
+} from 'lightui/alert-dialog'
+
+<AlertDialog>
+  <AlertDialogTrigger>...</AlertDialogTrigger>
+  <AlertDialogContent>
+    <AlertDialogHeader>
+      <AlertDialogTitle>...</AlertDialogTitle>
+      <AlertDialogDescription>...</AlertDialogDescription>
+    </AlertDialogHeader>
+    <AlertDialogFooter>
+      <AlertDialogCancel>...</AlertDialogCancel>
+      <AlertDialogAction>...</AlertDialogAction>
+    </AlertDialogFooter>
+  </AlertDialogContent>
+</AlertDialog>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="alert-dialog/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## Tones
+
+Pass `tone="destructive"` to `AlertDialogContent` to tint the icon and accent
+red — for genuinely destructive actions.
+
+## API
+
+### AlertDialog (Root)
+
+Re-export of Radix `AlertDialog.Root` — supports `open`, `defaultOpen`,
+`onOpenChange`.
+
+### AlertDialogContent
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Max-width breakpoint.' },
+  { name: 'tone', type: '"default" | "destructive"', default: '"default"', description: 'Tints the icon-wrap slot red for destructive actions.' },
+  { name: 'icon', type: 'ReactNode', description: 'Decorative icon shown left of the title (tone-aware styling).' },
+  { name: 'classNames', type: '{ overlay?, content?, iconWrap?, header?, title?, description?, footer? }', description: 'Per-slot class overrides.' },
+]} />
+
+### AlertDialogAction / AlertDialogCancel
+
+Both wrap their Radix counterparts. Pair with `asChild` and a `<Button>` to
+get LightUI styling.

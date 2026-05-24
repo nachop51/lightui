@@ -1,0 +1,47 @@
+---
+name: Time Range Picker
+description: A range pair of TimeInputs with a shared popover for visual selection.
+group: date-time
+subpath: lightui/time-range-picker
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/time-range-picker/default.tsx'
+import DefaultSrc from '../../examples/time-range-picker/default.tsx?raw'
+
+A range version of TimePicker — start and end times in a single popover. Same
+`list` / `clock` variants and precision options as the single TimePicker.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { TimeRangePicker } from 'lightui/time-range-picker'
+
+<TimeRangePicker label="..." />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="time-range-picker/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'label', type: 'ReactNode', description: 'Visible label rendered above the field.' },
+  { name: 'value', type: '{ start: Time; end: Time } | null', description: 'Controlled range.' },
+  { name: 'defaultValue', type: '{ start: Time; end: Time } | null', description: 'Uncontrolled initial range.' },
+  { name: 'onChange', type: '(range) => void', description: 'Fires when either bound changes.' },
+  { name: 'variant', type: '"list" | "clock"', default: '"list"', description: 'Popover style.' },
+  { name: 'hourCycle', type: '12 | 24', description: '12h (AM/PM) or 24h clock.' },
+  { name: 'precision', type: '"hour" | "minute" | "second" | "ms"', default: '"minute"', description: 'Finest segment shown.' },
+  { name: 'msDigits', type: '1 | 2 | 3', default: '3', description: 'How many millisecond digits when `precision="ms"`.' },
+  { name: 'isInvalid', type: 'boolean', default: 'false', description: 'Error styling.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables both fields.' },
+]} />

@@ -1,0 +1,390 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "light ui" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - text: light
+        - generic [ref=e7]: ui
+      - navigation [ref=e8]:
+        - link "Docs" [ref=e9] [cursor=pointer]:
+          - /url: /docs/installation
+        - link "Components" [ref=e10] [cursor=pointer]:
+          - /url: /components
+      - generic [ref=e11]:
+        - button "Search components… ⌘ K" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - generic [ref=e17]: Search components…
+          - generic [ref=e19]:
+            - generic [ref=e20]: ⌘
+            - generic [ref=e21]: +
+            - generic [ref=e22]: K
+        - link "GitHub repository" [ref=e23] [cursor=pointer]:
+          - /url: https://github.com/nachop51/lightui
+          - img [ref=e24]
+        - button "Change theme" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+  - generic [ref=e29]:
+    - complementary [ref=e30]:
+      - navigation [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e36]: Getting Started
+          - list [ref=e37]:
+            - listitem [ref=e38]:
+              - link "Introduction" [ref=e39] [cursor=pointer]:
+                - /url: /
+                - text: Introduction
+            - listitem [ref=e41]:
+              - link "Installation" [ref=e42] [cursor=pointer]:
+                - /url: /docs/installation
+            - listitem [ref=e43]:
+              - link "Provider" [ref=e44] [cursor=pointer]:
+                - /url: /docs/provider
+            - listitem [ref=e45]:
+              - link "Theming" [ref=e46] [cursor=pointer]:
+                - /url: /docs/theming
+            - listitem [ref=e47]:
+              - link "Dark Mode" [ref=e48] [cursor=pointer]:
+                - /url: /docs/dark-mode
+        - generic [ref=e49]:
+          - generic [ref=e52]: Layout
+          - list [ref=e53]:
+            - listitem [ref=e54]:
+              - link "Card" [ref=e55] [cursor=pointer]:
+                - /url: /components/card
+            - listitem [ref=e56]:
+              - link "Separator" [ref=e57] [cursor=pointer]:
+                - /url: /components/separator
+            - listitem [ref=e58]:
+              - link "Skeleton" [ref=e59] [cursor=pointer]:
+                - /url: /components/skeleton
+        - generic [ref=e60]:
+          - generic [ref=e63]: Buttons
+          - list [ref=e64]:
+            - listitem [ref=e65]:
+              - link "Button" [ref=e66] [cursor=pointer]:
+                - /url: /components/button
+            - listitem [ref=e67]:
+              - link "Button Group" [ref=e68] [cursor=pointer]:
+                - /url: /components/button-group
+            - listitem [ref=e69]:
+              - link "Copy Button" [ref=e70] [cursor=pointer]:
+                - /url: /components/copy-button
+        - generic [ref=e71]:
+          - generic [ref=e74]: Forms
+          - list [ref=e75]:
+            - listitem [ref=e76]:
+              - link "Input" [ref=e77] [cursor=pointer]:
+                - /url: /components/input
+            - listitem [ref=e78]:
+              - link "Textarea" [ref=e79] [cursor=pointer]:
+                - /url: /components/textarea
+            - listitem [ref=e80]:
+              - link "Label" [ref=e81] [cursor=pointer]:
+                - /url: /components/label
+            - listitem [ref=e82]:
+              - link "Checkbox" [ref=e83] [cursor=pointer]:
+                - /url: /components/checkbox
+            - listitem [ref=e84]:
+              - link "Radio Group" [ref=e85] [cursor=pointer]:
+                - /url: /components/radio-group
+            - listitem [ref=e86]:
+              - link "Switch" [ref=e87] [cursor=pointer]:
+                - /url: /components/switch
+            - listitem [ref=e88]:
+              - link "Select" [ref=e89] [cursor=pointer]:
+                - /url: /components/select
+            - listitem [ref=e90]:
+              - link "Segmented Control" [ref=e91] [cursor=pointer]:
+                - /url: /components/segmented-control
+        - generic [ref=e92]:
+          - generic [ref=e95]: Date & Time
+          - list [ref=e96]:
+            - listitem [ref=e97]:
+              - link "Calendar" [ref=e98] [cursor=pointer]:
+                - /url: /components/calendar
+            - listitem [ref=e99]:
+              - link "Date Input" [ref=e100] [cursor=pointer]:
+                - /url: /components/date-input
+            - listitem [ref=e101]:
+              - link "Date Picker" [ref=e102] [cursor=pointer]:
+                - /url: /components/date-picker
+            - listitem [ref=e103]:
+              - link "Date Range Input" [ref=e104] [cursor=pointer]:
+                - /url: /components/date-range-input
+            - listitem [ref=e105]:
+              - link "Date Range Picker" [ref=e106] [cursor=pointer]:
+                - /url: /components/date-range-picker
+            - listitem [ref=e107]:
+              - link "Time Input" [ref=e108] [cursor=pointer]:
+                - /url: /components/time-input
+            - listitem [ref=e109]:
+              - link "Time Picker" [ref=e110] [cursor=pointer]:
+                - /url: /components/time-picker
+            - listitem [ref=e111]:
+              - link "Time Range Picker" [ref=e112] [cursor=pointer]:
+                - /url: /components/time-range-picker
+        - generic [ref=e113]:
+          - generic [ref=e116]: Overlays
+          - list [ref=e117]:
+            - listitem [ref=e118]:
+              - link "Dialog" [ref=e119] [cursor=pointer]:
+                - /url: /components/dialog
+            - listitem [ref=e120]:
+              - link "Alert Dialog" [ref=e121] [cursor=pointer]:
+                - /url: /components/alert-dialog
+            - listitem [ref=e122]:
+              - link "Sheet" [ref=e123] [cursor=pointer]:
+                - /url: /components/sheet
+            - listitem [ref=e124]:
+              - link "Drawer" [ref=e125] [cursor=pointer]:
+                - /url: /components/drawer
+            - listitem [ref=e126]:
+              - link "Popover" [ref=e127] [cursor=pointer]:
+                - /url: /components/popover
+            - listitem [ref=e128]:
+              - link "Tooltip" [ref=e129] [cursor=pointer]:
+                - /url: /components/tooltip
+            - listitem [ref=e130]:
+              - link "Dropdown Menu" [ref=e131] [cursor=pointer]:
+                - /url: /components/dropdown-menu
+            - listitem [ref=e132]:
+              - link "Command" [ref=e133] [cursor=pointer]:
+                - /url: /components/command
+        - generic [ref=e134]:
+          - generic [ref=e137]: Navigation
+          - list [ref=e138]:
+            - listitem [ref=e139]:
+              - link "Tabs" [ref=e140] [cursor=pointer]:
+                - /url: /components/tabs
+            - listitem [ref=e141]:
+              - link "Accordion" [ref=e142] [cursor=pointer]:
+                - /url: /components/accordion
+            - listitem [ref=e143]:
+              - link "Breadcrumb" [ref=e144] [cursor=pointer]:
+                - /url: /components/breadcrumb
+        - generic [ref=e145]:
+          - generic [ref=e148]: Feedback
+          - list [ref=e149]:
+            - listitem [ref=e150]:
+              - link "Alert" [ref=e151] [cursor=pointer]:
+                - /url: /components/alert
+            - listitem [ref=e152]:
+              - link "Badge" [ref=e153] [cursor=pointer]:
+                - /url: /components/badge
+            - listitem [ref=e154]:
+              - link "Kbd" [ref=e155] [cursor=pointer]:
+                - /url: /components/kbd
+            - listitem [ref=e156]:
+              - link "Progress" [ref=e157] [cursor=pointer]:
+                - /url: /components/progress
+            - listitem [ref=e158]:
+              - link "Theme Switcher" [ref=e159] [cursor=pointer]:
+                - /url: /components/theme-switcher
+            - listitem [ref=e160]:
+              - link "Toast" [ref=e161] [cursor=pointer]:
+                - /url: /components/toast
+        - generic [ref=e162]:
+          - generic [ref=e165]: Data
+          - list [ref=e166]:
+            - listitem [ref=e167]:
+              - link "Table" [ref=e168] [cursor=pointer]:
+                - /url: /components/table
+            - listitem [ref=e169]:
+              - link "Code Block" [ref=e170] [cursor=pointer]:
+                - /url: /components/code-block
+    - main [ref=e171]:
+      - generic [ref=e172]:
+        - generic [ref=e174]:
+          - paragraph [ref=e175]: Component library
+          - heading "LightUI" [level=1] [ref=e177]
+          - paragraph [ref=e178]: Minimalistic, sharp, animated React UI library — violet accent, oklch tokens, Tailwind v4.
+        - article [ref=e179]:
+          - generic [ref=e181]:
+            - link "Get started →" [ref=e182] [cursor=pointer]:
+              - /url: /docs/installation
+              - text: Get started
+              - generic [ref=e183]: →
+            - link "Browse components" [ref=e184] [cursor=pointer]:
+              - /url: /components
+          - generic [ref=e185]:
+            - generic [ref=e188]: Components · 41
+            - generic [ref=e189]:
+              - link "Accordion A vertically stacked set of expandable panels. Height-animated open/close." [ref=e190] [cursor=pointer]:
+                - /url: /components/accordion
+                - paragraph [ref=e191]: Accordion
+                - paragraph [ref=e192]: A vertically stacked set of expandable panels. Height-animated open/close.
+              - link "Alert An inline status banner — note, tip, warning, destructive. Pale background with saturated foreground text." [ref=e193] [cursor=pointer]:
+                - /url: /components/alert
+                - paragraph [ref=e194]: Alert
+                - paragraph [ref=e195]: An inline status banner — note, tip, warning, destructive. Pale background with saturated foreground text.
+              - link "Alert Dialog A modal for destructive or critical confirmations. Stricter focus trap than Dialog, no click-outside dismiss." [ref=e196] [cursor=pointer]:
+                - /url: /components/alert-dialog
+                - paragraph [ref=e197]: Alert Dialog
+                - paragraph [ref=e198]: A modal for destructive or critical confirmations. Stricter focus trap than Dialog, no click-outside dismiss.
+              - link "Badge A small inline status pill. Seven variants — solid, outline, subtle, success, warning, error, info." [ref=e199] [cursor=pointer]:
+                - /url: /components/badge
+                - paragraph [ref=e200]: Badge
+                - paragraph [ref=e201]: A small inline status pill. Seven variants — solid, outline, subtle, success, warning, error, info.
+              - link "Breadcrumb A row of links representing the user's location in the navigation hierarchy, with chevron separators." [ref=e202] [cursor=pointer]:
+                - /url: /components/breadcrumb
+                - paragraph [ref=e203]: Breadcrumb
+                - paragraph [ref=e204]: A row of links representing the user's location in the navigation hierarchy, with chevron separators.
+              - link "Button Trigger an action. The button is the default tool for primary, secondary, and tertiary actions across the surface." [ref=e205] [cursor=pointer]:
+                - /url: /components/button
+                - paragraph [ref=e206]: Button
+                - paragraph [ref=e207]: Trigger an action. The button is the default tool for primary, secondary, and tertiary actions across the surface.
+              - link "Button Group Adjacent buttons that share a single hairline border and cascade their variant/size/disabled state." [ref=e208] [cursor=pointer]:
+                - /url: /components/button-group
+                - paragraph [ref=e209]: Button Group
+                - paragraph [ref=e210]: Adjacent buttons that share a single hairline border and cascade their variant/size/disabled state.
+              - link "Calendar A locale-aware date picker grid backed by react-aria-components and @internationalized/date." [ref=e211] [cursor=pointer]:
+                - /url: /components/calendar
+                - paragraph [ref=e212]: Calendar
+                - paragraph [ref=e213]: A locale-aware date picker grid backed by react-aria-components and @internationalized/date.
+              - link "Card A bordered surface for grouping related content. Header, body, footer slots are independently styled." [ref=e214] [cursor=pointer]:
+                - /url: /components/card
+                - paragraph [ref=e215]: Card
+                - paragraph [ref=e216]: A bordered surface for grouping related content. Header, body, footer slots are independently styled.
+              - link "Checkbox A square check control with violet fill on check. Sharp corners by design — refuses the rounded default." [ref=e217] [cursor=pointer]:
+                - /url: /components/checkbox
+                - paragraph [ref=e218]: Checkbox
+                - paragraph [ref=e219]: A square check control with violet fill on check. Sharp corners by design — refuses the rounded default.
+              - link "Code Block A violet-tinted code surface with built-in copy button. Bring your own highlighter (Shiki, Prism, etc.) via the html prop." [ref=e220] [cursor=pointer]:
+                - /url: /components/code-block
+                - paragraph [ref=e221]: Code Block
+                - paragraph [ref=e222]: A violet-tinted code surface with built-in copy button. Bring your own highlighter (Shiki, Prism, etc.) via the html prop.
+              - link "Command A ⌘K-style command palette built on cmdk. Fuzzy filter, keyboard-first, groups + shortcuts." [ref=e223] [cursor=pointer]:
+                - /url: /components/command
+                - paragraph [ref=e224]: Command
+                - paragraph [ref=e225]: A ⌘K-style command palette built on cmdk. Fuzzy filter, keyboard-first, groups + shortcuts.
+              - link "Copy Button A pill-shaped button that copies a value to the clipboard and pulses violet on success." [ref=e226] [cursor=pointer]:
+                - /url: /components/copy-button
+                - paragraph [ref=e227]: Copy Button
+                - paragraph [ref=e228]: A pill-shaped button that copies a value to the clipboard and pulses violet on success.
+              - link "Date Input A segmented date field — type into each segment, arrow keys to step. Locale-aware via @internationalized/date." [ref=e229] [cursor=pointer]:
+                - /url: /components/date-input
+                - paragraph [ref=e230]: Date Input
+                - paragraph [ref=e231]: A segmented date field — type into each segment, arrow keys to step. Locale-aware via @internationalized/date.
+              - link "Date Picker A segmented date field paired with a calendar popover. The picker version of DateInput." [ref=e232] [cursor=pointer]:
+                - /url: /components/date-picker
+                - paragraph [ref=e233]: Date Picker
+                - paragraph [ref=e234]: A segmented date field paired with a calendar popover. The picker version of DateInput.
+              - link "Date Range Input Two segmented date fields joined as a single range control." [ref=e235] [cursor=pointer]:
+                - /url: /components/date-range-input
+                - paragraph [ref=e236]: Date Range Input
+                - paragraph [ref=e237]: Two segmented date fields joined as a single range control.
+              - link "Date Range Picker A range input paired with a two-month RangeCalendar inside a popover. Supports presets and non-contiguous ranges." [ref=e238] [cursor=pointer]:
+                - /url: /components/date-range-picker
+                - paragraph [ref=e239]: Date Range Picker
+                - paragraph [ref=e240]: A range input paired with a two-month RangeCalendar inside a popover. Supports presets and non-contiguous ranges.
+              - link "Dialog A modal window that interrupts the user's flow to confirm a decision or collect input." [ref=e241] [cursor=pointer]:
+                - /url: /components/dialog
+                - paragraph [ref=e242]: Dialog
+                - paragraph [ref=e243]: A modal window that interrupts the user's flow to confirm a decision or collect input.
+              - link "Drawer A mobile-first bottom/top panel with drag-to-dismiss and snap-point physics, powered by Vaul." [ref=e244] [cursor=pointer]:
+                - /url: /components/drawer
+                - paragraph [ref=e245]: Drawer
+                - paragraph [ref=e246]: A mobile-first bottom/top panel with drag-to-dismiss and snap-point physics, powered by Vaul.
+              - link "Dropdown Menu A keyboard-driven action menu with groups, separators, shortcuts, sub-menus, checkbox and radio items." [ref=e247] [cursor=pointer]:
+                - /url: /components/dropdown-menu
+                - paragraph [ref=e248]: Dropdown Menu
+                - paragraph [ref=e249]: A keyboard-driven action menu with groups, separators, shortcuts, sub-menus, checkbox and radio items.
+              - link "Input A single-line text field with hairline border, focus ring, and invalid state styling." [ref=e250] [cursor=pointer]:
+                - /url: /components/input
+                - paragraph [ref=e251]: Input
+                - paragraph [ref=e252]: A single-line text field with hairline border, focus ring, and invalid state styling.
+              - link "Kbd A 10-px monospace pill for representing a keyboard key. Accepts a single key or a multi-key combo." [ref=e253] [cursor=pointer]:
+                - /url: /components/kbd
+                - paragraph [ref=e254]: Kbd
+                - paragraph [ref=e255]: A 10-px monospace pill for representing a keyboard key. Accepts a single key or a multi-key combo.
+              - 'link "Label A form label tied to its control via `htmlFor`. Inherits proper focus/disabled semantics." [ref=e256] [cursor=pointer]':
+                - /url: /components/label
+                - paragraph [ref=e257]: Label
+                - paragraph [ref=e258]: "A form label tied to its control via `htmlFor`. Inherits proper focus/disabled semantics."
+              - link "Popover A floating panel anchored to its trigger. Hairline border, soft scale-in animation, transform-origin tracks the trigger." [ref=e259] [cursor=pointer]:
+                - /url: /components/popover
+                - paragraph [ref=e260]: Popover
+                - paragraph [ref=e261]: A floating panel anchored to its trigger. Hairline border, soft scale-in animation, transform-origin tracks the trigger.
+              - link "Progress A horizontal completion bar. Indeterminate variant runs a sliding stripe via the lui-progress-indeterminate keyframe." [ref=e262] [cursor=pointer]:
+                - /url: /components/progress
+                - paragraph [ref=e263]: Progress
+                - paragraph [ref=e264]: A horizontal completion bar. Indeterminate variant runs a sliding stripe via the lui-progress-indeterminate keyframe.
+              - link "Radio Group Mutually-exclusive option set. Sharp square dots — intentionally not circles." [ref=e265] [cursor=pointer]:
+                - /url: /components/radio-group
+                - paragraph [ref=e266]: Radio Group
+                - paragraph [ref=e267]: Mutually-exclusive option set. Sharp square dots — intentionally not circles.
+              - link "Segmented Control A horizontal radio with a sliding violet thumb that animates between options." [ref=e268] [cursor=pointer]:
+                - /url: /components/segmented-control
+                - paragraph [ref=e269]: Segmented Control
+                - paragraph [ref=e270]: A horizontal radio with a sliding violet thumb that animates between options.
+              - link "Select A keyboard-navigable dropdown with violet-tinted active row, group labels, and separators." [ref=e271] [cursor=pointer]:
+                - /url: /components/select
+                - paragraph [ref=e272]: Select
+                - paragraph [ref=e273]: A keyboard-navigable dropdown with violet-tinted active row, group labels, and separators.
+              - link "Separator A 1px hairline divider that respects horizontal or vertical orientation." [ref=e274] [cursor=pointer]:
+                - /url: /components/separator
+                - paragraph [ref=e275]: Separator
+                - paragraph [ref=e276]: A 1px hairline divider that respects horizontal or vertical orientation.
+              - link "Sheet An edge-anchored panel that slides in from any side. Desktop-first, built on Radix Dialog." [ref=e277] [cursor=pointer]:
+                - /url: /components/sheet
+                - paragraph [ref=e278]: Sheet
+                - paragraph [ref=e279]: An edge-anchored panel that slides in from any side. Desktop-first, built on Radix Dialog.
+              - link "Skeleton Animated placeholder for loading content. Pulses subtly with a muted background." [ref=e280] [cursor=pointer]:
+                - /url: /components/skeleton
+                - paragraph [ref=e281]: Skeleton
+                - paragraph [ref=e282]: Animated placeholder for loading content. Pulses subtly with a muted background.
+              - link "Switch A toggle for on/off state. Violet track when checked, hairline border, sharp corners." [ref=e283] [cursor=pointer]:
+                - /url: /components/switch
+                - paragraph [ref=e284]: Switch
+                - paragraph [ref=e285]: A toggle for on/off state. Violet track when checked, hairline border, sharp corners.
+              - link "Table A bordered hairline table with data, accent, and form variants. Optional sticky header." [ref=e286] [cursor=pointer]:
+                - /url: /components/table
+                - paragraph [ref=e287]: Table
+                - paragraph [ref=e288]: A bordered hairline table with data, accent, and form variants. Optional sticky header.
+              - link "Tabs A keyboard-navigable tab strip with a sliding violet thumb that animates between triggers." [ref=e289] [cursor=pointer]:
+                - /url: /components/tabs
+                - paragraph [ref=e290]: Tabs
+                - paragraph [ref=e291]: A keyboard-navigable tab strip with a sliding violet thumb that animates between triggers.
+              - link "Textarea A multi-line text field with vertical resize handle and the same edge treatment as Input." [ref=e292] [cursor=pointer]:
+                - /url: /components/textarea
+                - paragraph [ref=e293]: Textarea
+                - paragraph [ref=e294]: A multi-line text field with vertical resize handle and the same edge treatment as Input.
+              - link "Theme Switcher A one-click theme picker — Light, Dark, or System. Reflects the resolved theme on the trigger and reacts to OS preference changes when set to System." [ref=e295] [cursor=pointer]:
+                - /url: /components/theme-switcher
+                - paragraph [ref=e296]: Theme Switcher
+                - paragraph [ref=e297]: A one-click theme picker — Light, Dark, or System. Reflects the resolved theme on the trigger and reacts to OS preference changes when set to System.
+              - link "Time Input A segmented time field — hours, minutes, optional seconds and AM/PM. Type or arrow-step into each segment." [ref=e298] [cursor=pointer]:
+                - /url: /components/time-input
+                - paragraph [ref=e299]: Time Input
+                - paragraph [ref=e300]: A segmented time field — hours, minutes, optional seconds and AM/PM. Type or arrow-step into each segment.
+              - link "Time Picker A segmented TimeInput paired with a list or clock popover for visual selection." [ref=e301] [cursor=pointer]:
+                - /url: /components/time-picker
+                - paragraph [ref=e302]: Time Picker
+                - paragraph [ref=e303]: A segmented TimeInput paired with a list or clock popover for visual selection.
+              - link "Time Range Picker A range pair of TimeInputs with a shared popover for visual selection." [ref=e304] [cursor=pointer]:
+                - /url: /components/time-range-picker
+                - paragraph [ref=e305]: Time Range Picker
+                - paragraph [ref=e306]: A range pair of TimeInputs with a shared popover for visual selection.
+              - link "Toast Transient notifications driven imperatively. Powered by Sonner with LightUI's surface treatment." [ref=e307] [cursor=pointer]:
+                - /url: /components/toast
+                - paragraph [ref=e308]: Toast
+                - paragraph [ref=e309]: Transient notifications driven imperatively. Powered by Sonner with LightUI's surface treatment.
+              - link "Tooltip A small hover hint anchored to its trigger. Shared TooltipProvider through LightUIProvider keeps the skip-delay grace one source of truth." [ref=e310] [cursor=pointer]:
+                - /url: /components/tooltip
+                - paragraph [ref=e311]: Tooltip
+                - paragraph [ref=e312]: A small hover hint anchored to its trigger. Shared TooltipProvider through LightUIProvider keeps the skip-delay grace one source of truth.
+  - generic:
+    - region "Notifications alt+T"
+  - generic [ref=e315]:
+    - button "Menu" [ref=e316]:
+      - img [ref=e318]
+      - generic: Menu
+    - button "Inspect" [ref=e322]:
+      - img [ref=e324]
+      - generic: Inspect
+    - button "Audit" [ref=e326]:
+      - img [ref=e328]
+      - generic: Audit
+    - button "Settings" [ref=e331]:
+      - img [ref=e333]
+      - generic: Settings

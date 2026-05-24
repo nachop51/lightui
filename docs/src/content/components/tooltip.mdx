@@ -1,0 +1,55 @@
+---
+name: Tooltip
+description: A small hover hint anchored to its trigger. Shared TooltipProvider through LightUIProvider keeps the skip-delay grace one source of truth.
+group: overlays
+subpath: lightui/tooltip
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/tooltip/default.tsx'
+import DefaultSrc from '../../examples/tooltip/default.tsx?raw'
+
+Tooltip wraps Radix Tooltip with a single-prop convenience: just pass
+`content`. The library's `LightUIProvider` mounts the Radix
+`TooltipProvider` once at the root so the skip-delay grace period works
+correctly across the whole app.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Tooltip } from 'lightui/tooltip'
+
+<Tooltip content="...">
+  <button>Hover me</button>
+</Tooltip>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="tooltip/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Tooltip (convenience)
+
+<PropsTable rows={[
+  { name: 'content', type: 'ReactNode', required: true, description: 'The tooltip body.' },
+  { name: 'children', type: 'ReactElement', required: true, description: 'The element the tooltip is anchored to (used as the Trigger via asChild).' },
+  { name: 'variant', type: '"default" | "violet"', default: '"default"', description: 'Surface treatment — "violet" tints with the accent.' },
+  { name: 'size', type: '"sm" | "md"', default: '"md"', description: 'Padding + text size.' },
+  { name: 'side', type: '"top" | "right" | "bottom" | "left"', default: '"top"', description: 'Preferred side relative to the trigger.' },
+  { name: 'align', type: '"start" | "center" | "end"', default: '"center"', description: 'Alignment along the chosen side.' },
+  { name: 'sideOffset', type: 'number', default: '6', description: 'Pixel distance between trigger and tooltip.' },
+  { name: 'delayDuration', type: 'number', description: 'Hover-to-open delay in ms. Inherits from LightUIProvider when omitted.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Suppresses opening.' },
+]} />
+
+For finer control, drop down to the raw primitives: `TooltipRoot`,
+`TooltipTrigger`, `TooltipPortal`, `TooltipContent` — all re-exported.

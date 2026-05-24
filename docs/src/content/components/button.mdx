@@ -1,0 +1,127 @@
+---
+name: Button
+description: Trigger an action. The button is the default tool for primary, secondary, and tertiary actions across the surface.
+group: buttons
+subpath: lightui/button
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import Default from '../../examples/button/default.tsx'
+import DefaultSrc from '../../examples/button/default.tsx?raw'
+import Variants from '../../examples/button/variants.tsx'
+import VariantsSrc from '../../examples/button/variants.tsx?raw'
+import Sizes from '../../examples/button/sizes.tsx'
+import SizesSrc from '../../examples/button/sizes.tsx?raw'
+import Icons from '../../examples/button/with-icons.tsx'
+import IconsSrc from '../../examples/button/with-icons.tsx?raw'
+import Loading from '../../examples/button/loading.tsx'
+import LoadingSrc from '../../examples/button/loading.tsx?raw'
+import Group from '../../examples/button/group.tsx'
+import GroupSrc from '../../examples/button/group.tsx?raw'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import { Alert } from 'lightui/alert'
+
+The Button conveys an action the user can take. It always renders a real
+`<button>` element (or whatever you pass via `as`), uses a Material-style click
+ripple, and ships with a press-feel transform that scales down 90 ms on press
+and springs back over 260 ms.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Button } from 'lightui/button'
+
+<Button>Label</Button>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="button/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## Variants
+
+Five built-in variants. All share the same press feel and focus ring. There is
+no `color` prop — violet is the only accent color by design.
+
+<ExampleFrame client:load source={VariantsSrc} filename="button/variants.tsx">
+  <Variants client:load />
+</ExampleFrame>
+
+## Sizes
+
+Four heights plus an icon-only `size="icon"` for square buttons. Pair `icon`
+size with an `aria-label`.
+
+<ExampleFrame client:load source={SizesSrc} filename="button/sizes.tsx">
+  <Sizes client:load />
+</ExampleFrame>
+
+## With icons
+
+Use `startContent` / `endContent` to insert affixes. Inline SVGs are normalized
+to 16 px.
+
+<ExampleFrame client:load source={IconsSrc} filename="button/with-icons.tsx">
+  <Icons client:load />
+</ExampleFrame>
+
+## Loading and disabled
+
+`isLoading` swaps the icon slot for a spinner and locks the cursor. `isDisabled`
+dims the surface to 50 % and disables interactivity. Both states also disable
+the ripple.
+
+<ExampleFrame client:load source={LoadingSrc} filename="button/loading.tsx">
+  <Loading client:load />
+</ExampleFrame>
+
+## Grouped
+
+Adjacent buttons in a `ButtonGroup` overlap their borders so hairlines stay one
+pixel wide. The group cascades `variant`, `size`, and `isDisabled` down to its
+children via context.
+
+<ExampleFrame client:load source={GroupSrc} filename="button/group.tsx">
+  <Group client:load />
+</ExampleFrame>
+
+<Alert variant="tip" title="Polymorphism">
+  Need a link that looks like a button? Pass <code>as="a"</code> and href —
+  the component preserves the `<a>` element's typing.
+</Alert>
+
+## API
+
+### Button
+
+<PropsTable rows={[
+  { name: 'variant', type: '"solid" | "outline" | "ghost" | "link" | "destructive" | "segment"', default: '"solid"', description: 'Visual variant.' },
+  { name: 'size', type: '"xs" | "sm" | "md" | "lg" | "icon"', default: '"md"', description: 'Height + horizontal padding.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables interactivity, dims to 50 %.' },
+  { name: 'isLoading', type: 'boolean', default: 'false', description: 'Swaps the start slot for a spinner, locks the cursor.' },
+  { name: 'isIconOnly', type: 'boolean', default: 'false', description: 'Drops horizontal padding for icon-only buttons.' },
+  { name: 'fullWidth', type: 'boolean', default: 'false', description: 'Fills the parent’s available width.' },
+  { name: 'startContent', type: 'ReactNode', description: 'Element rendered before the children.' },
+  { name: 'endContent', type: 'ReactNode', description: 'Element rendered after the children.' },
+  { name: 'spinner', type: 'ReactNode', default: 'built-in svg', description: 'Override the loading indicator.' },
+  { name: 'ripple', type: 'boolean', default: 'true', description: 'Click ripple animation. Off automatically for variant="link", disabled, loading.' },
+  { name: 'as', type: 'ElementType', default: '"button"', description: 'Render as a different element while preserving prop typing.' },
+]} />
+
+## Defaults
+
+Wire app-wide defaults via the provider. User props always win.
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`<LightUIProvider defaults={{ Button: { ripple: false, size: 'sm' } }}>
+  <App />
+</LightUIProvider>`}
+/>

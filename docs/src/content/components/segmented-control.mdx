@@ -1,0 +1,53 @@
+---
+name: Segmented Control
+description: A horizontal radio with a sliding violet thumb that animates between options.
+group: forms
+subpath: lightui/segmented-control
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/segmented-control/default.tsx'
+import DefaultSrc from '../../examples/segmented-control/default.tsx?raw'
+
+The signature LightUI control — a small radio strip where the active option is
+masked by a violet rectangle that slides from option to option. The thumb is
+tracked via `useTrackedRect` (a `ResizeObserver` + `MutationObserver` combo).
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { SegmentedControl } from 'lightui/segmented-control'
+
+<SegmentedControl
+  defaultValue="..."
+  options={[
+    { value: '...', label: '...' },
+    { value: '...', label: '...' },
+  ]}
+/>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="segmented-control/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'options', type: 'Array<{ value: string; label: ReactNode; isDisabled?: boolean }>', required: true, description: 'The available options.' },
+  { name: 'value', type: 'string', description: 'Controlled selected value.' },
+  { name: 'defaultValue', type: 'string', description: 'Uncontrolled initial value.' },
+  { name: 'onValueChange', type: '(value: string) => void', description: 'Fires when the user picks a different option.' },
+  { name: 'size', type: '"sm" | "md"', default: '"md"', description: 'Wrapper height: 32 / 40 px.' },
+  { name: 'fullWidth', type: 'boolean', default: 'false', description: 'Stretches the control to fill its parent and distributes options evenly.' },
+  { name: 'label', type: 'ReactNode', description: 'Optional label rendered to the side (default) or stacked on top.' },
+  { name: 'labelPlacement', type: '"start" | "top"', default: '"start"', description: 'Where the label sits relative to the strip.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables every option.' },
+]} />

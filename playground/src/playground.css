@@ -1,0 +1,16 @@
+/*
+ * Playground opts into the canonical LightUI typography:
+ * Outfit Variable for sans, JetBrains Mono Variable for mono.
+ *
+ * Load the font files via @fontsource, then point the library's
+ * --font-sans / --font-mono tokens at those names. Without this block,
+ * the library falls back to neutral system stacks (which is the default
+ * library behavior — consumers opt in).
+ */
+@import '@fontsource-variable/outfit';
+@import '@fontsource-variable/jetbrains-mono';
+
+:root {
+  --font-sans: 'Outfit Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, monospace;
+}

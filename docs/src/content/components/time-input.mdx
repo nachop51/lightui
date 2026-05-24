@@ -1,0 +1,51 @@
+---
+name: Time Input
+description: A segmented time field — hours, minutes, optional seconds and AM/PM. Type or arrow-step into each segment.
+group: date-time
+subpath: lightui/time-input
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/time-input/default.tsx'
+import DefaultSrc from '../../examples/time-input/default.tsx?raw'
+
+TimeInput wraps react-aria-components' `TimeField`. Values are
+`@internationalized/date`'s `Time` type. Supports 12h/24h hour cycles, second
+and millisecond precision, and configurable step intervals.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { TimeInput } from 'lightui/time-input'
+
+<TimeInput label="..." />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="time-input/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'label', type: 'ReactNode', description: 'Visible label rendered above the field.' },
+  { name: 'value', type: 'Time | null', description: 'Controlled value.' },
+  { name: 'defaultValue', type: 'Time | null', description: 'Uncontrolled initial value.' },
+  { name: 'onChange', type: '(value: Time | null) => void', description: 'Fires when the time changes.' },
+  { name: 'hourCycle', type: '12 | 24', description: '12h (AM/PM) or 24h clock.' },
+  { name: 'precision', type: '"hour" | "minute" | "second" | "ms"', default: '"minute"', description: 'Finest segment shown.' },
+  { name: 'msDigits', type: '1 | 2 | 3', default: '3', description: 'How many millisecond digits when `precision="ms"`.' },
+  { name: 'minuteStep', type: 'number', description: 'Step interval for the minute segment.' },
+  { name: 'msStep', type: 'number', description: 'Step interval for the millisecond segment.' },
+  { name: 'minValue', type: 'Time', description: 'Earliest selectable time.' },
+  { name: 'maxValue', type: 'Time', description: 'Latest selectable time.' },
+  { name: 'isInvalid', type: 'boolean', default: 'false', description: 'Error styling.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables the field.' },
+]} />

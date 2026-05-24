@@ -1,0 +1,75 @@
+---
+name: Dropdown Menu
+description: A keyboard-driven action menu with groups, separators, shortcuts, sub-menus, checkbox and radio items.
+group: overlays
+subpath: lightui/dropdown-menu
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/dropdown-menu/default.tsx'
+import DefaultSrc from '../../examples/dropdown-menu/default.tsx?raw'
+
+A full-featured dropdown menu on top of Radix DropdownMenu — supports nested
+sub-menus, checkbox items, radio groups, and keyboard shortcuts shown via
+`DropdownMenuShortcut`.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import {
+  DropdownMenu, DropdownMenuTrigger, DropdownMenuContent,
+  DropdownMenuItem, DropdownMenuLabel, DropdownMenuSeparator,
+  DropdownMenuShortcut,
+} from 'lightui/dropdown-menu'
+
+<DropdownMenu>
+  <DropdownMenuTrigger>...</DropdownMenuTrigger>
+  <DropdownMenuContent>
+    <DropdownMenuLabel>...</DropdownMenuLabel>
+    <DropdownMenuItem>
+      ...
+      <DropdownMenuShortcut>⌘K</DropdownMenuShortcut>
+    </DropdownMenuItem>
+    <DropdownMenuSeparator />
+    <DropdownMenuItem>...</DropdownMenuItem>
+  </DropdownMenuContent>
+</DropdownMenu>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="dropdown-menu/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### DropdownMenu (Root)
+
+Re-export of Radix `DropdownMenu.Root` — supports `open`, `defaultOpen`,
+`onOpenChange`, `modal`.
+
+### DropdownMenuContent
+
+<PropsTable rows={[
+  { name: 'side', type: '"top" | "right" | "bottom" | "left"', default: '"bottom"', description: 'Preferred side relative to the trigger.' },
+  { name: 'align', type: '"start" | "center" | "end"', default: '"center"', description: 'Alignment along the chosen side.' },
+  { name: 'sideOffset', type: 'number', default: '4', description: 'Pixel distance between trigger and content.' },
+  { name: 'collisionPadding', type: 'number | { top?, right?, bottom?, left? }', description: 'Viewport-edge avoidance padding.' },
+]} />
+
+### DropdownMenuItem
+
+<PropsTable rows={[
+  { name: 'onSelect', type: '(event: Event) => void', description: 'Fires when the item is activated (click or Enter).' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables the item.' },
+  { name: 'inset', type: 'boolean', default: 'false', description: 'Adds left padding so the item aligns with items that have icons.' },
+]} />
+
+See [Radix DropdownMenu](https://www.radix-ui.com/primitives/docs/components/dropdown-menu)
+for the rest of the primitives' props.

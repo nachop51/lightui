@@ -1,0 +1,60 @@
+---
+name: Tabs
+description: A keyboard-navigable tab strip with a sliding violet thumb that animates between triggers.
+group: navigation
+subpath: lightui/tabs
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/tabs/default.tsx'
+import DefaultSrc from '../../examples/tabs/default.tsx?raw'
+
+Tabs wraps Radix Tabs. Two variants: `line` (the default, with a sliding
+underline thumb) and `solid` (a filled-pill thumb). Both share the same
+`useTrackedRect` hook for the smooth thumb motion.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Tabs, TabsList, TabsTrigger, TabsContent } from 'lightui/tabs'
+
+<Tabs defaultValue="...">
+  <TabsList>
+    <TabsTrigger value="...">...</TabsTrigger>
+    <TabsTrigger value="...">...</TabsTrigger>
+  </TabsList>
+  <TabsContent value="...">...</TabsContent>
+  <TabsContent value="...">...</TabsContent>
+</Tabs>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="tabs/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Tabs (Root)
+
+<PropsTable rows={[
+  { name: 'value', type: 'string', description: 'Controlled active tab value.' },
+  { name: 'defaultValue', type: 'string', description: 'Uncontrolled initial active tab.' },
+  { name: 'onValueChange', type: '(value: string) => void', description: 'Fires when the active tab changes.' },
+  { name: 'orientation', type: '"horizontal" | "vertical"', default: '"horizontal"', description: 'Layout axis.' },
+  { name: 'activationMode', type: '"automatic" | "manual"', default: '"automatic"', description: 'Whether arrow keys auto-activate the focused tab or wait for Enter/Space.' },
+  { name: 'variant', type: '"line" | "solid"', default: '"line"', description: 'Thumb style.' },
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Trigger height + padding.' },
+  { name: 'fullWidth', type: 'boolean', default: 'false', description: 'Distribute triggers evenly across the parent width.' },
+]} />
+
+### TabsTrigger / TabsContent
+
+Both take a required `value: string`. TabsTrigger accepts `disabled`.
+TabsContent accepts `forceMount` to keep inactive panels in the tree.

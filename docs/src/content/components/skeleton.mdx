@@ -1,0 +1,40 @@
+---
+name: Skeleton
+description: Animated placeholder for loading content. Pulses subtly with a muted background.
+group: layout
+subpath: lightui/skeleton
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/skeleton/default.tsx'
+import DefaultSrc from '../../examples/skeleton/default.tsx?raw'
+
+A loading placeholder. Compose multiple skeletons to mirror the shape of the
+content that will eventually load — text rows, avatars, cards.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Skeleton } from 'lightui/skeleton'
+
+<Skeleton className="h-4 w-24" />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="skeleton/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'variant', type: '"default" | "text" | "circle"', default: '"default"', description: 'Preset shape. "text" sets a one-line height; "circle" makes the element square + rounded-full.' },
+]} />
+
+All other dimensions come from `className` — `<Skeleton className="h-8 w-2/3" />`.

@@ -1,0 +1,58 @@
+---
+name: Select
+description: A keyboard-navigable dropdown with violet-tinted active row, group labels, and separators.
+group: forms
+subpath: lightui/select
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/select/default.tsx'
+import DefaultSrc from '../../examples/select/default.tsx?raw'
+
+The Select wraps Radix Select with the LightUI surface: hairline border on
+the trigger, popover panel with the same animation as Dialog/Popover, violet
+10 % background on the keyboard-active row.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Select, SelectItem, SelectGroup, SelectLabel, SelectSeparator } from 'lightui/select'
+
+<Select placeholder="...">
+  <SelectItem value="...">...</SelectItem>
+  <SelectItem value="...">...</SelectItem>
+</Select>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="select/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Select
+
+<PropsTable rows={[
+  { name: 'value', type: 'string', description: 'Controlled selected value.' },
+  { name: 'defaultValue', type: 'string', description: 'Uncontrolled initial value.' },
+  { name: 'onValueChange', type: '(value: string) => void', description: 'Fires when the selection changes.' },
+  { name: 'placeholder', type: 'string', description: 'Shown on the trigger when no value is selected.' },
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Trigger height + text size.' },
+  { name: 'isInvalid', type: 'boolean', default: 'false', description: 'Switches the trigger border + text to the error palette.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables the trigger.' },
+  { name: 'name', type: 'string', description: 'Form name for native form submission.' },
+]} />
+
+### SelectItem
+
+<PropsTable rows={[
+  { name: 'value', type: 'string', required: true, description: 'The value passed to `onValueChange`.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disable just this item.' },
+]} />

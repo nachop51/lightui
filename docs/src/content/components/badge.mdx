@@ -1,0 +1,53 @@
+---
+name: Badge
+description: A small inline status pill. Seven variants — solid, outline, subtle, success, warning, error, info.
+group: feedback
+subpath: lightui/badge
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/badge/default.tsx'
+import DefaultSrc from '../../examples/badge/default.tsx?raw'
+
+Badges are inline status pills — labels next to a title, counts in a sidebar,
+status next to a record. Also exports `Chip`, an interactive check-pill
+variant built on Radix Checkbox.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Badge, Chip } from 'lightui/badge'
+
+<Badge variant="subtle">Label</Badge>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="badge/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Badge
+
+<PropsTable rows={[
+  { name: 'variant', type: '"solid" | "outline" | "subtle" | "success" | "warning" | "error" | "info"', default: '"subtle"', description: 'Color treatment.' },
+]} />
+
+Inherits native `<span>` attributes.
+
+### Chip
+
+Inherits every Radix Checkbox prop (`checked`, `defaultChecked`,
+`onCheckedChange`, `required`, `name`, `value`), plus:
+
+<PropsTable rows={[
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disable the chip.' },
+  { name: 'classNames', type: '{ root?, indicator?, label? }', description: 'Per-slot class overrides.' },
+]} />

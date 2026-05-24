@@ -1,0 +1,44 @@
+---
+name: Switch
+description: A toggle for on/off state. Violet track when checked, hairline border, sharp corners.
+group: forms
+subpath: lightui/switch
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/switch/default.tsx'
+import DefaultSrc from '../../examples/switch/default.tsx?raw'
+
+The Switch is a boolean toggle backed by Radix Switch. Use for settings whose
+change takes immediate effect (push notifications, dark mode) — for changes
+that need a separate "Save" step, prefer a Checkbox.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Switch } from 'lightui/switch'
+
+<Switch />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="switch/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+Accepts every Radix Switch prop (`checked`, `defaultChecked`,
+`onCheckedChange`, `required`, `name`, `value`), plus:
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Track height: 16 / 20 / 24 px.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables interactivity, dims to 50 %.' },
+  { name: 'classNames', type: '{ root?, track?, thumb?, label? }', description: 'Per-slot class overrides.' },
+]} />

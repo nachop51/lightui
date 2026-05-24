@@ -1,0 +1,58 @@
+---
+name: Card
+description: A bordered surface for grouping related content. Header, body, footer slots are independently styled.
+group: layout
+subpath: lightui/card
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/card/default.tsx'
+import DefaultSrc from '../../examples/card/default.tsx?raw'
+
+The Card is the workhorse for grouping related content. Six sub-components map
+to the surface anatomy: `Card`, `CardHeader`, `CardTitle`, `CardDescription`,
+`CardBody`, `CardFooter`.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Card, CardHeader, CardTitle, CardDescription, CardBody, CardFooter } from 'lightui/card'
+
+<Card>
+  <CardHeader>
+    <CardTitle>...</CardTitle>
+    <CardDescription>...</CardDescription>
+  </CardHeader>
+  <CardBody>...</CardBody>
+  <CardFooter>...</CardFooter>
+</Card>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="card/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## Hover lift
+
+Pass `isHoverable` to add a shadow lift and violet border on hover.
+
+## API
+
+### Card
+
+<PropsTable rows={[
+  { name: 'isHoverable', type: 'boolean', default: 'false', description: 'Adds a shadow lift + violet border on hover.' },
+]} />
+
+### Sub-components
+
+`CardHeader`, `CardTitle`, `CardDescription`, `CardBody`, `CardFooter` all
+accept the native props of their underlying element (`div`, `h3`, `p`, `div`,
+`div`) plus `className`. No specific props beyond standard HTML.

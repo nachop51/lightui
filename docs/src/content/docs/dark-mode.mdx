@@ -1,0 +1,72 @@
+---
+title: Dark Mode
+description: Class-based dark mode driven by the .dark selector — toggle it once, every component follows.
+order: 4
+---
+
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import { Alert } from 'lightui/alert'
+
+Dark mode uses the `.dark` class on `<html>`. The library wires Tailwind v4's
+`dark:` variant to that selector via `@custom-variant dark`, so every
+component's tokens flip in one step.
+
+## Toggling
+
+The provider exposes a `useTheme` hook:
+
+<HighlightedCode
+  language="tsx"
+  client:visible
+  code={`import { useTheme } from 'lightui/provider'
+
+function ThemeToggle() {
+  const { resolvedTheme, setTheme } = useTheme()
+  return (
+    <button onClick={() => setTheme(resolvedTheme === 'dark' ? 'light' : 'dark')}>
+      Toggle
+    </button>
+  )
+}`}
+/>
+
+`setTheme('system')` falls back to the OS preference. The choice persists to
+`localStorage` under the key `theme` by default (change via
+`themeStorageKey` on the provider).
+
+## Avoiding FOUC
+
+If your app is server-rendered or pre-rendered, run a tiny inline script before
+your styles load so `.dark` is applied before first paint:
+
+<HighlightedCode
+  language="html"
+  client:visible
+  code={`<script>
+  ;(function () {
+    try {
+      var s = localStorage.getItem('theme') || 'system'
+      var dark = s === 'dark' ||
+        (s === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
+      document.documentElement.classList.toggle('dark', dark)
+    } catch (_) {}
+  })()
+</script>`}
+/>
+
+The script and the React provider read the same `theme` key, so the React
+state and the DOM class agree on mount.
+
+<Alert variant="note" title="Site-wide transition">
+  The library applies a 160 ms color transition on <code>&lt;html&gt;</code>
+  for <code>background-color</code>, <code>color</code>, and
+  <code>border-color</code>. That's why mode switches and hover token swaps
+  feel intentional without any per-element transition.
+</Alert>
+
+## Both palettes ship by default
+
+You never have to define a dark palette. Both light and dark sets are
+declared on `:root` and `.dark` in `lightui/styles.css`. Only one token pair
+(`warning`) inverts between modes — the other status pairs are intentionally
+identical so a tinted background reads as "informational" in both themes.

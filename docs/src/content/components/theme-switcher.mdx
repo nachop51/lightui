@@ -1,0 +1,69 @@
+---
+name: Theme Switcher
+description: A one-click theme picker — Light, Dark, or System. Reflects the resolved theme on the trigger and reacts to OS preference changes when set to System.
+group: feedback
+subpath: lightui/theme-switcher
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/theme-switcher/default.tsx'
+import DefaultSrc from '../../examples/theme-switcher/default.tsx?raw'
+import Sizes from '../../examples/theme-switcher/sizes.tsx'
+import SizesSrc from '../../examples/theme-switcher/sizes.tsx?raw'
+import { Alert } from 'lightui/alert'
+
+ThemeSwitcher is a self-contained dropdown that reads and writes through
+`useTheme()`. The trigger icon reflects the resolved theme (sun or moon)
+and stays in sync with the OS when the user picks **System** — the
+existing `prefers-color-scheme` listener in `LightUIProvider` flips both
+the rendered icon and the `.dark` class together.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { ThemeSwitcher } from 'lightui/theme-switcher'
+
+<ThemeSwitcher />`}
+/>
+
+## Usage
+
+Mount it anywhere — typically inside a header or settings menu. Requires
+`<LightUIProvider>` somewhere above for theme state.
+
+<ExampleFrame client:load source={DefaultSrc} filename="theme-switcher/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## Sizes
+
+Two sizes that match the rest of the system. `sm` (32 px) for tight nav
+bars, `md` (40 px) for prominent placements.
+
+<ExampleFrame client:load source={SizesSrc} filename="theme-switcher/sizes.tsx">
+  <Sizes client:load />
+</ExampleFrame>
+
+<Alert variant="tip" title="Hydration safety">
+  The trigger renders a neutral placeholder during SSR and swaps to the
+  resolved icon after mount — that's why you don't see a flash when the
+  page hydrates with a different theme than the server pre-rendered.
+</Alert>
+
+## API
+
+Inherits all `<Button>` props except `children`, `size`, and `onChange`.
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md"', default: '"sm"', description: 'Trigger size.' },
+  { name: 'side', type: '"top" | "right" | "bottom" | "left"', default: '"bottom"', description: 'Side the menu opens on, relative to the trigger.' },
+  { name: 'align', type: '"start" | "center" | "end"', default: '"end"', description: 'Alignment along the chosen side.' },
+  { name: 'triggerLabel', type: 'string', default: '"Change theme"', description: 'Accessible label for the trigger button.' },
+  { name: 'labels', type: '{ light?: string; dark?: string; system?: string }', description: 'Override the menu option labels (for i18n).' },
+  { name: 'classNames', type: '{ trigger?, content?, item? }', description: 'Per-slot class overrides.' },
+]} />

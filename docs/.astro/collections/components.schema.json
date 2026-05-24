@@ -1,0 +1,55 @@
+{
+  "$ref": "#/definitions/components",
+  "definitions": {
+    "components": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "group": {
+          "type": "string",
+          "enum": [
+            "layout",
+            "buttons",
+            "forms",
+            "date-time",
+            "overlays",
+            "navigation",
+            "feedback",
+            "data"
+          ]
+        },
+        "subpath": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "stable",
+            "beta",
+            "experimental"
+          ],
+          "default": "stable"
+        },
+        "sourceUrl": {
+          "type": "string"
+        },
+        "$schema": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "description",
+        "group",
+        "subpath"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#"
+}

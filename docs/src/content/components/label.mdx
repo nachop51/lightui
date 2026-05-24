@@ -1,0 +1,42 @@
+---
+name: Label
+description: A form label tied to its control via `htmlFor`. Inherits proper focus/disabled semantics.
+group: forms
+subpath: lightui/label
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/label/default.tsx'
+import DefaultSrc from '../../examples/label/default.tsx?raw'
+
+A semantic label built on Radix Label. Pair it with `Input`, `Textarea`,
+`Select`, `Checkbox`, etc. — clicking the label focuses the associated
+control.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Label } from 'lightui/label'
+
+<Label htmlFor="id">...</Label>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="label/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+Accepts every native `<label>` attribute (`htmlFor` is the important one),
+plus:
+
+<PropsTable rows={[
+  { name: 'variant', type: '"default" | "section"', default: '"default"', description: '"section" applies the uppercase-tracked-muted section-subtitle motif (STYLE-GUIDE §3.2).' },
+]} />

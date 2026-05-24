@@ -1,0 +1,48 @@
+---
+name: Input
+description: A single-line text field with hairline border, focus ring, and invalid state styling.
+group: forms
+subpath: lightui/input
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/input/default.tsx'
+import DefaultSrc from '../../examples/input/default.tsx?raw'
+
+The Input is a styled `<input>`. It accepts all native input attributes plus
+LightUI conventions: `isDisabled`, `isInvalid`, `startContent`, `endContent`,
+`classNames` for slot overrides.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Input } from 'lightui/input'
+
+<Input placeholder="..." />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="input/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+Accepts every native `<input>` attribute (`type`, `value`, `placeholder`, etc.),
+plus:
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md" | "lg" | "mono"', default: '"md"', description: 'Height + text size. "mono" uses JetBrains Mono at 16 px for code-shaped inputs.' },
+  { name: 'isInvalid', type: 'boolean', default: 'false', description: 'Switches border + text to the error palette.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables interactivity, dims to 50 %.' },
+  { name: 'isReadOnly', type: 'boolean', default: 'false', description: 'Renders the field non-editable but selectable.' },
+  { name: 'startContent', type: 'ReactNode', description: 'Element shown inside the input on the left (icon, prefix).' },
+  { name: 'endContent', type: 'ReactNode', description: 'Element shown inside the input on the right.' },
+  { name: 'classNames', type: '{ base?, input?, startContent?, endContent? }', description: 'Per-slot class overrides.' },
+]} />

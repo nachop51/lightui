@@ -1,0 +1,64 @@
+---
+name: Sheet
+description: An edge-anchored panel that slides in from any side. Desktop-first, built on Radix Dialog.
+group: overlays
+subpath: lightui/sheet
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/sheet/default.tsx'
+import DefaultSrc from '../../examples/sheet/default.tsx?raw'
+
+A Sheet is an edge-anchored panel — top, right, bottom, or left. Built on
+Radix Dialog with the `lui-sheet-anim` transform utility for the slide.
+
+For mobile-first panels with drag-to-dismiss, see [Drawer](/components/drawer).
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import {
+  Sheet, SheetTrigger, SheetContent, SheetHeader,
+  SheetTitle, SheetDescription, SheetBody, SheetFooter, SheetClose,
+} from 'lightui/sheet'
+
+<Sheet>
+  <SheetTrigger>...</SheetTrigger>
+  <SheetContent side="right">
+    <SheetHeader>
+      <SheetTitle>...</SheetTitle>
+      <SheetDescription>...</SheetDescription>
+    </SheetHeader>
+    <SheetBody>...</SheetBody>
+    <SheetFooter>...</SheetFooter>
+  </SheetContent>
+</Sheet>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="sheet/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Sheet (Root)
+
+Re-export of Radix `Dialog.Root` — supports `open`, `defaultOpen`,
+`onOpenChange`, `modal`.
+
+### SheetContent
+
+<PropsTable rows={[
+  { name: 'side', type: '"top" | "right" | "bottom" | "left"', default: '"right"', description: 'Edge the sheet slides in from.' },
+  { name: 'size', type: '"sm" | "md" | "lg" | "xl" | "full"', default: '"md"', description: 'Width (horizontal sides) or height (vertical sides) breakpoint.' },
+  { name: 'showCloseButton', type: 'boolean', default: 'true', description: 'Render the built-in top-right close X.' },
+  { name: 'closeButtonLabel', type: 'string', default: '"Close"', description: 'Accessible label for the close button.' },
+  { name: 'classNames', type: '{ overlay?, content?, header?, title?, description?, body?, footer?, closeButton? }', description: 'Per-slot class overrides.' },
+]} />

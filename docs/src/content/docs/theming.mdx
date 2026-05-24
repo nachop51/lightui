@@ -1,0 +1,159 @@
+---
+title: Theming
+description: oklch tokens, sharp corners, one violet accent — and how to extend any of it.
+order: 3
+---
+
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import { Alert } from 'lightui/alert'
+
+LightUI's visual contract is encoded as **oklch tokens** in
+`dist/styles.css`. Every color a component touches goes through one of them, so
+the entire surface theme-flips at once.
+
+## The contract
+
+- One accent color: **violet**.
+- Sharp corners — all Tailwind radius tokens are 0, with `rounded-full` as the
+  one escape hatch for circles and pills.
+- 1 px hairline borders everywhere; 2 px reserved for the emphasized
+  `segment` button variant.
+- Neutral system fonts by default — opt into Outfit Variable + JetBrains Mono Variable per the [Fonts](#fonts) section below.
+- `.dark` class on `<html>` flips both palettes — not `prefers-color-scheme`
+  alone (the system preference is read once on initial mount only).
+
+## Semantic tokens
+
+The non-negotiables. Every component class uses these names; never reach for
+raw hex.
+
+<HighlightedCode
+  language="css"
+  client:visible
+  code={`/* Surfaces */
+--color-background, --color-foreground
+--color-card, --color-card-foreground
+--color-muted, --color-muted-foreground
+--color-popover, --color-popover-foreground
+--color-accent, --color-accent-foreground
+
+/* Edges */
+--color-border, --color-input, --color-ring
+
+/* Action */
+--color-primary, --color-primary-foreground
+--color-secondary, --color-secondary-foreground
+
+/* Accent — the only chromatic family */
+--color-violet, --color-violet-foreground, --color-violet-muted
+
+/* Status pairs */
+--color-destructive, --color-info, --color-success, --color-warning, --color-error
+/* (each with a matching --color-*-foreground) */`}
+/>
+
+## Overriding tokens
+
+Override any token in your own stylesheet, after `lightui/styles.css`. Use
+oklch with the `L C H` triplet pattern.
+
+<HighlightedCode
+  language="css"
+  client:visible
+  code={`@import 'lightui/styles.css';
+
+:root {
+  --violet: 0.6 0.235 270;       /* shift the accent toward indigo */
+  --background: 1 0 0;            /* keep light bg pure white */
+}
+
+.dark {
+  --violet: 0.7 0.235 270;
+}`}
+/>
+
+<Alert variant="warning" title="Stay in oklch">
+  Tokens are stored as raw <code>L C H</code> triplets (not pre-wrapped in
+  <code>oklch(…)</code>) so the slash-alpha pattern works:
+  <code>oklch(var(--violet) / 0.1)</code>. Don't pre-compute to hex.
+</Alert>
+
+## Fonts
+
+The library never imports a font file. Two CSS variables drive everything:
+
+- `--font-sans` — body, paragraphs, captions, form controls.
+- `--font-mono` — titles, data, code blocks, keyboard hints.
+
+Both default to neutral system stacks, so LightUI works out of the box
+with whatever your platform provides. You choose the typeface.
+
+### Option A — canonical LightUI (recommended)
+
+The opinionated default: **Outfit Variable** for sans, **JetBrains Mono
+Variable** for mono. Install via `@fontsource`, import once, then point
+the tokens at the family names.
+
+<HighlightedCode
+  client:visible
+  language="sh"
+  code="bun add @fontsource-variable/outfit @fontsource-variable/jetbrains-mono"
+/>
+
+<HighlightedCode
+  client:visible
+  language="ts"
+  code={`import '@fontsource-variable/outfit'
+import '@fontsource-variable/jetbrains-mono'`}
+/>
+
+<HighlightedCode
+  client:visible
+  language="css"
+  code={`@import 'tailwindcss';
+@import 'lightui/styles.css';
+
+:root {
+  --font-sans: 'Outfit Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+}`}
+/>
+
+### Option B — your own fonts
+
+Any source works — Google Fonts `<link>` tags, self-hosted `@font-face`,
+a variable-font package of your choice. Just point the two tokens at the
+family names you registered.
+
+<HighlightedCode
+  client:visible
+  language="html"
+  code={`<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />`}
+/>
+
+<HighlightedCode
+  client:visible
+  language="css"
+  code={`:root {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  /* --font-mono left alone → falls back to the system mono stack */
+}`}
+/>
+
+### Option C — system fonts only
+
+Don't override anything. The library defaults read whatever the OS
+serves (SF Pro on macOS, Segoe UI on Windows, Roboto on Android, etc.)
+for sans, and Menlo / Consolas / SF Mono for code. Zero font payload.
+
+## Sharp corners
+
+The Tailwind v4 `@theme inline` block in `lightui/styles.css` sets every
+radius token to `0`. So `rounded`, `rounded-md`, `rounded-lg`, … all collapse
+to zero. The components are written with their normal `rounded-md` /
+`rounded-lg` classes — the override does the work, so you don't have to strip
+them at call sites.
+
+The only round shapes (all `rounded-full`): avatars, the title accent pill,
+the live status dot, and the scrollbar thumb.

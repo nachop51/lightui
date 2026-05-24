@@ -1,0 +1,39 @@
+---
+name: Separator
+description: A 1px hairline divider that respects horizontal or vertical orientation.
+group: layout
+subpath: lightui/separator
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/separator/default.tsx'
+import DefaultSrc from '../../examples/separator/default.tsx?raw'
+
+A semantic hairline divider built on Radix Separator. Vertical separators use
+`self-stretch` so they fill flex parents without needing an explicit height.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Separator } from 'lightui/separator'
+
+<Separator orientation="horizontal" />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="separator/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'orientation', type: '"horizontal" | "vertical"', default: '"horizontal"', description: 'Layout axis.' },
+  { name: 'decorative', type: 'boolean', default: 'true', description: 'When true, the separator is hidden from assistive tech (purely visual).' },
+]} />

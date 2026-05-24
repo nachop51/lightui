@@ -1,0 +1,53 @@
+---
+import DocPage from '../layouts/DocPage.astro'
+import { getCollection } from 'astro:content'
+import { Card, CardBody } from 'lightui/card'
+
+const components = (await getCollection('components')).sort((a, b) =>
+  a.data.name.localeCompare(b.data.name),
+)
+---
+
+<DocPage title="LightUI" description="Minimalistic, sharp, animated React UI library — violet accent, oklch tokens, Tailwind v4." pathname="/" kind="home">
+  <section class="not-prose flex flex-col gap-6 py-6">
+    <div class="flex flex-wrap items-center gap-3">
+      <a
+        href="/docs/installation"
+        class="lui-btn-press inline-flex h-10 cursor-pointer items-center gap-2 bg-violet px-4 text-sm font-medium text-violet-foreground shadow-sm hover:bg-violet/90 hover:shadow"
+      >
+        Get started
+        <span class="text-base">→</span>
+      </a>
+      <a
+        href="/components"
+        class="lui-btn-press inline-flex h-10 cursor-pointer items-center gap-2 border border-input bg-transparent px-4 text-sm font-medium text-foreground hover:border-violet/50 hover:bg-violet/5 hover:text-violet"
+      >
+        Browse components
+      </a>
+    </div>
+  </section>
+
+  <section class="not-prose mt-8">
+    <div class="mb-3 flex items-center gap-2">
+      <span aria-hidden class="size-1.5 rounded-full bg-violet"></span>
+      <span class="text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+        Components · {components.length}
+      </span>
+    </div>
+    <div class="grid gap-px overflow-hidden border border-border bg-border sm:grid-cols-2 lg:grid-cols-3">
+      {components.map((c) => (
+        <a
+          href={`/components/${c.id}`}
+          class="group relative block bg-background p-5 transition-colors hover:bg-violet-muted/40"
+        >
+          <span
+            aria-hidden
+            class="absolute inset-x-0 top-0 h-px origin-left scale-x-0 bg-violet transition-transform duration-300 ease-out group-hover:scale-x-100"
+          ></span>
+          <p class="font-mono text-sm font-semibold tracking-tight">{c.data.name}</p>
+          <p class="mt-1 line-clamp-2 text-xs text-muted-foreground">{c.data.description}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+</DocPage>

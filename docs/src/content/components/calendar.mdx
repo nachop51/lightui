@@ -1,0 +1,86 @@
+---
+name: Calendar
+description: A locale-aware date picker grid backed by react-aria-components and @internationalized/date.
+group: date-time
+subpath: lightui/calendar
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import Default from '../../examples/calendar/default.tsx'
+import DefaultSrc from '../../examples/calendar/default.tsx?raw'
+import Range from '../../examples/calendar/range.tsx'
+import RangeSrc from '../../examples/calendar/range.tsx?raw'
+import WithValue from '../../examples/calendar/with-value.tsx'
+import WithValueSrc from '../../examples/calendar/with-value.tsx?raw'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import { Alert } from 'lightui/alert'
+
+The Calendar wraps react-aria-components' `Calendar` primitive. Values are
+`@internationalized/date` types (`CalendarDate`, `CalendarDateTime`,
+`ZonedDateTime`) — not JS `Date`, which silently corrupts across timezones.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Calendar, RangeCalendar } from 'lightui/calendar'
+
+<Calendar aria-label="..." />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="calendar/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## Controlled
+
+Pair with `useState` and `value` / `onChange`. Convert to a native `Date` only
+at API boundaries via `value.toDate(timeZone)`.
+
+<ExampleFrame client:load source={WithValueSrc} filename="calendar/with-value.tsx">
+  <WithValue client:load />
+</ExampleFrame>
+
+## Range
+
+`RangeCalendar` selects a start + end. The selected span is rendered as a
+single bracket with rounded outer corners.
+
+<ExampleFrame client:load source={RangeSrc} filename="calendar/range.tsx">
+  <Range client:load />
+</ExampleFrame>
+
+<Alert variant="tip" title="Date arithmetic">
+  Use the chainable helpers from <code>@internationalized/date</code> —
+  <code>{`date.add({ days: 7 })`}</code>,&nbsp;
+  <code>date.cycle('day', 1)</code>,&nbsp;
+  <code>{`date.set({ month: 1 })`}</code>. They're DST-safe and locale-aware.
+</Alert>
+
+## API
+
+### Calendar
+
+Wraps [react-aria-components' `Calendar`](https://react-spectrum.adobe.com/react-aria/Calendar.html);
+inherits all its props. The most useful ones:
+
+<PropsTable rows={[
+  { name: 'value', type: 'CalendarDate | CalendarDateTime | ZonedDateTime | null', description: 'Controlled selected date.' },
+  { name: 'defaultValue', type: 'CalendarDate | CalendarDateTime | ZonedDateTime | null', description: 'Uncontrolled initial date.' },
+  { name: 'onChange', type: '(value) => void', description: 'Fires when the selection changes.' },
+  { name: 'minValue', type: 'DateValue', description: 'Earliest selectable date.' },
+  { name: 'maxValue', type: 'DateValue', description: 'Latest selectable date.' },
+  { name: 'isDateUnavailable', type: '(date: DateValue) => boolean', description: 'Per-day predicate to grey out blackout dates.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disable the whole grid.' },
+  { name: 'pageBehavior', type: '"single" | "visible"', default: '"visible"', description: 'How left / right arrows move the visible month range.' },
+]} />
+
+### RangeCalendar
+
+Same props as Calendar, but `value` / `defaultValue` / `onChange` operate on a
+`{ start, end }` range pair instead of a single date.

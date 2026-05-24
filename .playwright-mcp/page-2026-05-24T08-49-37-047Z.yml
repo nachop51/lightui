@@ -1,0 +1,1896 @@
+- generic:
+  - generic:
+    - generic:
+      - region "Notifications alt+T"
+      - banner:
+        - generic:
+          - generic:
+            - heading [level=1]: LightUI
+          - radiogroup:
+            - radio: Light
+            - radio [checked]: Dark
+            - radio: System (dark)
+        - paragraph: Minimalistic, sharp, animated React components. Violet accent only, sharp corners enforced, oklch tokens, Tailwind v4.
+      - generic:
+        - generic:
+          - generic: Buttons — variants
+        - generic:
+          - button: Solid
+          - button: Outline
+          - button: Ghost
+          - button: Link
+          - button: Destructive
+          - button: Segment
+      - generic:
+        - generic:
+          - generic: Buttons — sizes
+        - generic:
+          - button: xs
+          - button: sm
+          - button: md
+          - button: lg
+          - button:
+            - img
+      - generic:
+        - generic:
+          - generic: Buttons — states & content
+        - generic:
+          - button [disabled]:
+            - img
+            - text: Loading
+          - button [disabled]: Disabled
+          - button:
+            - img
+            - text: New item
+          - button:
+            - text: Next step
+            - img
+          - button: Full width
+      - generic:
+        - generic:
+          - generic: Button group
+        - generic:
+          - generic:
+            - group:
+              - button: Bold
+              - button: Italic
+              - button: Underline
+              - button: Strike
+            - group:
+              - button: Save
+              - button: Save & close
+              - button:
+                - text: More
+                - img
+            - group:
+              - button: Top
+              - button: Middle
+              - button: Bottom
+      - generic:
+        - generic:
+          - generic: Global defaults (LightUIProvider)
+        - generic:
+          - generic:
+            - generic:
+              - switch [checked]
+              - generic: "Global ripple: true"
+            - paragraph:
+              - text: Toggling this rewrites the root
+              - code: defaults.Button.ripple
+              - text: "on"
+              - code: <LightUIProvider>
+              - text: . All buttons below honor it. Any explicit
+              - code: ripple
+              - text: prop on a single button still wins.
+            - generic:
+              - button: Inherits global
+              - button: Outline (inherits)
+              - button: Forced on (ripple)
+              - button: Forced off (ripple=false)
+            - paragraph: "Nested provider with its own defaults:"
+            - generic:
+              - button: Inherits nested
+              - button: Outline
+              - button: Ghost
+      - generic:
+        - generic:
+          - generic: Label
+        - generic:
+          - generic:
+            - generic: Default label (sans, 14px medium)
+            - textbox:
+              - /placeholder: —
+          - generic:
+            - generic: Section label (12px uppercase tracked muted)
+            - textbox:
+              - /placeholder: —
+      - generic:
+        - generic:
+          - generic: Inputs — basics
+        - generic:
+          - generic:
+            - generic: Email
+            - textbox:
+              - /placeholder: you@example.com
+              - text: jane@example.com
+          - generic:
+            - generic: Invalid state
+            - textbox: not-an-email
+          - generic:
+            - generic: With start icon
+            - generic:
+              - generic:
+                - img
+              - textbox:
+                - /placeholder: Search…
+          - generic:
+            - generic: With end icon
+            - generic:
+              - textbox:
+                - /placeholder: "0.00"
+              - generic:
+                - generic: USD
+          - generic:
+            - generic: Read-only
+            - textbox: value@example.com
+          - generic:
+            - generic: Disabled
+            - textbox [disabled]:
+              - /placeholder: —
+      - generic:
+        - generic:
+          - generic: Inputs — sizes
+        - generic:
+          - generic:
+            - generic: sm
+            - textbox:
+              - /placeholder: Small input
+          - generic:
+            - generic: md (default)
+            - textbox:
+              - /placeholder: Default input
+          - generic:
+            - generic: lg
+            - textbox:
+              - /placeholder: Large input
+          - generic:
+            - generic: mono (for code / hex / ids)
+            - textbox:
+              - /placeholder: "0x1A2B3C4D"
+      - generic:
+        - generic:
+          - generic: Textarea
+        - generic:
+          - generic:
+            - generic: Notes
+            - textbox:
+              - /placeholder: Type something…
+              - text: A multi-line note. Second line.
+      - generic:
+        - generic:
+          - generic: Select
+        - generic:
+          - generic:
+            - generic: Fruit
+            - combobox [expanded]:
+              - generic: Pick a fruit
+              - img
+      - generic:
+        - generic:
+          - generic: Card
+        - generic:
+          - generic:
+            - generic:
+              - heading [level=3]: Project status
+              - paragraph: Updated 2 minutes ago.
+            - generic:
+              - paragraph: Build is green. Coverage steady. Dependencies up to date.
+            - generic:
+              - button: View report
+      - generic:
+        - generic:
+          - generic: Checkbox
+        - generic:
+          - generic:
+            - checkbox:
+              - generic:
+                - img
+            - generic: I agree to the terms
+          - generic:
+            - checkbox [checked]:
+              - generic:
+                - img
+            - generic: sm
+          - generic:
+            - checkbox [checked]:
+              - generic:
+                - img
+            - generic: md
+          - generic:
+            - checkbox [checked]:
+              - generic:
+                - img
+            - generic: lg
+          - generic:
+            - checkbox [checked=mixed]:
+              - generic:
+                - img
+            - generic: Indeterminate
+          - generic:
+            - checkbox [disabled]:
+              - generic:
+                - img
+            - generic: Disabled
+      - generic:
+        - generic:
+          - generic: Switch
+        - generic:
+          - generic:
+            - switch [checked]
+            - generic: Push notifications
+          - generic:
+            - switch [checked]
+            - generic: sm
+          - generic:
+            - switch [checked]
+            - generic: md
+          - generic:
+            - switch [checked]
+            - generic: lg
+          - generic:
+            - switch [disabled]
+            - generic: Disabled
+      - generic:
+        - generic:
+          - generic: Badge / Chip
+        - generic:
+          - generic: Subtle
+          - generic: Solid
+          - generic: Outline
+          - generic: Success
+          - generic: Warning
+          - generic: Error
+          - generic: Info
+          - checkbox [checked]:
+            - generic:
+              - generic:
+                - img
+            - generic: TypeScript
+          - checkbox:
+            - generic:
+              - generic:
+                - img
+            - generic: ESM
+          - checkbox:
+            - generic:
+              - generic:
+                - img
+            - generic: React Server Components
+      - generic:
+        - generic:
+          - generic: Segmented control
+        - generic:
+          - generic:
+            - generic: Framework
+            - radiogroup:
+              - radio [checked]: React
+              - radio: Solid
+              - radio: Svelte
+      - generic:
+        - generic:
+          - generic: Tooltip — variants
+        - generic:
+          - button: Default
+          - button: Solid
+          - button: Accent
+          - button: Muted
+      - generic:
+        - generic:
+          - generic: Tooltip — sizes & sides
+        - generic:
+          - button: sm tooltip
+          - button: md tooltip
+          - button: lg tooltip
+          - button: top
+          - button: right
+          - button: bottom
+          - button: left
+      - generic:
+        - generic:
+          - generic: CopyButton
+        - generic:
+          - button:
+            - img
+            - text: Copy
+          - button:
+            - img
+            - text: Copy hex
+          - button [disabled]:
+            - img
+            - text: Copy
+      - generic:
+        - generic:
+          - generic: Separator
+        - generic:
+          - generic:
+            - generic:
+              - paragraph: Above the line
+              - paragraph: Below the line
+            - generic:
+              - generic: Left
+              - generic: Middle
+              - generic: Right
+      - generic:
+        - generic:
+          - generic: Dialog — sizes
+        - generic:
+          - button: sm
+          - button: md (default)
+          - button: lg
+          - button: xl
+      - generic:
+        - generic:
+          - generic: Popover
+        - generic:
+          - button: md (default)
+          - button: sm
+          - button: lg
+          - button: right side
+      - generic:
+        - generic:
+          - generic: Dropdown menu
+        - generic:
+          - button:
+            - text: Sort
+            - img
+      - generic:
+        - generic:
+          - generic: Tabs
+        - generic:
+          - generic:
+            - generic:
+              - tablist:
+                - tab [selected]: Overview
+                - tab: Metrics
+                - tab: Activity
+              - tabpanel:
+                - paragraph: Line variant. Active trigger sits over the bottom border.
+            - generic:
+              - tablist:
+                - tab [selected]: Day
+                - tab: Week
+                - tab: Month
+              - tabpanel: Solid variant. Active trigger is the violet thumb.
+            - generic:
+              - tablist:
+                - tab [selected]: All
+                - tab: Open
+                - tab: Closed
+              - tabpanel:
+                - code: fullWidth
+                - text: + lg size — triggers split the row.
+      - generic:
+        - generic:
+          - generic: Radio group
+        - generic:
+          - generic:
+            - generic:
+              - generic: Vertical (default)
+              - radiogroup:
+                - generic:
+                  - radio [checked]
+                  - generic: Hobby — free
+                - generic:
+                  - radio
+                  - generic: Pro — $12 / mo
+                - generic:
+                  - radio
+                  - generic: Team — $24 / user / mo
+            - generic:
+              - generic: Horizontal
+              - radiogroup:
+                - generic:
+                  - radio
+                  - generic: Small
+                - generic:
+                  - radio [checked]
+                  - generic: Medium
+                - generic:
+                  - radio
+                  - generic: Large
+            - generic:
+              - generic: Sizes
+              - generic:
+                - radiogroup:
+                  - generic:
+                    - radio [checked]
+                    - generic: sm A
+                  - generic:
+                    - radio
+                    - generic: sm B
+                - radiogroup:
+                  - generic:
+                    - radio [checked]
+                    - generic: md A
+                  - generic:
+                    - radio
+                    - generic: md B
+                - radiogroup:
+                  - generic:
+                    - radio [checked]
+                    - generic: lg A
+                  - generic:
+                    - radio
+                    - generic: lg B
+      - generic:
+        - generic:
+          - generic: Skeleton
+      - generic:
+        - generic:
+          - generic: Progress
+        - generic:
+          - generic:
+            - generic:
+              - generic: 25%
+              - progressbar
+            - generic:
+              - generic: 60% sm
+              - progressbar
+            - generic:
+              - generic: 90% lg
+              - progressbar
+            - generic:
+              - generic: success
+              - progressbar
+            - generic:
+              - generic: warning
+              - progressbar
+            - generic:
+              - generic: error
+              - progressbar
+            - generic:
+              - generic: ∞
+              - progressbar
+      - generic:
+        - generic:
+          - generic: Accordion
+        - generic:
+          - generic:
+            - generic:
+              - generic: Variants — single (default)
+              - generic:
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Default — Is it sharp?
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Is it animated?
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Single-open by default
+                        - img
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Bordered
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Heavier chrome
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Padded triggers
+                        - img
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Ghost
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Chrome-free
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Quietest look
+                        - img
+            - generic:
+              - generic: Multiple — open many at once
+              - generic:
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Default + multiple
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Try opening this too
+                        - img
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - button [expanded]:
+                        - text: Bordered + multiple
+                        - img
+                    - region:
+                      - generic:
+                        - text: Open by default via
+                        - code: "defaultValue={['a']}"
+                        - text: .
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: And another
+                        - img
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Ghost + multiple
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Both open together
+                        - img
+            - generic:
+              - generic: Sizes — sm · md · lg
+              - generic:
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Small
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Compact rows
+                        - img
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Medium
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Balanced
+                        - img
+                - generic:
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Large
+                        - img
+                  - generic:
+                    - heading [level=3]:
+                      - button:
+                        - text: Hero-style FAQ
+                        - img
+      - generic:
+        - generic:
+          - generic: Alert dialog
+        - generic:
+          - generic:
+            - button: Default
+            - button: Destructive
+      - generic:
+        - generic:
+          - generic: Toast
+        - generic:
+          - generic:
+            - button: Default
+            - button: Success
+            - button: Error
+            - button: Warning
+            - button: Promise
+      - generic:
+        - generic:
+          - generic: Sheet
+        - generic:
+          - generic:
+            - button: From right
+            - button: From left
+            - button: From top
+            - button: From bottom
+            - button: Right · lg
+      - generic:
+        - generic:
+          - generic: Drawer
+        - generic:
+          - generic:
+            - button: From bottom
+            - button: From top
+      - generic:
+        - generic:
+          - generic: Calendar
+        - generic:
+          - generic:
+            - application:
+              - generic:
+                - heading [level=2]: Single date, May 2026
+              - generic:
+                - button:
+                  - img
+                - heading [level=2]: May 2026
+                - button:
+                  - img
+              - generic:
+                - generic:
+                  - grid:
+                    - rowgroup:
+                      - row:
+                        - columnheader: S
+                        - columnheader: M
+                        - columnheader: T
+                        - columnheader: W
+                        - columnheader: T
+                        - columnheader: F
+                        - columnheader: S
+                    - rowgroup:
+                      - row:
+                        - gridcell [disabled]:
+                          - button [disabled]: "26"
+                        - gridcell [disabled]:
+                          - button [disabled]: "27"
+                        - gridcell [disabled]:
+                          - button [disabled]: "28"
+                        - gridcell [disabled]:
+                          - button [disabled]: "29"
+                        - gridcell [disabled]:
+                          - button [disabled]: "30"
+                        - gridcell:
+                          - button: "1"
+                        - gridcell:
+                          - button: "2"
+                      - row:
+                        - gridcell:
+                          - button: "3"
+                        - gridcell:
+                          - button: "4"
+                        - gridcell:
+                          - button: "5"
+                        - gridcell:
+                          - button: "6"
+                        - gridcell:
+                          - button: "7"
+                        - gridcell:
+                          - button: "8"
+                        - gridcell:
+                          - button: "9"
+                      - row:
+                        - gridcell:
+                          - button: "10"
+                        - gridcell:
+                          - button: "11"
+                        - gridcell:
+                          - button: "12"
+                        - gridcell:
+                          - button: "13"
+                        - gridcell:
+                          - button: "14"
+                        - gridcell:
+                          - button: "15"
+                        - gridcell:
+                          - button: "16"
+                      - row:
+                        - gridcell:
+                          - button: "17"
+                        - gridcell:
+                          - button: "18"
+                        - gridcell:
+                          - button: "19"
+                        - gridcell:
+                          - button: "20"
+                        - gridcell:
+                          - button: "21"
+                        - gridcell:
+                          - button: "22"
+                        - gridcell:
+                          - button: "23"
+                      - row:
+                        - gridcell:
+                          - button: "24"
+                        - gridcell:
+                          - button: "25"
+                        - gridcell:
+                          - button: "26"
+                        - gridcell:
+                          - button: "27"
+                        - gridcell:
+                          - button: "28"
+                        - gridcell:
+                          - button: "29"
+                        - gridcell:
+                          - button: "30"
+                      - row:
+                        - gridcell:
+                          - button: "31"
+                        - gridcell [disabled]:
+                          - button [disabled]: "1"
+                        - gridcell [disabled]:
+                          - button [disabled]: "2"
+                        - gridcell [disabled]:
+                          - button [disabled]: "3"
+                        - gridcell [disabled]:
+                          - button [disabled]: "4"
+                        - gridcell [disabled]:
+                          - button [disabled]: "5"
+                        - gridcell [disabled]:
+                          - button [disabled]: "6"
+            - application:
+              - generic:
+                - heading [level=2]: Date range, May 2026
+              - generic:
+                - button:
+                  - img
+                - heading [level=2]: May 2026
+                - button:
+                  - img
+              - generic:
+                - generic:
+                  - grid:
+                    - rowgroup:
+                      - row:
+                        - columnheader: S
+                        - columnheader: M
+                        - columnheader: T
+                        - columnheader: W
+                        - columnheader: T
+                        - columnheader: F
+                        - columnheader: S
+                    - rowgroup:
+                      - row:
+                        - gridcell [disabled]:
+                          - button [disabled]: "26"
+                        - gridcell [disabled]:
+                          - button [disabled]: "27"
+                        - gridcell [disabled]:
+                          - button [disabled]: "28"
+                        - gridcell [disabled]:
+                          - button [disabled]: "29"
+                        - gridcell [disabled]:
+                          - button [disabled]: "30"
+                        - gridcell:
+                          - button: "1"
+                        - gridcell:
+                          - button: "2"
+                      - row:
+                        - gridcell:
+                          - button: "3"
+                        - gridcell:
+                          - button: "4"
+                        - gridcell:
+                          - button: "5"
+                        - gridcell:
+                          - button: "6"
+                        - gridcell:
+                          - button: "7"
+                        - gridcell:
+                          - button: "8"
+                        - gridcell:
+                          - button: "9"
+                      - row:
+                        - gridcell:
+                          - button: "10"
+                        - gridcell:
+                          - button: "11"
+                        - gridcell:
+                          - button: "12"
+                        - gridcell:
+                          - button: "13"
+                        - gridcell:
+                          - button: "14"
+                        - gridcell:
+                          - button: "15"
+                        - gridcell:
+                          - button: "16"
+                      - row:
+                        - gridcell:
+                          - button: "17"
+                        - gridcell:
+                          - button: "18"
+                        - gridcell:
+                          - button: "19"
+                        - gridcell:
+                          - button: "20"
+                        - gridcell:
+                          - button: "21"
+                        - gridcell:
+                          - button: "22"
+                        - gridcell:
+                          - button: "23"
+                      - row:
+                        - gridcell:
+                          - button: "24"
+                        - gridcell:
+                          - button: "25"
+                        - gridcell:
+                          - button: "26"
+                        - gridcell:
+                          - button: "27"
+                        - gridcell:
+                          - button: "28"
+                        - gridcell:
+                          - button: "29"
+                        - gridcell:
+                          - button: "30"
+                      - row:
+                        - gridcell:
+                          - button: "31"
+                        - gridcell [disabled]:
+                          - button [disabled]: "1"
+                        - gridcell [disabled]:
+                          - button [disabled]: "2"
+                        - gridcell [disabled]:
+                          - button [disabled]: "3"
+                        - gridcell [disabled]:
+                          - button [disabled]: "4"
+                        - gridcell [disabled]:
+                          - button [disabled]: "5"
+                        - gridcell [disabled]:
+                          - button [disabled]: "6"
+          - generic:
+            - application:
+              - generic:
+                - heading [level=2]: Dropdown nav, May 2026
+              - generic:
+                - button:
+                  - img
+                - generic:
+                  - generic:
+                    - generic: May
+                    - img
+                    - combobox
+                  - generic:
+                    - generic: "2026"
+                    - img
+                    - combobox
+                - button:
+                  - img
+              - generic:
+                - generic:
+                  - grid:
+                    - rowgroup:
+                      - row:
+                        - columnheader: S
+                        - columnheader: M
+                        - columnheader: T
+                        - columnheader: W
+                        - columnheader: T
+                        - columnheader: F
+                        - columnheader: S
+                    - rowgroup:
+                      - row:
+                        - gridcell [disabled]:
+                          - button [disabled]: "26"
+                        - gridcell [disabled]:
+                          - button [disabled]: "27"
+                        - gridcell [disabled]:
+                          - button [disabled]: "28"
+                        - gridcell [disabled]:
+                          - button [disabled]: "29"
+                        - gridcell [disabled]:
+                          - button [disabled]: "30"
+                        - gridcell:
+                          - button: "1"
+                        - gridcell:
+                          - button: "2"
+                      - row:
+                        - gridcell:
+                          - button: "3"
+                        - gridcell:
+                          - button: "4"
+                        - gridcell:
+                          - button: "5"
+                        - gridcell:
+                          - button: "6"
+                        - gridcell:
+                          - button: "7"
+                        - gridcell:
+                          - button: "8"
+                        - gridcell:
+                          - button: "9"
+                      - row:
+                        - gridcell:
+                          - button: "10"
+                        - gridcell:
+                          - button: "11"
+                        - gridcell:
+                          - button: "12"
+                        - gridcell:
+                          - button: "13"
+                        - gridcell:
+                          - button: "14"
+                        - gridcell:
+                          - button: "15"
+                        - gridcell:
+                          - button: "16"
+                      - row:
+                        - gridcell:
+                          - button: "17"
+                        - gridcell:
+                          - button: "18"
+                        - gridcell:
+                          - button: "19"
+                        - gridcell:
+                          - button: "20"
+                        - gridcell:
+                          - button: "21"
+                        - gridcell:
+                          - button: "22"
+                        - gridcell:
+                          - button: "23"
+                      - row:
+                        - gridcell:
+                          - button: "24"
+                        - gridcell:
+                          - button: "25"
+                        - gridcell:
+                          - button: "26"
+                        - gridcell:
+                          - button: "27"
+                        - gridcell:
+                          - button: "28"
+                        - gridcell:
+                          - button: "29"
+                        - gridcell:
+                          - button: "30"
+                      - row:
+                        - gridcell:
+                          - button: "31"
+                        - gridcell [disabled]:
+                          - button [disabled]: "1"
+                        - gridcell [disabled]:
+                          - button [disabled]: "2"
+                        - gridcell [disabled]:
+                          - button [disabled]: "3"
+                        - gridcell [disabled]:
+                          - button [disabled]: "4"
+                        - gridcell [disabled]:
+                          - button [disabled]: "5"
+                        - gridcell [disabled]:
+                          - button [disabled]: "6"
+            - application:
+              - generic:
+                - heading [level=2]: Unavailable 13th, May 2026
+              - generic:
+                - button:
+                  - img
+                - heading [level=2]: May 2026
+                - button:
+                  - img
+              - generic:
+                - generic:
+                  - grid:
+                    - rowgroup:
+                      - row:
+                        - columnheader: S
+                        - columnheader: M
+                        - columnheader: T
+                        - columnheader: W
+                        - columnheader: T
+                        - columnheader: F
+                        - columnheader: S
+                    - rowgroup:
+                      - row:
+                        - gridcell [disabled]:
+                          - button [disabled]: "26"
+                        - gridcell [disabled]:
+                          - button [disabled]: "27"
+                        - gridcell [disabled]:
+                          - button [disabled]: "28"
+                        - gridcell [disabled]:
+                          - button [disabled]: "29"
+                        - gridcell [disabled]:
+                          - button [disabled]: "30"
+                        - gridcell:
+                          - button: "1"
+                        - gridcell:
+                          - button: "2"
+                      - row:
+                        - gridcell:
+                          - button: "3"
+                        - gridcell:
+                          - button: "4"
+                        - gridcell:
+                          - button: "5"
+                        - gridcell:
+                          - button: "6"
+                        - gridcell:
+                          - button: "7"
+                        - gridcell:
+                          - button: "8"
+                        - gridcell:
+                          - button: "9"
+                      - row:
+                        - gridcell:
+                          - button: "10"
+                        - gridcell:
+                          - button: "11"
+                        - gridcell:
+                          - button: "12"
+                        - gridcell [disabled]:
+                          - button [disabled]: "13"
+                        - gridcell:
+                          - button: "14"
+                        - gridcell:
+                          - button: "15"
+                        - gridcell:
+                          - button: "16"
+                      - row:
+                        - gridcell:
+                          - button: "17"
+                        - gridcell:
+                          - button: "18"
+                        - gridcell:
+                          - button: "19"
+                        - gridcell:
+                          - button: "20"
+                        - gridcell:
+                          - button: "21"
+                        - gridcell:
+                          - button: "22"
+                        - gridcell:
+                          - button: "23"
+                      - row:
+                        - gridcell:
+                          - button: "24"
+                        - gridcell:
+                          - button: "25"
+                        - gridcell:
+                          - button: "26"
+                        - gridcell:
+                          - button: "27"
+                        - gridcell:
+                          - button: "28"
+                        - gridcell:
+                          - button: "29"
+                        - gridcell:
+                          - button: "30"
+                      - row:
+                        - gridcell:
+                          - button: "31"
+                        - gridcell [disabled]:
+                          - button [disabled]: "1"
+                        - gridcell [disabled]:
+                          - button [disabled]: "2"
+                        - gridcell [disabled]:
+                          - button [disabled]: "3"
+                        - gridcell [disabled]:
+                          - button [disabled]: "4"
+                        - gridcell [disabled]:
+                          - button [disabled]: "5"
+                        - gridcell [disabled]:
+                          - button [disabled]: "6"
+            - generic:
+              - application:
+                - generic:
+                  - heading [level=2]: Larger cells, May 2026
+                - generic:
+                  - button:
+                    - img
+                  - heading [level=2]: May 2026
+                  - button:
+                    - img
+                - generic:
+                  - generic:
+                    - grid:
+                      - rowgroup:
+                        - row:
+                          - columnheader: S
+                          - columnheader: M
+                          - columnheader: T
+                          - columnheader: W
+                          - columnheader: T
+                          - columnheader: F
+                          - columnheader: S
+                      - rowgroup:
+                        - row:
+                          - gridcell [disabled]:
+                            - button [disabled]: "26"
+                          - gridcell [disabled]:
+                            - button [disabled]: "27"
+                          - gridcell [disabled]:
+                            - button [disabled]: "28"
+                          - gridcell [disabled]:
+                            - button [disabled]: "29"
+                          - gridcell [disabled]:
+                            - button [disabled]: "30"
+                          - gridcell:
+                            - button: "1"
+                          - gridcell:
+                            - button: "2"
+                        - row:
+                          - gridcell:
+                            - button: "3"
+                          - gridcell:
+                            - button: "4"
+                          - gridcell:
+                            - button: "5"
+                          - gridcell:
+                            - button: "6"
+                          - gridcell:
+                            - button: "7"
+                          - gridcell:
+                            - button: "8"
+                          - gridcell:
+                            - button: "9"
+                        - row:
+                          - gridcell:
+                            - button: "10"
+                          - gridcell:
+                            - button: "11"
+                          - gridcell:
+                            - button: "12"
+                          - gridcell:
+                            - button: "13"
+                          - gridcell:
+                            - button: "14"
+                          - gridcell:
+                            - button: "15"
+                          - gridcell:
+                            - button: "16"
+                        - row:
+                          - gridcell:
+                            - button: "17"
+                          - gridcell:
+                            - button: "18"
+                          - gridcell:
+                            - button: "19"
+                          - gridcell:
+                            - button: "20"
+                          - gridcell:
+                            - button: "21"
+                          - gridcell:
+                            - button: "22"
+                          - gridcell:
+                            - button: "23"
+                        - row:
+                          - gridcell:
+                            - button: "24"
+                          - gridcell:
+                            - button: "25"
+                          - gridcell:
+                            - button: "26"
+                          - gridcell:
+                            - button: "27"
+                          - gridcell:
+                            - button: "28"
+                          - gridcell:
+                            - button: "29"
+                          - gridcell:
+                            - button: "30"
+                        - row:
+                          - gridcell:
+                            - button: "31"
+                          - gridcell [disabled]:
+                            - button [disabled]: "1"
+                          - gridcell [disabled]:
+                            - button [disabled]: "2"
+                          - gridcell [disabled]:
+                            - button [disabled]: "3"
+                          - gridcell [disabled]:
+                            - button [disabled]: "4"
+                          - gridcell [disabled]:
+                            - button [disabled]: "5"
+                          - gridcell [disabled]:
+                            - button [disabled]: "6"
+          - generic:
+            - application:
+              - generic:
+                - heading [level=2]: Two-month range, May to June 2026
+              - generic:
+                - button:
+                  - img
+                - heading [level=2]: May – June 2026
+                - button:
+                  - img
+              - generic:
+                - generic:
+                  - generic: May 2026
+                  - grid:
+                    - rowgroup:
+                      - row:
+                        - columnheader: S
+                        - columnheader: M
+                        - columnheader: T
+                        - columnheader: W
+                        - columnheader: T
+                        - columnheader: F
+                        - columnheader: S
+                    - rowgroup:
+                      - row:
+                        - gridcell [disabled]:
+                          - button [disabled]: "26"
+                        - gridcell [disabled]:
+                          - button [disabled]: "27"
+                        - gridcell [disabled]:
+                          - button [disabled]: "28"
+                        - gridcell [disabled]:
+                          - button [disabled]: "29"
+                        - gridcell [disabled]:
+                          - button [disabled]: "30"
+                        - gridcell:
+                          - button: "1"
+                        - gridcell:
+                          - button: "2"
+                      - row:
+                        - gridcell:
+                          - button: "3"
+                        - gridcell:
+                          - button: "4"
+                        - gridcell:
+                          - button: "5"
+                        - gridcell:
+                          - button: "6"
+                        - gridcell:
+                          - button: "7"
+                        - gridcell:
+                          - button: "8"
+                        - gridcell:
+                          - button: "9"
+                      - row:
+                        - gridcell:
+                          - button: "10"
+                        - gridcell:
+                          - button: "11"
+                        - gridcell:
+                          - button: "12"
+                        - gridcell:
+                          - button: "13"
+                        - gridcell:
+                          - button: "14"
+                        - gridcell:
+                          - button: "15"
+                        - gridcell:
+                          - button: "16"
+                      - row:
+                        - gridcell:
+                          - button: "17"
+                        - gridcell:
+                          - button: "18"
+                        - gridcell:
+                          - button: "19"
+                        - gridcell:
+                          - button: "20"
+                        - gridcell:
+                          - button: "21"
+                        - gridcell:
+                          - button: "22"
+                        - gridcell:
+                          - button: "23"
+                      - row:
+                        - gridcell:
+                          - button: "24"
+                        - gridcell:
+                          - button: "25"
+                        - gridcell:
+                          - button: "26"
+                        - gridcell:
+                          - button: "27"
+                        - gridcell:
+                          - button: "28"
+                        - gridcell:
+                          - button: "29"
+                        - gridcell:
+                          - button: "30"
+                      - row:
+                        - gridcell:
+                          - button: "31"
+                        - gridcell:
+                          - button: "1"
+                        - gridcell:
+                          - button: "2"
+                        - gridcell:
+                          - button: "3"
+                        - gridcell:
+                          - button: "4"
+                        - gridcell:
+                          - button: "5"
+                        - gridcell:
+                          - button: "6"
+                - generic:
+                  - generic: June 2026
+                  - grid:
+                    - rowgroup:
+                      - row:
+                        - columnheader: S
+                        - columnheader: M
+                        - columnheader: T
+                        - columnheader: W
+                        - columnheader: T
+                        - columnheader: F
+                        - columnheader: S
+                    - rowgroup:
+                      - row:
+                        - gridcell:
+                          - button: "31"
+                        - gridcell:
+                          - button: "1"
+                        - gridcell:
+                          - button: "2"
+                        - gridcell:
+                          - button: "3"
+                        - gridcell:
+                          - button: "4"
+                        - gridcell:
+                          - button: "5"
+                        - gridcell:
+                          - button: "6"
+                      - row:
+                        - gridcell:
+                          - button: "7"
+                        - gridcell:
+                          - button: "8"
+                        - gridcell:
+                          - button: "9"
+                        - gridcell:
+                          - button: "10"
+                        - gridcell:
+                          - button: "11"
+                        - gridcell:
+                          - button: "12"
+                        - gridcell:
+                          - button: "13"
+                      - row:
+                        - gridcell:
+                          - button: "14"
+                        - gridcell:
+                          - button: "15"
+                        - gridcell:
+                          - button: "16"
+                        - gridcell:
+                          - button: "17"
+                        - gridcell:
+                          - button: "18"
+                        - gridcell:
+                          - button: "19"
+                        - gridcell:
+                          - button: "20"
+                      - row:
+                        - gridcell:
+                          - button: "21"
+                        - gridcell:
+                          - button: "22"
+                        - gridcell:
+                          - button: "23"
+                        - gridcell:
+                          - button: "24"
+                        - gridcell:
+                          - button: "25"
+                        - gridcell:
+                          - button: "26"
+                        - gridcell:
+                          - button: "27"
+                      - row:
+                        - gridcell:
+                          - button: "28"
+                        - gridcell:
+                          - button: "29"
+                        - gridcell:
+                          - button: "30"
+                        - gridcell [disabled]:
+                          - button [disabled]: "1"
+                        - gridcell [disabled]:
+                          - button [disabled]: "2"
+                        - gridcell [disabled]:
+                          - button [disabled]: "3"
+                        - gridcell [disabled]:
+                          - button [disabled]: "4"
+      - generic:
+        - generic:
+          - generic: Date / time inputs (segmented)
+        - generic:
+          - generic:
+            - generic:
+              - generic: Date
+              - generic:
+                - group:
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+            - generic:
+              - textbox
+            - generic:
+              - generic: Time
+              - generic:
+                - group:
+                  - spinbutton: ––
+                  - generic: ":"
+                  - spinbutton: ––
+                  - spinbutton: AM
+            - generic:
+              - generic: Date range
+              - group:
+                - generic:
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                  - generic: –
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+            - generic:
+              - generic: With invalid
+              - generic:
+                - group:
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+              - generic: Pick another day
+            - generic:
+              - textbox
+            - generic:
+              - generic: Disabled
+              - generic:
+                - group [disabled]:
+                  - spinbutton [disabled]: mm
+                  - generic: /
+                  - spinbutton [disabled]: dd
+                  - generic: /
+                  - spinbutton [disabled]: yyyy
+            - generic:
+              - textbox [disabled]
+            - generic:
+              - generic: Read-only
+              - generic:
+                - group:
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+            - generic:
+              - textbox
+      - generic:
+        - generic:
+          - generic: Date / time pickers (popover)
+        - generic:
+          - generic:
+            - generic:
+              - generic: Date picker
+              - group:
+                - spinbutton: mm
+                - generic: /
+                - spinbutton: dd
+                - generic: /
+                - spinbutton: yyyy
+                - button:
+                  - img
+            - generic:
+              - textbox
+            - generic:
+              - generic: With default
+              - group:
+                - spinbutton: "05"
+                - generic: /
+                - spinbutton: "23"
+                - generic: /
+                - spinbutton: "2026"
+                - button:
+                  - img
+            - generic:
+              - textbox: 2026-05-23
+            - generic:
+              - generic: With time (minute)
+              - group:
+                - spinbutton: "05"
+                - generic: /
+                - spinbutton: "23"
+                - generic: /
+                - spinbutton: "2026"
+                - generic: ","
+                - spinbutton: "09"
+                - generic: ":"
+                - spinbutton: "30"
+                - spinbutton: AM
+                - button:
+                  - img
+            - generic:
+              - textbox: 2026-05-23T09:30
+            - generic:
+              - generic: With time (second, 12h)
+              - group:
+                - spinbutton: "05"
+                - generic: /
+                - spinbutton: "23"
+                - generic: /
+                - spinbutton: "2026"
+                - generic: ","
+                - spinbutton: "02"
+                - generic: ":"
+                - spinbutton: "05"
+                - generic: ":"
+                - spinbutton: "00"
+                - spinbutton: PM
+                - button:
+                  - img
+            - generic:
+              - textbox: 2026-05-23T14:05
+            - generic:
+              - generic: "Zoned (NY) · hideTimeZone={false}"
+              - group:
+                - spinbutton: "05"
+                - generic: /
+                - spinbutton: "23"
+                - generic: /
+                - spinbutton: "2026"
+                - generic: ","
+                - spinbutton: "10"
+                - generic: ":"
+                - spinbutton: "00"
+                - spinbutton: AM
+                - textbox
+                - button:
+                  - img
+            - generic:
+              - textbox: 2026-05-23T18:00
+            - generic:
+              - generic: Dropdown caption + 2 months
+              - group:
+                - spinbutton: mm
+                - generic: /
+                - spinbutton: dd
+                - generic: /
+                - spinbutton: yyyy
+                - button:
+                  - img
+            - generic:
+              - textbox
+            - generic:
+              - generic: Unavailable Sundays
+              - group:
+                - spinbutton: mm
+                - generic: /
+                - spinbutton: dd
+                - generic: /
+                - spinbutton: yyyy
+                - button:
+                  - img
+            - generic:
+              - textbox
+            - generic:
+              - generic: Date range picker
+              - group:
+                - generic:
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                  - generic: –
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                - button:
+                  - img
+            - generic:
+              - generic: Range · 2 months
+              - group:
+                - generic:
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                  - generic: –
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                - button:
+                  - img
+            - generic:
+              - generic: Range with presets
+              - group:
+                - generic:
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                  - generic: –
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                - button:
+                  - img
+            - generic:
+              - generic: Range 3–14 days
+              - group:
+                - generic:
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                  - generic: –
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                - button:
+                  - img
+            - generic:
+              - generic: Range with time (minute)
+              - group:
+                - generic:
+                  - spinbutton: "05"
+                  - generic: /
+                  - spinbutton: "23"
+                  - generic: /
+                  - spinbutton: "2026"
+                  - generic: ","
+                  - spinbutton: "09"
+                  - generic: ":"
+                  - spinbutton: "00"
+                  - spinbutton: AM
+                  - generic: –
+                  - spinbutton: "05"
+                  - generic: /
+                  - spinbutton: "25"
+                  - generic: /
+                  - spinbutton: "2026"
+                  - generic: ","
+                  - spinbutton: "05"
+                  - generic: ":"
+                  - spinbutton: "00"
+                  - spinbutton: PM
+                - button:
+                  - img
+            - generic:
+              - generic: Range · non-contiguous
+              - group:
+                - generic:
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                  - generic: –
+                  - spinbutton: mm
+                  - generic: /
+                  - spinbutton: dd
+                  - generic: /
+                  - spinbutton: yyyy
+                - button:
+                  - img
+            - generic:
+              - generic: Time picker (list, 24h)
+              - generic:
+                - generic:
+                  - group:
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                - button:
+                  - img
+            - generic:
+              - generic: Clock variant (12h)
+              - generic:
+                - generic:
+                  - group:
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                    - spinbutton: AM
+                - button:
+                  - img
+            - generic:
+              - generic: Clock + seconds (24h)
+              - generic:
+                - generic:
+                  - group:
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                - button:
+                  - img
+            - generic:
+              - generic: Hour only
+              - generic:
+                - generic:
+                  - group:
+                    - spinbutton: ––
+                - button:
+                  - img
+            - generic:
+              - generic: Every 5 min (12h list)
+              - generic:
+                - generic:
+                  - group:
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                    - spinbutton: AM
+                - button:
+                  - img
+            - generic:
+              - generic: ms · 1 digit
+              - generic:
+                - generic:
+                  - group:
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                  - generic: .
+                  - spinbutton: —
+                - button:
+                  - img
+            - generic:
+              - generic: ms · 2 digits (12h)
+              - generic:
+                - generic:
+                  - group:
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                    - spinbutton: AM
+                  - generic: .
+                  - spinbutton: ——
+                - button:
+                  - img
+            - generic:
+              - generic: ms · 3 digits
+              - generic:
+                - generic:
+                  - group:
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                    - generic: ":"
+                    - spinbutton: ––
+                  - generic: .
+                  - spinbutton: ———
+                - button:
+                  - img
+            - generic:
+              - generic: Business hours 9–17
+              - generic:
+                - generic:
+                  - group:
+                    - spinbutton: "12"
+                    - generic: ":"
+                    - spinbutton: "00"
+                - button:
+                  - img
+            - generic:
+              - generic: Time range (list, 24h)
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - group:
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                  - generic: –
+                  - generic:
+                    - generic:
+                      - group:
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                - button:
+                  - img
+            - generic:
+              - generic: Time range (clock, 12h)
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - group:
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                        - spinbutton: AM
+                  - generic: –
+                  - generic:
+                    - generic:
+                      - group:
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                        - spinbutton: AM
+                - button:
+                  - img
+            - generic:
+              - generic: Time range · seconds
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - group:
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                  - generic: –
+                  - generic:
+                    - generic:
+                      - group:
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                - button:
+                  - img
+            - generic:
+              - generic: Time range · ms (2 digits, 12h)
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - group:
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                        - spinbutton: AM
+                      - generic: .
+                      - spinbutton: ——
+                  - generic: –
+                  - generic:
+                    - generic:
+                      - group:
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                        - generic: ":"
+                        - spinbutton: ––
+                        - spinbutton: AM
+                      - generic: .
+                      - spinbutton: ——
+                - button:
+                  - img
+      - contentinfo: Crafted with sharp corners and one violet accent.
+  - listbox [ref=e1942]:
+    - option "Apple" [active] [ref=e1943] [cursor=pointer]:
+      - generic [ref=e1944]: Apple
+    - option "Banana" [ref=e1945] [cursor=pointer]:
+      - generic [ref=e1946]: Banana
+    - option "Cherry" [ref=e1947] [cursor=pointer]:
+      - generic [ref=e1948]: Cherry
+    - option "Dragonfruit" [ref=e1950] [cursor=pointer]:
+      - generic [ref=e1951]: Dragonfruit

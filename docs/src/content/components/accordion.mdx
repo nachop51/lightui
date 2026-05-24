@@ -1,0 +1,65 @@
+---
+name: Accordion
+description: A vertically stacked set of expandable panels. Height-animated open/close.
+group: navigation
+subpath: lightui/accordion
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/accordion/default.tsx'
+import DefaultSrc from '../../examples/accordion/default.tsx?raw'
+
+The Accordion wraps Radix Accordion. Height transitions from 0 to the natural
+content height via the `lui-accordion-content` utility, which uses Radix's
+`--radix-accordion-content-height` CSS variable.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import {
+  Accordion, AccordionItem, AccordionTrigger, AccordionContent,
+} from 'lightui/accordion'
+
+<Accordion type="single" collapsible>
+  <AccordionItem value="...">
+    <AccordionTrigger>...</AccordionTrigger>
+    <AccordionContent>...</AccordionContent>
+  </AccordionItem>
+  <AccordionItem value="...">
+    <AccordionTrigger>...</AccordionTrigger>
+    <AccordionContent>...</AccordionContent>
+  </AccordionItem>
+</Accordion>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="accordion/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Accordion (Root)
+
+<PropsTable rows={[
+  { name: 'type', type: '"single" | "multiple"', required: true, description: '"single" allows one item open at a time; "multiple" allows any combination.' },
+  { name: 'value', type: 'string | string[]', description: 'Controlled open item(s). String for single, array for multiple.' },
+  { name: 'defaultValue', type: 'string | string[]', description: 'Uncontrolled initial open item(s).' },
+  { name: 'onValueChange', type: '(value) => void', description: 'Fires when the open set changes.' },
+  { name: 'collapsible', type: 'boolean', default: 'false', description: 'When `type="single"`, allow closing the open item by clicking it.' },
+  { name: 'variant', type: '"default" | "bordered" | "ghost"', default: '"default"', description: 'Item separation style.' },
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Trigger height + padding.' },
+]} />
+
+### AccordionItem
+
+<PropsTable rows={[
+  { name: 'value', type: 'string', required: true, description: 'Unique value identifying the item.' },
+  { name: 'disabled', type: 'boolean', default: 'false', description: 'Disable just this item.' },
+]} />

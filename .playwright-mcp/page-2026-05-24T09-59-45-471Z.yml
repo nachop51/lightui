@@ -1,0 +1,69 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "light ui" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - text: light
+        - generic [ref=e7]: ui
+      - navigation [ref=e8]:
+        - link "Docs" [ref=e9] [cursor=pointer]:
+          - /url: /docs/installation
+        - link "Components" [ref=e10] [cursor=pointer]:
+          - /url: /components
+      - generic [ref=e11]:
+        - button "Search components… ⌘ K" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - generic [ref=e17]: Search components…
+          - generic [ref=e19]:
+            - generic [ref=e20]: ⌘
+            - generic [ref=e21]: +
+            - generic [ref=e22]: K
+        - link "GitHub repository" [ref=e23] [cursor=pointer]:
+          - /url: https://github.com/nachop51/lightui
+          - img [ref=e24]
+        - button "Switch to dark mode" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+  - main [ref=e30]:
+    - generic [ref=e31]:
+      - generic [ref=e33]:
+        - paragraph [ref=e34]: Component library
+        - heading "LightUI" [level=1] [ref=e36]
+        - paragraph [ref=e37]: Minimalistic, sharp, animated React UI library — violet accent, oklch tokens, Tailwind v4.
+      - article [ref=e38]:
+        - generic [ref=e40]:
+          - link "Get started →" [ref=e41] [cursor=pointer]:
+            - /url: /docs/installation
+            - text: Get started
+            - generic [ref=e42]: →
+          - link "Browse components" [ref=e43] [cursor=pointer]:
+            - /url: /components
+        - generic [ref=e44]:
+          - generic [ref=e47]: Components · 3
+          - generic [ref=e48]:
+            - link "Button Trigger an action. The button is the default tool for primary, secondary, and tertiary actions across the surface." [ref=e49] [cursor=pointer]:
+              - /url: /components/button
+              - paragraph [ref=e50]: Button
+              - paragraph [ref=e51]: Trigger an action. The button is the default tool for primary, secondary, and tertiary actions across the surface.
+            - link "Calendar A locale-aware date picker grid backed by react-aria-components and @internationalized/date." [ref=e52] [cursor=pointer]:
+              - /url: /components/calendar
+              - paragraph [ref=e53]: Calendar
+              - paragraph [ref=e54]: A locale-aware date picker grid backed by react-aria-components and @internationalized/date.
+            - link "Dialog A modal window that interrupts the user's flow to confirm a decision or collect input." [ref=e55] [cursor=pointer]:
+              - /url: /components/dialog
+              - paragraph [ref=e57]: Dialog
+              - paragraph [ref=e58]: A modal window that interrupts the user's flow to confirm a decision or collect input.
+  - generic:
+    - region "Notifications alt+T"
+  - generic [ref=e61]:
+    - button "Menu" [ref=e62]:
+      - img [ref=e64]
+      - generic: Menu
+    - button "Inspect" [ref=e68]:
+      - img [ref=e70]
+      - generic: Inspect
+    - button "Audit" [ref=e72]:
+      - img [ref=e74]
+      - generic: Audit
+    - button "Settings" [ref=e77]:
+      - img [ref=e79]
+      - generic: Settings

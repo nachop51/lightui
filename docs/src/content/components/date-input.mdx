@@ -1,0 +1,53 @@
+---
+name: Date Input
+description: A segmented date field — type into each segment, arrow keys to step. Locale-aware via @internationalized/date.
+group: date-time
+subpath: lightui/date-input
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/date-input/default.tsx'
+import DefaultSrc from '../../examples/date-input/default.tsx?raw'
+
+DateInput wraps react-aria-components' `DateField` — segmented typing UX with
+locale-aware formatting. Values are `CalendarDate` / `CalendarDateTime` /
+`ZonedDateTime` from `@internationalized/date`, not JS `Date`.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { DateInput } from 'lightui/date-input'
+
+<DateInput label="..." />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="date-input/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+Inherits all props of [RAC `DateField`](https://react-spectrum.adobe.com/react-aria/DateField.html).
+Most-used:
+
+<PropsTable rows={[
+  { name: 'label', type: 'ReactNode', description: 'Visible label rendered above the field.' },
+  { name: 'value', type: 'CalendarDate | CalendarDateTime | ZonedDateTime | null', description: 'Controlled value.' },
+  { name: 'defaultValue', type: 'CalendarDate | CalendarDateTime | ZonedDateTime | null', description: 'Uncontrolled initial value.' },
+  { name: 'onChange', type: '(value) => void', description: 'Fires when the value changes.' },
+  { name: 'minValue', type: 'DateValue', description: 'Earliest selectable date.' },
+  { name: 'maxValue', type: 'DateValue', description: 'Latest selectable date.' },
+  { name: 'granularity', type: '"day" | "hour" | "minute" | "second"', default: '"day"', description: 'Finest segment shown.' },
+  { name: 'hourCycle', type: '12 | 24', description: 'Hour clock cycle when time segments are shown.' },
+  { name: 'isInvalid', type: 'boolean', default: 'false', description: 'Switches the border + text to the error palette.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables the field.' },
+  { name: 'isReadOnly', type: 'boolean', default: 'false', description: 'Read-only mode.' },
+  { name: 'classNames', type: '{ root?, label?, field?, segment?, ... }', description: 'Per-slot class overrides.' },
+]} />

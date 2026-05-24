@@ -1,0 +1,63 @@
+---
+name: Drawer
+description: A mobile-first bottom/top panel with drag-to-dismiss and snap-point physics, powered by Vaul.
+group: overlays
+subpath: lightui/drawer
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/drawer/default.tsx'
+import DefaultSrc from '../../examples/drawer/default.tsx?raw'
+
+Drawer wraps [Vaul](https://vaul.emilkowal.ski/) which handles drag gestures
+and snap points. LightUI provides the surface treatment — hairline border,
+sharp corners, the same header/body/footer slot anatomy as Sheet and Dialog.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import {
+  Drawer, DrawerTrigger, DrawerContent, DrawerHandle,
+  DrawerHeader, DrawerTitle, DrawerDescription,
+  DrawerBody, DrawerFooter, DrawerClose,
+} from 'lightui/drawer'
+
+<Drawer>
+  <DrawerTrigger>...</DrawerTrigger>
+  <DrawerContent>
+    <DrawerHeader>
+      <DrawerTitle>...</DrawerTitle>
+      <DrawerDescription>...</DrawerDescription>
+    </DrawerHeader>
+    <DrawerBody>...</DrawerBody>
+    <DrawerFooter>...</DrawerFooter>
+  </DrawerContent>
+</Drawer>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="drawer/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Drawer (Root)
+
+Re-export of Vaul's Drawer.Root. Supports `open`, `defaultOpen`,
+`onOpenChange`, `direction` (`"bottom" | "top" | "left" | "right"`),
+`snapPoints`, `activeSnapPoint`, `dismissible`, `shouldScaleBackground`.
+
+### DrawerContent
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md" | "lg" | "full"', default: '"md"', description: 'Height (or width for left/right) breakpoint.' },
+  { name: 'showHandle', type: 'boolean', default: 'true', description: 'Render the small grab-handle bar at the top of the panel.' },
+  { name: 'classNames', type: '{ overlay?, content?, handle?, header?, title?, description?, body?, footer? }', description: 'Per-slot class overrides.' },
+]} />

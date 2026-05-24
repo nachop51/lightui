@@ -1,0 +1,352 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "light ui" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - text: light
+        - generic [ref=e7]: ui
+      - navigation [ref=e8]:
+        - link "Docs" [ref=e9] [cursor=pointer]:
+          - /url: /docs/installation
+        - link "Components" [ref=e10] [cursor=pointer]:
+          - /url: /components
+      - generic [ref=e11]:
+        - button "Search components… ⌘ K" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - generic [ref=e17]: Search components…
+          - generic [ref=e19]:
+            - generic [ref=e20]: ⌘
+            - generic [ref=e21]: +
+            - generic [ref=e22]: K
+        - link "GitHub repository" [ref=e23] [cursor=pointer]:
+          - /url: https://github.com/nachop51/lightui
+          - img [ref=e24]
+        - button "Switch to dark mode" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+  - generic [ref=e29]:
+    - complementary [ref=e30]:
+      - navigation [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e36]: Getting Started
+          - list [ref=e37]:
+            - listitem [ref=e38]:
+              - link "Introduction" [ref=e39] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e40]:
+              - link "Installation" [ref=e41] [cursor=pointer]:
+                - /url: /docs/installation
+            - listitem [ref=e42]:
+              - link "Provider" [ref=e43] [cursor=pointer]:
+                - /url: /docs/provider
+            - listitem [ref=e44]:
+              - link "Theming" [ref=e45] [cursor=pointer]:
+                - /url: /docs/theming
+            - listitem [ref=e46]:
+              - link "Dark Mode" [ref=e47] [cursor=pointer]:
+                - /url: /docs/dark-mode
+        - generic [ref=e48]:
+          - generic [ref=e51]: Layout
+          - list [ref=e52]:
+            - listitem [ref=e53]:
+              - link "Card" [ref=e54] [cursor=pointer]:
+                - /url: /components/card
+            - listitem [ref=e55]:
+              - link "Separator" [ref=e56] [cursor=pointer]:
+                - /url: /components/separator
+            - listitem [ref=e57]:
+              - link "Skeleton" [ref=e58] [cursor=pointer]:
+                - /url: /components/skeleton
+        - generic [ref=e59]:
+          - generic [ref=e62]: Buttons
+          - list [ref=e63]:
+            - listitem [ref=e64]:
+              - link "Button" [ref=e65] [cursor=pointer]:
+                - /url: /components/button
+            - listitem [ref=e66]:
+              - link "Button Group" [ref=e67] [cursor=pointer]:
+                - /url: /components/button-group
+            - listitem [ref=e68]:
+              - link "Copy Button" [ref=e69] [cursor=pointer]:
+                - /url: /components/copy-button
+        - generic [ref=e70]:
+          - generic [ref=e73]: Forms
+          - list [ref=e74]:
+            - listitem [ref=e75]:
+              - link "Input" [ref=e76] [cursor=pointer]:
+                - /url: /components/input
+            - listitem [ref=e77]:
+              - link "Textarea" [ref=e78] [cursor=pointer]:
+                - /url: /components/textarea
+            - listitem [ref=e79]:
+              - link "Label" [ref=e80] [cursor=pointer]:
+                - /url: /components/label
+            - listitem [ref=e81]:
+              - link "Checkbox" [ref=e82] [cursor=pointer]:
+                - /url: /components/checkbox
+            - listitem [ref=e83]:
+              - link "Radio Group" [ref=e84] [cursor=pointer]:
+                - /url: /components/radio-group
+            - listitem [ref=e85]:
+              - link "Switch" [ref=e86] [cursor=pointer]:
+                - /url: /components/switch
+            - listitem [ref=e87]:
+              - link "Select" [ref=e88] [cursor=pointer]:
+                - /url: /components/select
+            - listitem [ref=e89]:
+              - link "Segmented Control" [ref=e90] [cursor=pointer]:
+                - /url: /components/segmented-control
+        - generic [ref=e91]:
+          - generic [ref=e94]: Date & Time
+          - list [ref=e95]:
+            - listitem [ref=e96]:
+              - link "Calendar" [ref=e97] [cursor=pointer]:
+                - /url: /components/calendar
+            - listitem [ref=e98]:
+              - link "Date Input" [ref=e99] [cursor=pointer]:
+                - /url: /components/date-input
+            - listitem [ref=e100]:
+              - link "Date Picker" [ref=e101] [cursor=pointer]:
+                - /url: /components/date-picker
+            - listitem [ref=e102]:
+              - link "Date Range Input" [ref=e103] [cursor=pointer]:
+                - /url: /components/date-range-input
+            - listitem [ref=e104]:
+              - link "Date Range Picker" [ref=e105] [cursor=pointer]:
+                - /url: /components/date-range-picker
+            - listitem [ref=e106]:
+              - link "Time Input" [ref=e107] [cursor=pointer]:
+                - /url: /components/time-input
+            - listitem [ref=e108]:
+              - link "Time Picker" [ref=e109] [cursor=pointer]:
+                - /url: /components/time-picker
+            - listitem [ref=e110]:
+              - link "Time Range Picker" [ref=e111] [cursor=pointer]:
+                - /url: /components/time-range-picker
+        - generic [ref=e112]:
+          - generic [ref=e115]: Overlays
+          - list [ref=e116]:
+            - listitem [ref=e117]:
+              - link "Dialog" [ref=e118] [cursor=pointer]:
+                - /url: /components/dialog
+                - text: Dialog
+            - listitem [ref=e120]:
+              - link "Alert Dialog" [ref=e121] [cursor=pointer]:
+                - /url: /components/alert-dialog
+            - listitem [ref=e122]:
+              - link "Sheet" [ref=e123] [cursor=pointer]:
+                - /url: /components/sheet
+            - listitem [ref=e124]:
+              - link "Drawer" [ref=e125] [cursor=pointer]:
+                - /url: /components/drawer
+            - listitem [ref=e126]:
+              - link "Popover" [ref=e127] [cursor=pointer]:
+                - /url: /components/popover
+            - listitem [ref=e128]:
+              - link "Tooltip" [ref=e129] [cursor=pointer]:
+                - /url: /components/tooltip
+            - listitem [ref=e130]:
+              - link "Dropdown Menu" [ref=e131] [cursor=pointer]:
+                - /url: /components/dropdown-menu
+            - listitem [ref=e132]:
+              - link "Command" [ref=e133] [cursor=pointer]:
+                - /url: /components/command
+        - generic [ref=e134]:
+          - generic [ref=e137]: Navigation
+          - list [ref=e138]:
+            - listitem [ref=e139]:
+              - link "Tabs" [ref=e140] [cursor=pointer]:
+                - /url: /components/tabs
+            - listitem [ref=e141]:
+              - link "Accordion" [ref=e142] [cursor=pointer]:
+                - /url: /components/accordion
+            - listitem [ref=e143]:
+              - link "Breadcrumb" [ref=e144] [cursor=pointer]:
+                - /url: /components/breadcrumb
+        - generic [ref=e145]:
+          - generic [ref=e148]: Feedback
+          - list [ref=e149]:
+            - listitem [ref=e150]:
+              - link "Alert" [ref=e151] [cursor=pointer]:
+                - /url: /components/alert
+            - listitem [ref=e152]:
+              - link "Badge" [ref=e153] [cursor=pointer]:
+                - /url: /components/badge
+            - listitem [ref=e154]:
+              - link "Kbd" [ref=e155] [cursor=pointer]:
+                - /url: /components/kbd
+            - listitem [ref=e156]:
+              - link "Progress" [ref=e157] [cursor=pointer]:
+                - /url: /components/progress
+            - listitem [ref=e158]:
+              - link "Toast" [ref=e159] [cursor=pointer]:
+                - /url: /components/toast
+        - generic [ref=e160]:
+          - generic [ref=e163]: Data
+          - list [ref=e164]:
+            - listitem [ref=e165]:
+              - link "Table" [ref=e166] [cursor=pointer]:
+                - /url: /components/table
+            - listitem [ref=e167]:
+              - link "Code Block" [ref=e168] [cursor=pointer]:
+                - /url: /components/code-block
+    - main [ref=e169]:
+      - generic [ref=e170]:
+        - generic [ref=e172]:
+          - navigation "breadcrumb" [ref=e173]:
+            - list [ref=e174]:
+              - listitem [ref=e175]:
+                - link "Home" [ref=e176] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e177]:
+                - img [ref=e178]
+              - listitem [ref=e180]:
+                - link "Components" [ref=e181] [cursor=pointer]:
+                  - /url: /components
+              - listitem [ref=e182]:
+                - img [ref=e183]
+              - listitem [ref=e185]:
+                - generic [ref=e186]: overlays
+              - listitem [ref=e187]:
+                - img [ref=e188]
+              - listitem [ref=e190]:
+                - link "Dialog" [disabled] [ref=e191]
+          - heading "Dialog" [level=1] [ref=e194]
+          - paragraph [ref=e195]: A modal window that interrupts the user's flow to confirm a decision or collect input.
+        - article [ref=e196]:
+          - paragraph [ref=e197]:
+            - text: The Dialog wraps
+            - link "Radix Dialog" [ref=e198] [cursor=pointer]:
+              - /url: https://www.radix-ui.com/primitives/docs/components/dialog
+            - text: "with the LightUI surface: hairline border, 24 px padding, slot-based header / body / footer, built-in close button, and a focus trap. Open/close animations use the"
+            - code [ref=e199]: lui-overlay-anim
+            - text: utility which transitions opacity + scale while a dummy keyframe keeps Radix
+            - code [ref=e200]: Presence
+            - text: waiting until the close finishes.
+          - heading "Installation" [level=2] [ref=e201]
+          - generic [ref=e203]:
+            - generic [ref=e205]: tsx
+            - code [ref=e207]: "import { Dialog, DialogTrigger, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogBody, DialogFooter, DialogClose, } from 'lightui/dialog'"
+            - button "Copy" [ref=e209] [cursor=pointer]:
+              - img [ref=e210]
+              - text: Copy
+          - heading "Usage" [level=2] [ref=e213]
+          - generic [ref=e214]:
+            - tablist [ref=e215]:
+              - tab "Preview" [selected] [ref=e216] [cursor=pointer]
+              - tab "Code" [ref=e217] [cursor=pointer]
+            - tabpanel "Preview" [ref=e218]:
+              - button "Open dialog" [ref=e221] [cursor=pointer]
+          - heading "Sizes" [level=2] [ref=e222]
+          - paragraph [ref=e223]: Four width breakpoints. The dialog stays centered both axes.
+          - generic [ref=e224]:
+            - tablist [ref=e225]:
+              - tab "Preview" [selected] [ref=e226] [cursor=pointer]
+              - tab "Code" [ref=e227] [cursor=pointer]
+            - tabpanel "Preview" [ref=e228]:
+              - generic [ref=e230]:
+                - button "sm" [ref=e231] [cursor=pointer]
+                - button "md" [ref=e232] [cursor=pointer]
+                - button "lg" [ref=e233] [cursor=pointer]
+                - button "xl" [ref=e234] [cursor=pointer]
+          - alert [ref=e235]:
+            - img [ref=e237]
+            - heading "Anatomy" [level=5] [ref=e240]
+            - paragraph [ref=e242]:
+              - code [ref=e243]: DialogContent
+              - text: is the slot where the visual props live. Use the
+              - code [ref=e244]: classNames
+              - text: map to override the overlay, content, header, title, description, body, footer, or close button slots individually.
+          - heading "API" [level=2] [ref=e245]
+          - heading "Dialog (Root)" [level=3] [ref=e246]
+          - paragraph [ref=e247]:
+            - text: Re-export of Radix
+            - code [ref=e248]: Dialog.Root
+            - text: — see
+            - link "Radix docs" [ref=e249] [cursor=pointer]:
+              - /url: https://www.radix-ui.com/primitives/docs/components/dialog#root
+            - text: "for the full prop list:"
+            - code [ref=e250]: open
+            - text: ","
+            - code [ref=e251]: defaultOpen
+            - text: ","
+            - code [ref=e252]: onOpenChange
+            - text: ","
+            - code [ref=e253]: modal
+            - text: .
+          - heading "DialogContent" [level=3] [ref=e254]
+          - table [ref=e256]:
+            - rowgroup [ref=e257]:
+              - row "Prop Type Default Description" [ref=e258]:
+                - columnheader "Prop" [ref=e259]
+                - columnheader "Type" [ref=e260]
+                - columnheader "Default" [ref=e261]
+                - columnheader "Description" [ref=e262]
+            - rowgroup [ref=e263]:
+              - row "size ”sm” | “md” | “lg” | “xl\" \"md” Max-width breakpoint." [ref=e264]:
+                - cell "size" [ref=e265]:
+                  - code [ref=e266]: size
+                - cell "”sm” | “md” | “lg” | “xl\"" [ref=e267]:
+                  - code [ref=e268]: ”sm” | “md” | “lg” | “xl"
+                - cell "\"md”" [ref=e269]:
+                  - code [ref=e270]: "\"md”"
+                - cell "Max-width breakpoint." [ref=e271]
+              - row "showCloseButton boolean true Render the built-in top-right close X." [ref=e272]:
+                - cell "showCloseButton" [ref=e273]:
+                  - code [ref=e274]: showCloseButton
+                - cell "boolean" [ref=e275]:
+                  - code [ref=e276]: boolean
+                - cell "true" [ref=e277]:
+                  - code [ref=e278]: "true"
+                - cell "Render the built-in top-right close X." [ref=e279]
+              - row "closeButtonLabel string ”Close” Accessible label for the close button." [ref=e280]:
+                - cell "closeButtonLabel" [ref=e281]:
+                  - code [ref=e282]: closeButtonLabel
+                - cell "string" [ref=e283]:
+                  - code [ref=e284]: string
+                - cell "”Close”" [ref=e285]:
+                  - code [ref=e286]: ”Close”
+                - cell "Accessible label for the close button." [ref=e287]
+              - 'row "classNames { overlay?, content?, header?, title?, description?, body?, footer?, closeButton? } — Per-slot class overrides." [ref=e288]':
+                - cell "classNames" [ref=e289]:
+                  - code [ref=e290]: classNames
+                - 'cell "{ overlay?, content?, header?, title?, description?, body?, footer?, closeButton? }" [ref=e291]':
+                  - code [ref=e292]: "{ overlay?, content?, header?, title?, description?, body?, footer?, closeButton? }"
+                - cell "—" [ref=e293]
+                - cell "Per-slot class overrides." [ref=e294]
+    - complementary [ref=e295]:
+      - generic [ref=e297]:
+        - paragraph [ref=e298]: On this page
+        - list [ref=e299]:
+          - listitem [ref=e300]:
+            - link "Installation" [ref=e301] [cursor=pointer]:
+              - /url: "#installation"
+          - listitem [ref=e302]:
+            - link "Usage" [ref=e303] [cursor=pointer]:
+              - /url: "#usage"
+          - listitem [ref=e304]:
+            - link "Sizes" [ref=e305] [cursor=pointer]:
+              - /url: "#sizes"
+          - listitem [ref=e306]:
+            - link "API" [ref=e307] [cursor=pointer]:
+              - /url: "#api"
+          - listitem [ref=e308]:
+            - link "Dialog (Root)" [ref=e309] [cursor=pointer]:
+              - /url: "#dialog-root"
+          - listitem [ref=e310]:
+            - link "DialogContent" [ref=e311] [cursor=pointer]:
+              - /url: "#dialogcontent"
+  - generic:
+    - region "Notifications alt+T"
+  - generic [ref=e314]:
+    - button "Menu" [ref=e315]:
+      - img [ref=e317]
+      - generic: Menu
+    - button "Inspect" [ref=e321]:
+      - img [ref=e323]
+      - generic: Inspect
+    - button "Audit" [ref=e325]:
+      - img [ref=e327]
+      - generic: Audit
+    - button "Settings" [ref=e330]:
+      - img [ref=e332]
+      - generic: Settings

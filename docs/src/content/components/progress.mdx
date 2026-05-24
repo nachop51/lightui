@@ -1,0 +1,43 @@
+---
+name: Progress
+description: A horizontal completion bar. Indeterminate variant runs a sliding stripe via the lui-progress-indeterminate keyframe.
+group: feedback
+subpath: lightui/progress
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/progress/default.tsx'
+import DefaultSrc from '../../examples/progress/default.tsx?raw'
+
+Progress wraps Radix Progress. Pass a numeric `value` for determinate
+progress, or omit it for an indeterminate animated stripe.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Progress } from 'lightui/progress'
+
+<Progress value={50} />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="progress/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'value', type: 'number | null', description: '0–`max` for determinate; omit (or `null`) for indeterminate stripe.' },
+  { name: 'max', type: 'number', default: '100', description: 'Value at which the bar is full.' },
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Bar thickness: 2 / 4 / 6 px.' },
+  { name: 'tone', type: '"default" | "success" | "warning" | "error"', default: '"default"', description: 'Indicator color.' },
+  { name: 'isIndeterminate', type: 'boolean', default: 'false', description: 'Force indeterminate state even when `value` is set.' },
+  { name: 'classNames', type: '{ root?, indicator? }', description: 'Per-slot class overrides.' },
+]} />

@@ -1,0 +1,131 @@
+@import 'tailwindcss';
+@import 'lightui/styles.css';
+@source "../**/*.{astro,mdx,tsx,ts,jsx,js}";
+
+/*
+ * The docs site opts into the canonical LightUI typography. The library
+ * itself ships with neutral system stacks so consumers aren't forced into a
+ * particular typeface — see /docs/theming for the recipe.
+ */
+:root {
+  --font-sans: 'Outfit Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, monospace;
+}
+
+/*
+ * Docs-only additions on top of the library tokens. Keep this tiny —
+ * if a style is reusable it should live in the library, not here.
+ *
+ * The .prose-lui rules below mirror Tailwind Typography's pattern:
+ * use :where() for zero specificity and exclude .not-prose subtrees so
+ * authors can opt back out of prose styling for embedded React islands.
+ */
+
+.prose-lui :where(h1):not(:where(.not-prose, .not-prose *)) {
+  font-family: var(--font-mono);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+.prose-lui :where(h2):not(:where(.not-prose, .not-prose *)) {
+  font-family: var(--font-mono);
+  font-size: 1.125rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+  scroll-margin-top: 5rem;
+}
+.prose-lui :where(h3):not(:where(.not-prose, .not-prose *)) {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-top: 2rem;
+  margin-bottom: 0.5rem;
+  scroll-margin-top: 5rem;
+}
+.prose-lui :where(h2 + h3):not(:where(.not-prose, .not-prose *)) {
+  margin-top: 1.25rem;
+}
+.prose-lui :where(p):not(:where(.not-prose, .not-prose *)) {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: oklch(var(--foreground));
+  margin-bottom: 1rem;
+}
+.prose-lui :where(ul, ol):not(:where(.not-prose, .not-prose *)) {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+}
+.prose-lui :where(ul):not(:where(.not-prose, .not-prose *)) {
+  list-style: disc;
+}
+.prose-lui :where(ol):not(:where(.not-prose, .not-prose *)) {
+  list-style: decimal;
+}
+.prose-lui :where(li):not(:where(.not-prose, .not-prose *)) {
+  margin-bottom: 0.25rem;
+}
+.prose-lui :where(a):not(:where(.not-prose, .not-prose *)) {
+  color: oklch(var(--violet));
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+}
+.prose-lui :where(a):not(:where(.not-prose, .not-prose *)):hover {
+  text-decoration-thickness: 2px;
+}
+.prose-lui :where(code):not(:where(pre code, .not-prose, .not-prose *)) {
+  font-family: var(--font-mono);
+  font-size: 0.825em;
+  background: oklch(var(--violet) / 0.08);
+  border: 1px solid oklch(var(--violet) / 0.2);
+  color: oklch(var(--violet));
+  padding: 0.1em 0.35em;
+}
+.prose-lui :where(hr):not(:where(.not-prose, .not-prose *)) {
+  border: 0;
+  border-top: 1px solid oklch(var(--border));
+  margin: 2rem 0;
+}
+.prose-lui :where(strong):not(:where(.not-prose, .not-prose *)) {
+  font-weight: 600;
+}
+.prose-lui :where(em):not(:where(.not-prose, .not-prose *)) {
+  font-style: italic;
+}
+
+/*
+ * Shiki output uses CSS variables --shiki-light / --shiki-dark per token.
+ * Map them to a real `color` based on the .dark class flip so the
+ * highlighted code switches themes with the rest of the site.
+ * Shiki adds 'shiki' and 'shiki-themes vitesse-light vitesse-dark' classes
+ * to its <pre>.
+ */
+[data-shiki-host] .shiki,
+[data-shiki-host] .shiki span {
+  color: var(--shiki-light);
+  background-color: transparent !important;
+}
+.dark [data-shiki-host] .shiki,
+.dark [data-shiki-host] .shiki span {
+  color: var(--shiki-dark);
+}
+[data-shiki-host] .shiki {
+  padding: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  overflow-x: auto;
+}
+[data-shiki-host] .shiki code {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+}

@@ -1,0 +1,27 @@
+---
+import DocPage from '../../layouts/DocPage.astro'
+import { getCollection, render } from 'astro:content'
+import type { GetStaticPaths } from 'astro'
+
+export const getStaticPaths = (async () => {
+  const components = await getCollection('components')
+  return components.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }))
+}) satisfies GetStaticPaths
+
+const { entry } = Astro.props
+const { Content, headings } = await render(entry)
+---
+
+<DocPage
+  title={entry.data.name}
+  description={entry.data.description}
+  pathname={`/components/${entry.id}`}
+  kind="component"
+  group={entry.data.group}
+  headings={headings}
+>
+  <Content />
+</DocPage>

@@ -1,0 +1,52 @@
+---
+name: Date Picker
+description: A segmented date field paired with a calendar popover. The picker version of DateInput.
+group: date-time
+subpath: lightui/date-picker
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/date-picker/default.tsx'
+import DefaultSrc from '../../examples/date-picker/default.tsx?raw'
+
+DatePicker pairs a DateInput with a Calendar inside a popover. Uses
+react-aria-components' own popover (not Radix) because the picker root couples
+state across input + calendar + popover.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { DatePicker } from 'lightui/date-picker'
+
+<DatePicker label="..." />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="date-picker/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+Inherits all props of [RAC `DatePicker`](https://react-spectrum.adobe.com/react-aria/DatePicker.html).
+Most-used:
+
+<PropsTable rows={[
+  { name: 'label', type: 'ReactNode', description: 'Visible label rendered above the field.' },
+  { name: 'value', type: 'DateValue | null', description: 'Controlled value.' },
+  { name: 'defaultValue', type: 'DateValue | null', description: 'Uncontrolled initial value.' },
+  { name: 'onChange', type: '(value) => void', description: 'Fires when the value changes.' },
+  { name: 'minValue', type: 'DateValue', description: 'Earliest selectable date.' },
+  { name: 'maxValue', type: 'DateValue', description: 'Latest selectable date.' },
+  { name: 'isDateUnavailable', type: '(date: DateValue) => boolean', description: 'Per-day predicate to grey out blackout dates.' },
+  { name: 'granularity', type: '"day" | "hour" | "minute" | "second"', default: '"day"', description: 'Finest segment shown.' },
+  { name: 'placeholderValue', type: 'DateValue', description: 'Initial date the calendar opens at when no value is set.' },
+  { name: 'isInvalid', type: 'boolean', default: 'false', description: 'Error styling on the trigger.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables the field + popover trigger.' },
+]} />

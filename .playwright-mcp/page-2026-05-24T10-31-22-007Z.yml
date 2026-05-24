@@ -1,0 +1,685 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "light ui" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - text: light
+        - generic [ref=e7]: ui
+      - navigation [ref=e8]:
+        - link "Docs" [ref=e9] [cursor=pointer]:
+          - /url: /docs/installation
+        - link "Components" [ref=e10] [cursor=pointer]:
+          - /url: /components
+      - generic [ref=e11]:
+        - button "Search components… ⌘ K" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - generic [ref=e17]: Search components…
+          - generic [ref=e19]:
+            - generic [ref=e20]: ⌘
+            - generic [ref=e21]: +
+            - generic [ref=e22]: K
+        - link "GitHub repository" [ref=e23] [cursor=pointer]:
+          - /url: https://github.com/nachop51/lightui
+          - img [ref=e24]
+        - button "Toggle theme" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+  - generic [ref=e30]:
+    - complementary [ref=e31]:
+      - navigation [ref=e33]:
+        - generic [ref=e34]:
+          - generic [ref=e37]: Getting Started
+          - list [ref=e38]:
+            - listitem [ref=e39]:
+              - link "Introduction" [ref=e40] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e41]:
+              - link "Installation" [ref=e42] [cursor=pointer]:
+                - /url: /docs/installation
+            - listitem [ref=e43]:
+              - link "Provider" [ref=e44] [cursor=pointer]:
+                - /url: /docs/provider
+            - listitem [ref=e45]:
+              - link "Theming" [ref=e46] [cursor=pointer]:
+                - /url: /docs/theming
+            - listitem [ref=e47]:
+              - link "Dark Mode" [ref=e48] [cursor=pointer]:
+                - /url: /docs/dark-mode
+        - generic [ref=e49]:
+          - generic [ref=e52]: Layout
+          - list [ref=e53]:
+            - listitem [ref=e54]:
+              - link "Card" [ref=e55] [cursor=pointer]:
+                - /url: /components/card
+            - listitem [ref=e56]:
+              - link "Separator" [ref=e57] [cursor=pointer]:
+                - /url: /components/separator
+            - listitem [ref=e58]:
+              - link "Skeleton" [ref=e59] [cursor=pointer]:
+                - /url: /components/skeleton
+        - generic [ref=e60]:
+          - generic [ref=e63]: Buttons
+          - list [ref=e64]:
+            - listitem [ref=e65]:
+              - link "Button" [ref=e66] [cursor=pointer]:
+                - /url: /components/button
+            - listitem [ref=e67]:
+              - link "Button Group" [ref=e68] [cursor=pointer]:
+                - /url: /components/button-group
+            - listitem [ref=e69]:
+              - link "Copy Button" [ref=e70] [cursor=pointer]:
+                - /url: /components/copy-button
+        - generic [ref=e71]:
+          - generic [ref=e74]: Forms
+          - list [ref=e75]:
+            - listitem [ref=e76]:
+              - link "Input" [ref=e77] [cursor=pointer]:
+                - /url: /components/input
+            - listitem [ref=e78]:
+              - link "Textarea" [ref=e79] [cursor=pointer]:
+                - /url: /components/textarea
+            - listitem [ref=e80]:
+              - link "Label" [ref=e81] [cursor=pointer]:
+                - /url: /components/label
+            - listitem [ref=e82]:
+              - link "Checkbox" [ref=e83] [cursor=pointer]:
+                - /url: /components/checkbox
+            - listitem [ref=e84]:
+              - link "Radio Group" [ref=e85] [cursor=pointer]:
+                - /url: /components/radio-group
+            - listitem [ref=e86]:
+              - link "Switch" [ref=e87] [cursor=pointer]:
+                - /url: /components/switch
+            - listitem [ref=e88]:
+              - link "Select" [ref=e89] [cursor=pointer]:
+                - /url: /components/select
+            - listitem [ref=e90]:
+              - link "Segmented Control" [ref=e91] [cursor=pointer]:
+                - /url: /components/segmented-control
+        - generic [ref=e92]:
+          - generic [ref=e95]: Date & Time
+          - list [ref=e96]:
+            - listitem [ref=e97]:
+              - link "Calendar" [ref=e98] [cursor=pointer]:
+                - /url: /components/calendar
+                - text: Calendar
+            - listitem [ref=e100]:
+              - link "Date Input" [ref=e101] [cursor=pointer]:
+                - /url: /components/date-input
+            - listitem [ref=e102]:
+              - link "Date Picker" [ref=e103] [cursor=pointer]:
+                - /url: /components/date-picker
+            - listitem [ref=e104]:
+              - link "Date Range Input" [ref=e105] [cursor=pointer]:
+                - /url: /components/date-range-input
+            - listitem [ref=e106]:
+              - link "Date Range Picker" [ref=e107] [cursor=pointer]:
+                - /url: /components/date-range-picker
+            - listitem [ref=e108]:
+              - link "Time Input" [ref=e109] [cursor=pointer]:
+                - /url: /components/time-input
+            - listitem [ref=e110]:
+              - link "Time Picker" [ref=e111] [cursor=pointer]:
+                - /url: /components/time-picker
+            - listitem [ref=e112]:
+              - link "Time Range Picker" [ref=e113] [cursor=pointer]:
+                - /url: /components/time-range-picker
+        - generic [ref=e114]:
+          - generic [ref=e117]: Overlays
+          - list [ref=e118]:
+            - listitem [ref=e119]:
+              - link "Dialog" [ref=e120] [cursor=pointer]:
+                - /url: /components/dialog
+            - listitem [ref=e121]:
+              - link "Alert Dialog" [ref=e122] [cursor=pointer]:
+                - /url: /components/alert-dialog
+            - listitem [ref=e123]:
+              - link "Sheet" [ref=e124] [cursor=pointer]:
+                - /url: /components/sheet
+            - listitem [ref=e125]:
+              - link "Drawer" [ref=e126] [cursor=pointer]:
+                - /url: /components/drawer
+            - listitem [ref=e127]:
+              - link "Popover" [ref=e128] [cursor=pointer]:
+                - /url: /components/popover
+            - listitem [ref=e129]:
+              - link "Tooltip" [ref=e130] [cursor=pointer]:
+                - /url: /components/tooltip
+            - listitem [ref=e131]:
+              - link "Dropdown Menu" [ref=e132] [cursor=pointer]:
+                - /url: /components/dropdown-menu
+            - listitem [ref=e133]:
+              - link "Command" [ref=e134] [cursor=pointer]:
+                - /url: /components/command
+        - generic [ref=e135]:
+          - generic [ref=e138]: Navigation
+          - list [ref=e139]:
+            - listitem [ref=e140]:
+              - link "Tabs" [ref=e141] [cursor=pointer]:
+                - /url: /components/tabs
+            - listitem [ref=e142]:
+              - link "Accordion" [ref=e143] [cursor=pointer]:
+                - /url: /components/accordion
+            - listitem [ref=e144]:
+              - link "Breadcrumb" [ref=e145] [cursor=pointer]:
+                - /url: /components/breadcrumb
+        - generic [ref=e146]:
+          - generic [ref=e149]: Feedback
+          - list [ref=e150]:
+            - listitem [ref=e151]:
+              - link "Alert" [ref=e152] [cursor=pointer]:
+                - /url: /components/alert
+            - listitem [ref=e153]:
+              - link "Badge" [ref=e154] [cursor=pointer]:
+                - /url: /components/badge
+            - listitem [ref=e155]:
+              - link "Kbd" [ref=e156] [cursor=pointer]:
+                - /url: /components/kbd
+            - listitem [ref=e157]:
+              - link "Progress" [ref=e158] [cursor=pointer]:
+                - /url: /components/progress
+            - listitem [ref=e159]:
+              - link "Toast" [ref=e160] [cursor=pointer]:
+                - /url: /components/toast
+        - generic [ref=e161]:
+          - generic [ref=e164]: Data
+          - list [ref=e165]:
+            - listitem [ref=e166]:
+              - link "Table" [ref=e167] [cursor=pointer]:
+                - /url: /components/table
+            - listitem [ref=e168]:
+              - link "Code Block" [ref=e169] [cursor=pointer]:
+                - /url: /components/code-block
+    - main [ref=e170]:
+      - generic [ref=e171]:
+        - generic [ref=e173]:
+          - navigation "breadcrumb" [ref=e174]:
+            - list [ref=e175]:
+              - listitem [ref=e176]:
+                - link "Home" [ref=e177] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e178]:
+                - img [ref=e179]
+              - listitem [ref=e181]:
+                - link "Components" [ref=e182] [cursor=pointer]:
+                  - /url: /components
+              - listitem [ref=e183]:
+                - img [ref=e184]
+              - listitem [ref=e186]:
+                - generic [ref=e187]: date-time
+              - listitem [ref=e188]:
+                - img [ref=e189]
+              - listitem [ref=e191]:
+                - link "Calendar" [disabled] [ref=e192]
+          - heading "Calendar" [level=1] [ref=e195]
+          - paragraph [ref=e196]: A locale-aware date picker grid backed by react-aria-components and @internationalized/date.
+        - article [ref=e197]:
+          - paragraph [ref=e198]:
+            - text: The Calendar wraps react-aria-components’
+            - code [ref=e199]: Calendar
+            - text: primitive. Values are
+            - code [ref=e200]: "@internationalized/date"
+            - text: types (
+            - code [ref=e201]: CalendarDate
+            - text: ","
+            - code [ref=e202]: CalendarDateTime
+            - text: ","
+            - code [ref=e203]: ZonedDateTime
+            - text: ) — not JS
+            - code [ref=e204]: Date
+            - text: ", which silently corrupts across timezones."
+          - heading "Installation" [level=2] [ref=e205]
+          - generic [ref=e208]:
+            - generic [ref=e210]: tsx
+            - code [ref=e212]: "import { Calendar, RangeCalendar } from 'lightui/calendar'"
+            - button "Copy" [ref=e214] [cursor=pointer]:
+              - img [ref=e215]
+              - text: Copy
+          - heading "Usage" [level=2] [ref=e218]
+          - generic [ref=e220]:
+            - tablist [ref=e221]:
+              - tab "Preview" [selected] [ref=e222] [cursor=pointer]
+              - tab "Code" [ref=e223] [cursor=pointer]
+            - tabpanel "Preview" [ref=e224]:
+              - application "Pick a date, May 2026" [ref=e228]:
+                - heading "Pick a date, May 2026" [level=2] [ref=e230]
+                - generic [ref=e231]:
+                  - button "Previous month" [ref=e232] [cursor=pointer]:
+                    - img [ref=e233]
+                  - heading [level=2] [ref=e235]: May 2026
+                  - button "Next month" [ref=e236] [cursor=pointer]:
+                    - img [ref=e237]
+                - grid "Pick a date, May 2026" [ref=e241]:
+                  - rowgroup [ref=e242]:
+                    - row [ref=e243]:
+                      - columnheader [ref=e244]: S
+                      - columnheader [ref=e245]: M
+                      - columnheader [ref=e246]: T
+                      - columnheader [ref=e247]: W
+                      - columnheader [ref=e248]: T
+                      - columnheader [ref=e249]: F
+                      - columnheader [ref=e250]: S
+                  - rowgroup [ref=e251]:
+                    - row "Sunday, April 26, 2026 Monday, April 27, 2026 Tuesday, April 28, 2026 Wednesday, April 29, 2026 Thursday, April 30, 2026 Friday, May 1, 2026 Saturday, May 2, 2026" [ref=e252]:
+                      - gridcell "Sunday, April 26, 2026" [disabled] [ref=e253]:
+                        - button "Sunday, April 26, 2026" [disabled]: "26"
+                      - gridcell "Monday, April 27, 2026" [disabled] [ref=e254]:
+                        - button "Monday, April 27, 2026" [disabled]: "27"
+                      - gridcell "Tuesday, April 28, 2026" [disabled] [ref=e255]:
+                        - button "Tuesday, April 28, 2026" [disabled]: "28"
+                      - gridcell "Wednesday, April 29, 2026" [disabled] [ref=e256]:
+                        - button "Wednesday, April 29, 2026" [disabled]: "29"
+                      - gridcell "Thursday, April 30, 2026" [disabled] [ref=e257]:
+                        - button "Thursday, April 30, 2026" [disabled]: "30"
+                      - gridcell "Friday, May 1, 2026" [ref=e258]:
+                        - button "Friday, May 1, 2026" [ref=e259] [cursor=pointer]: "1"
+                      - gridcell "Saturday, May 2, 2026" [ref=e260]:
+                        - button "Saturday, May 2, 2026" [ref=e261] [cursor=pointer]: "2"
+                    - row "Sunday, May 3, 2026 Monday, May 4, 2026 Tuesday, May 5, 2026 Wednesday, May 6, 2026 Thursday, May 7, 2026 Friday, May 8, 2026 Saturday, May 9, 2026" [ref=e262]:
+                      - gridcell "Sunday, May 3, 2026" [ref=e263]:
+                        - button "Sunday, May 3, 2026" [ref=e264] [cursor=pointer]: "3"
+                      - gridcell "Monday, May 4, 2026" [ref=e265]:
+                        - button "Monday, May 4, 2026" [ref=e266] [cursor=pointer]: "4"
+                      - gridcell "Tuesday, May 5, 2026" [ref=e267]:
+                        - button "Tuesday, May 5, 2026" [ref=e268] [cursor=pointer]: "5"
+                      - gridcell "Wednesday, May 6, 2026" [ref=e269]:
+                        - button "Wednesday, May 6, 2026" [ref=e270] [cursor=pointer]: "6"
+                      - gridcell "Thursday, May 7, 2026" [ref=e271]:
+                        - button "Thursday, May 7, 2026" [ref=e272] [cursor=pointer]: "7"
+                      - gridcell "Friday, May 8, 2026" [ref=e273]:
+                        - button "Friday, May 8, 2026" [ref=e274] [cursor=pointer]: "8"
+                      - gridcell "Saturday, May 9, 2026" [ref=e275]:
+                        - button "Saturday, May 9, 2026" [ref=e276] [cursor=pointer]: "9"
+                    - row "Sunday, May 10, 2026 Monday, May 11, 2026 Tuesday, May 12, 2026 Wednesday, May 13, 2026 Thursday, May 14, 2026 Friday, May 15, 2026 Saturday, May 16, 2026" [ref=e277]:
+                      - gridcell "Sunday, May 10, 2026" [ref=e278]:
+                        - button "Sunday, May 10, 2026" [ref=e279] [cursor=pointer]: "10"
+                      - gridcell "Monday, May 11, 2026" [ref=e280]:
+                        - button "Monday, May 11, 2026" [ref=e281] [cursor=pointer]: "11"
+                      - gridcell "Tuesday, May 12, 2026" [ref=e282]:
+                        - button "Tuesday, May 12, 2026" [ref=e283] [cursor=pointer]: "12"
+                      - gridcell "Wednesday, May 13, 2026" [ref=e284]:
+                        - button "Wednesday, May 13, 2026" [ref=e285] [cursor=pointer]: "13"
+                      - gridcell "Thursday, May 14, 2026" [ref=e286]:
+                        - button "Thursday, May 14, 2026" [ref=e287] [cursor=pointer]: "14"
+                      - gridcell "Friday, May 15, 2026" [ref=e288]:
+                        - button "Friday, May 15, 2026" [ref=e289] [cursor=pointer]: "15"
+                      - gridcell "Saturday, May 16, 2026" [ref=e290]:
+                        - button "Saturday, May 16, 2026" [ref=e291] [cursor=pointer]: "16"
+                    - row "Sunday, May 17, 2026 Monday, May 18, 2026 Tuesday, May 19, 2026 Wednesday, May 20, 2026 Thursday, May 21, 2026 Friday, May 22, 2026 Saturday, May 23, 2026" [ref=e292]:
+                      - gridcell "Sunday, May 17, 2026" [ref=e293]:
+                        - button "Sunday, May 17, 2026" [ref=e294] [cursor=pointer]: "17"
+                      - gridcell "Monday, May 18, 2026" [ref=e295]:
+                        - button "Monday, May 18, 2026" [ref=e296] [cursor=pointer]: "18"
+                      - gridcell "Tuesday, May 19, 2026" [ref=e297]:
+                        - button "Tuesday, May 19, 2026" [ref=e298] [cursor=pointer]: "19"
+                      - gridcell "Wednesday, May 20, 2026" [ref=e299]:
+                        - button "Wednesday, May 20, 2026" [ref=e300] [cursor=pointer]: "20"
+                      - gridcell "Thursday, May 21, 2026" [ref=e301]:
+                        - button "Thursday, May 21, 2026" [ref=e302] [cursor=pointer]: "21"
+                      - gridcell "Friday, May 22, 2026" [ref=e303]:
+                        - button "Friday, May 22, 2026" [ref=e304] [cursor=pointer]: "22"
+                      - gridcell "Saturday, May 23, 2026" [ref=e305]:
+                        - button "Saturday, May 23, 2026" [ref=e306] [cursor=pointer]: "23"
+                    - row "Today, Sunday, May 24, 2026 Monday, May 25, 2026 Tuesday, May 26, 2026 Wednesday, May 27, 2026 Thursday, May 28, 2026 Friday, May 29, 2026 Saturday, May 30, 2026" [ref=e307]:
+                      - gridcell "Today, Sunday, May 24, 2026" [ref=e308]:
+                        - button "Today, Sunday, May 24, 2026" [ref=e309] [cursor=pointer]: "24"
+                      - gridcell "Monday, May 25, 2026" [ref=e310]:
+                        - button "Monday, May 25, 2026" [ref=e311] [cursor=pointer]: "25"
+                      - gridcell "Tuesday, May 26, 2026" [ref=e312]:
+                        - button "Tuesday, May 26, 2026" [ref=e313] [cursor=pointer]: "26"
+                      - gridcell "Wednesday, May 27, 2026" [ref=e314]:
+                        - button "Wednesday, May 27, 2026" [ref=e315] [cursor=pointer]: "27"
+                      - gridcell "Thursday, May 28, 2026" [ref=e316]:
+                        - button "Thursday, May 28, 2026" [ref=e317] [cursor=pointer]: "28"
+                      - gridcell "Friday, May 29, 2026" [ref=e318]:
+                        - button "Friday, May 29, 2026" [ref=e319] [cursor=pointer]: "29"
+                      - gridcell "Saturday, May 30, 2026" [ref=e320]:
+                        - button "Saturday, May 30, 2026" [ref=e321] [cursor=pointer]: "30"
+                    - row "Sunday, May 31, 2026 Monday, June 1, 2026 Tuesday, June 2, 2026 Wednesday, June 3, 2026 Thursday, June 4, 2026 Friday, June 5, 2026 Saturday, June 6, 2026" [ref=e322]:
+                      - gridcell "Sunday, May 31, 2026" [ref=e323]:
+                        - button "Sunday, May 31, 2026" [ref=e324] [cursor=pointer]: "31"
+                      - gridcell "Monday, June 1, 2026" [disabled] [ref=e325]:
+                        - button "Monday, June 1, 2026" [disabled]: "1"
+                      - gridcell "Tuesday, June 2, 2026" [disabled] [ref=e326]:
+                        - button "Tuesday, June 2, 2026" [disabled]: "2"
+                      - gridcell "Wednesday, June 3, 2026" [disabled] [ref=e327]:
+                        - button "Wednesday, June 3, 2026" [disabled]: "3"
+                      - gridcell "Thursday, June 4, 2026" [disabled] [ref=e328]:
+                        - button "Thursday, June 4, 2026" [disabled]: "4"
+                      - gridcell "Friday, June 5, 2026" [disabled] [ref=e329]:
+                        - button "Friday, June 5, 2026" [disabled]: "5"
+                      - gridcell "Saturday, June 6, 2026" [disabled] [ref=e330]:
+                        - button "Saturday, June 6, 2026" [disabled]: "6"
+                - generic [ref=e331]:
+                  - button "Next"
+          - heading "Controlled" [level=2] [ref=e332]
+          - paragraph [ref=e333]:
+            - text: Pair with
+            - code [ref=e334]: useState
+            - text: and
+            - code [ref=e335]: value
+            - text: /
+            - code [ref=e336]: onChange
+            - text: . Convert to a native
+            - code [ref=e337]: Date
+            - text: only at API boundaries via
+            - code [ref=e338]: value.toDate(timeZone)
+            - text: .
+          - generic [ref=e340]:
+            - tablist [ref=e341]:
+              - tab "Preview" [selected] [ref=e342] [cursor=pointer]
+              - tab "Code" [ref=e343] [cursor=pointer]
+            - tabpanel "Preview" [ref=e344]:
+              - generic [ref=e348]:
+                - application "Pick a date, May 2026" [ref=e349]:
+                  - heading "Pick a date, May 2026" [level=2] [ref=e351]
+                  - generic [ref=e352]:
+                    - button "Previous month" [ref=e353] [cursor=pointer]:
+                      - img [ref=e354]
+                    - heading [level=2] [ref=e356]: May 2026
+                    - button "Next month" [ref=e357] [cursor=pointer]:
+                      - img [ref=e358]
+                  - grid "Pick a date, May 2026" [ref=e362]:
+                    - rowgroup [ref=e363]:
+                      - row [ref=e364]:
+                        - columnheader [ref=e365]: S
+                        - columnheader [ref=e366]: M
+                        - columnheader [ref=e367]: T
+                        - columnheader [ref=e368]: W
+                        - columnheader [ref=e369]: T
+                        - columnheader [ref=e370]: F
+                        - columnheader [ref=e371]: S
+                    - rowgroup [ref=e372]:
+                      - row "Sunday, April 26, 2026 Monday, April 27, 2026 Tuesday, April 28, 2026 Wednesday, April 29, 2026 Thursday, April 30, 2026 Friday, May 1, 2026 Saturday, May 2, 2026" [ref=e373]:
+                        - gridcell "Sunday, April 26, 2026" [disabled] [ref=e374]:
+                          - button "Sunday, April 26, 2026" [disabled]: "26"
+                        - gridcell "Monday, April 27, 2026" [disabled] [ref=e375]:
+                          - button "Monday, April 27, 2026" [disabled]: "27"
+                        - gridcell "Tuesday, April 28, 2026" [disabled] [ref=e376]:
+                          - button "Tuesday, April 28, 2026" [disabled]: "28"
+                        - gridcell "Wednesday, April 29, 2026" [disabled] [ref=e377]:
+                          - button "Wednesday, April 29, 2026" [disabled]: "29"
+                        - gridcell "Thursday, April 30, 2026" [disabled] [ref=e378]:
+                          - button "Thursday, April 30, 2026" [disabled]: "30"
+                        - gridcell "Friday, May 1, 2026" [ref=e379]:
+                          - button "Friday, May 1, 2026" [ref=e380] [cursor=pointer]: "1"
+                        - gridcell "Saturday, May 2, 2026" [ref=e381]:
+                          - button "Saturday, May 2, 2026" [ref=e382] [cursor=pointer]: "2"
+                      - row "Sunday, May 3, 2026 Monday, May 4, 2026 Tuesday, May 5, 2026 Wednesday, May 6, 2026 Thursday, May 7, 2026 Friday, May 8, 2026 Saturday, May 9, 2026" [ref=e383]:
+                        - gridcell "Sunday, May 3, 2026" [ref=e384]:
+                          - button "Sunday, May 3, 2026" [ref=e385] [cursor=pointer]: "3"
+                        - gridcell "Monday, May 4, 2026" [ref=e386]:
+                          - button "Monday, May 4, 2026" [ref=e387] [cursor=pointer]: "4"
+                        - gridcell "Tuesday, May 5, 2026" [ref=e388]:
+                          - button "Tuesday, May 5, 2026" [ref=e389] [cursor=pointer]: "5"
+                        - gridcell "Wednesday, May 6, 2026" [ref=e390]:
+                          - button "Wednesday, May 6, 2026" [ref=e391] [cursor=pointer]: "6"
+                        - gridcell "Thursday, May 7, 2026" [ref=e392]:
+                          - button "Thursday, May 7, 2026" [ref=e393] [cursor=pointer]: "7"
+                        - gridcell "Friday, May 8, 2026" [ref=e394]:
+                          - button "Friday, May 8, 2026" [ref=e395] [cursor=pointer]: "8"
+                        - gridcell "Saturday, May 9, 2026" [ref=e396]:
+                          - button "Saturday, May 9, 2026" [ref=e397] [cursor=pointer]: "9"
+                      - row "Sunday, May 10, 2026 Monday, May 11, 2026 Tuesday, May 12, 2026 Wednesday, May 13, 2026 Thursday, May 14, 2026 Friday, May 15, 2026 Saturday, May 16, 2026" [ref=e398]:
+                        - gridcell "Sunday, May 10, 2026" [ref=e399]:
+                          - button "Sunday, May 10, 2026" [ref=e400] [cursor=pointer]: "10"
+                        - gridcell "Monday, May 11, 2026" [ref=e401]:
+                          - button "Monday, May 11, 2026" [ref=e402] [cursor=pointer]: "11"
+                        - gridcell "Tuesday, May 12, 2026" [ref=e403]:
+                          - button "Tuesday, May 12, 2026" [ref=e404] [cursor=pointer]: "12"
+                        - gridcell "Wednesday, May 13, 2026" [ref=e405]:
+                          - button "Wednesday, May 13, 2026" [ref=e406] [cursor=pointer]: "13"
+                        - gridcell "Thursday, May 14, 2026" [ref=e407]:
+                          - button "Thursday, May 14, 2026" [ref=e408] [cursor=pointer]: "14"
+                        - gridcell "Friday, May 15, 2026" [ref=e409]:
+                          - button "Friday, May 15, 2026" [ref=e410] [cursor=pointer]: "15"
+                        - gridcell "Saturday, May 16, 2026" [ref=e411]:
+                          - button "Saturday, May 16, 2026" [ref=e412] [cursor=pointer]: "16"
+                      - row "Sunday, May 17, 2026 Monday, May 18, 2026 Tuesday, May 19, 2026 Wednesday, May 20, 2026 Thursday, May 21, 2026 Friday, May 22, 2026 Saturday, May 23, 2026" [ref=e413]:
+                        - gridcell "Sunday, May 17, 2026" [ref=e414]:
+                          - button "Sunday, May 17, 2026" [ref=e415] [cursor=pointer]: "17"
+                        - gridcell "Monday, May 18, 2026" [ref=e416]:
+                          - button "Monday, May 18, 2026" [ref=e417] [cursor=pointer]: "18"
+                        - gridcell "Tuesday, May 19, 2026" [ref=e418]:
+                          - button "Tuesday, May 19, 2026" [ref=e419] [cursor=pointer]: "19"
+                        - gridcell "Wednesday, May 20, 2026" [ref=e420]:
+                          - button "Wednesday, May 20, 2026" [ref=e421] [cursor=pointer]: "20"
+                        - gridcell "Thursday, May 21, 2026" [ref=e422]:
+                          - button "Thursday, May 21, 2026" [ref=e423] [cursor=pointer]: "21"
+                        - gridcell "Friday, May 22, 2026" [ref=e424]:
+                          - button "Friday, May 22, 2026" [ref=e425] [cursor=pointer]: "22"
+                        - gridcell "Saturday, May 23, 2026" [ref=e426]:
+                          - button "Saturday, May 23, 2026" [ref=e427] [cursor=pointer]: "23"
+                      - row "Today, Sunday, May 24, 2026 selected Monday, May 25, 2026 Tuesday, May 26, 2026 Wednesday, May 27, 2026 Thursday, May 28, 2026 Friday, May 29, 2026 Saturday, May 30, 2026" [ref=e428]:
+                        - gridcell "Today, Sunday, May 24, 2026 selected" [selected] [ref=e429]:
+                          - button "Today, Sunday, May 24, 2026 selected" [ref=e430] [cursor=pointer]: "24"
+                        - gridcell "Monday, May 25, 2026" [ref=e431]:
+                          - button "Monday, May 25, 2026" [ref=e432] [cursor=pointer]: "25"
+                        - gridcell "Tuesday, May 26, 2026" [ref=e433]:
+                          - button "Tuesday, May 26, 2026" [ref=e434] [cursor=pointer]: "26"
+                        - gridcell "Wednesday, May 27, 2026" [ref=e435]:
+                          - button "Wednesday, May 27, 2026" [ref=e436] [cursor=pointer]: "27"
+                        - gridcell "Thursday, May 28, 2026" [ref=e437]:
+                          - button "Thursday, May 28, 2026" [ref=e438] [cursor=pointer]: "28"
+                        - gridcell "Friday, May 29, 2026" [ref=e439]:
+                          - button "Friday, May 29, 2026" [ref=e440] [cursor=pointer]: "29"
+                        - gridcell "Saturday, May 30, 2026" [ref=e441]:
+                          - button "Saturday, May 30, 2026" [ref=e442] [cursor=pointer]: "30"
+                      - row "Sunday, May 31, 2026 Monday, June 1, 2026 Tuesday, June 2, 2026 Wednesday, June 3, 2026 Thursday, June 4, 2026 Friday, June 5, 2026 Saturday, June 6, 2026" [ref=e443]:
+                        - gridcell "Sunday, May 31, 2026" [ref=e444]:
+                          - button "Sunday, May 31, 2026" [ref=e445] [cursor=pointer]: "31"
+                        - gridcell "Monday, June 1, 2026" [disabled] [ref=e446]:
+                          - button "Monday, June 1, 2026" [disabled]: "1"
+                        - gridcell "Tuesday, June 2, 2026" [disabled] [ref=e447]:
+                          - button "Tuesday, June 2, 2026" [disabled]: "2"
+                        - gridcell "Wednesday, June 3, 2026" [disabled] [ref=e448]:
+                          - button "Wednesday, June 3, 2026" [disabled]: "3"
+                        - gridcell "Thursday, June 4, 2026" [disabled] [ref=e449]:
+                          - button "Thursday, June 4, 2026" [disabled]: "4"
+                        - gridcell "Friday, June 5, 2026" [disabled] [ref=e450]:
+                          - button "Friday, June 5, 2026" [disabled]: "5"
+                        - gridcell "Saturday, June 6, 2026" [disabled] [ref=e451]:
+                          - button "Saturday, June 6, 2026" [disabled]: "6"
+                  - generic [ref=e452]:
+                    - button "Next"
+                - paragraph [ref=e453]:
+                  - text: "Selected:"
+                  - code [ref=e454]: 2026-05-24
+          - heading "Range" [level=2] [ref=e455]
+          - paragraph [ref=e456]:
+            - code [ref=e457]: RangeCalendar
+            - text: selects a start + end. The selected span is rendered as a single bracket with rounded outer corners.
+          - generic [ref=e459]:
+            - tablist [ref=e460]:
+              - tab "Preview" [selected] [ref=e461] [cursor=pointer]
+              - tab "Code" [ref=e462] [cursor=pointer]
+            - tabpanel "Preview" [ref=e463]:
+              - application "Pick a date range, May 2026" [ref=e467]:
+                - heading "Pick a date range, May 2026" [level=2] [ref=e469]
+                - generic [ref=e470]:
+                  - button "Previous month" [ref=e471] [cursor=pointer]:
+                    - img [ref=e472]
+                  - heading [level=2] [ref=e474]: May 2026
+                  - button "Next month" [ref=e475] [cursor=pointer]:
+                    - img [ref=e476]
+                - grid "Pick a date range, May 2026" [ref=e480]:
+                  - rowgroup [ref=e481]:
+                    - row [ref=e482]:
+                      - columnheader [ref=e483]: S
+                      - columnheader [ref=e484]: M
+                      - columnheader [ref=e485]: T
+                      - columnheader [ref=e486]: W
+                      - columnheader [ref=e487]: T
+                      - columnheader [ref=e488]: F
+                      - columnheader [ref=e489]: S
+                  - rowgroup [ref=e490]:
+                    - row "Sunday, April 26, 2026 Monday, April 27, 2026 Tuesday, April 28, 2026 Wednesday, April 29, 2026 Thursday, April 30, 2026 Friday, May 1, 2026 Saturday, May 2, 2026" [ref=e491]:
+                      - gridcell "Sunday, April 26, 2026" [disabled] [ref=e492]:
+                        - button "Sunday, April 26, 2026" [disabled]: "26"
+                      - gridcell "Monday, April 27, 2026" [disabled] [ref=e493]:
+                        - button "Monday, April 27, 2026" [disabled]: "27"
+                      - gridcell "Tuesday, April 28, 2026" [disabled] [ref=e494]:
+                        - button "Tuesday, April 28, 2026" [disabled]: "28"
+                      - gridcell "Wednesday, April 29, 2026" [disabled] [ref=e495]:
+                        - button "Wednesday, April 29, 2026" [disabled]: "29"
+                      - gridcell "Thursday, April 30, 2026" [disabled] [ref=e496]:
+                        - button "Thursday, April 30, 2026" [disabled]: "30"
+                      - gridcell "Friday, May 1, 2026" [ref=e497]:
+                        - button "Friday, May 1, 2026" [ref=e498] [cursor=pointer]: "1"
+                      - gridcell "Saturday, May 2, 2026" [ref=e499]:
+                        - button "Saturday, May 2, 2026" [ref=e500] [cursor=pointer]: "2"
+                    - row "Sunday, May 3, 2026 Monday, May 4, 2026 Tuesday, May 5, 2026 Wednesday, May 6, 2026 Thursday, May 7, 2026 Friday, May 8, 2026 Saturday, May 9, 2026" [ref=e501]:
+                      - gridcell "Sunday, May 3, 2026" [ref=e502]:
+                        - button "Sunday, May 3, 2026" [ref=e503] [cursor=pointer]: "3"
+                      - gridcell "Monday, May 4, 2026" [ref=e504]:
+                        - button "Monday, May 4, 2026" [ref=e505] [cursor=pointer]: "4"
+                      - gridcell "Tuesday, May 5, 2026" [ref=e506]:
+                        - button "Tuesday, May 5, 2026" [ref=e507] [cursor=pointer]: "5"
+                      - gridcell "Wednesday, May 6, 2026" [ref=e508]:
+                        - button "Wednesday, May 6, 2026" [ref=e509] [cursor=pointer]: "6"
+                      - gridcell "Thursday, May 7, 2026" [ref=e510]:
+                        - button "Thursday, May 7, 2026" [ref=e511] [cursor=pointer]: "7"
+                      - gridcell "Friday, May 8, 2026" [ref=e512]:
+                        - button "Friday, May 8, 2026" [ref=e513] [cursor=pointer]: "8"
+                      - gridcell "Saturday, May 9, 2026" [ref=e514]:
+                        - button "Saturday, May 9, 2026" [ref=e515] [cursor=pointer]: "9"
+                    - row "Sunday, May 10, 2026 Monday, May 11, 2026 Tuesday, May 12, 2026 Wednesday, May 13, 2026 Thursday, May 14, 2026 Friday, May 15, 2026 Saturday, May 16, 2026" [ref=e516]:
+                      - gridcell "Sunday, May 10, 2026" [ref=e517]:
+                        - button "Sunday, May 10, 2026" [ref=e518] [cursor=pointer]: "10"
+                      - gridcell "Monday, May 11, 2026" [ref=e519]:
+                        - button "Monday, May 11, 2026" [ref=e520] [cursor=pointer]: "11"
+                      - gridcell "Tuesday, May 12, 2026" [ref=e521]:
+                        - button "Tuesday, May 12, 2026" [ref=e522] [cursor=pointer]: "12"
+                      - gridcell "Wednesday, May 13, 2026" [ref=e523]:
+                        - button "Wednesday, May 13, 2026" [ref=e524] [cursor=pointer]: "13"
+                      - gridcell "Thursday, May 14, 2026" [ref=e525]:
+                        - button "Thursday, May 14, 2026" [ref=e526] [cursor=pointer]: "14"
+                      - gridcell "Friday, May 15, 2026" [ref=e527]:
+                        - button "Friday, May 15, 2026" [ref=e528] [cursor=pointer]: "15"
+                      - gridcell "Saturday, May 16, 2026" [ref=e529]:
+                        - button "Saturday, May 16, 2026" [ref=e530] [cursor=pointer]: "16"
+                    - row "Sunday, May 17, 2026 Monday, May 18, 2026 Tuesday, May 19, 2026 Wednesday, May 20, 2026 Thursday, May 21, 2026 Friday, May 22, 2026 Saturday, May 23, 2026" [ref=e531]:
+                      - gridcell "Sunday, May 17, 2026" [ref=e532]:
+                        - button "Sunday, May 17, 2026" [ref=e533] [cursor=pointer]: "17"
+                      - gridcell "Monday, May 18, 2026" [ref=e534]:
+                        - button "Monday, May 18, 2026" [ref=e535] [cursor=pointer]: "18"
+                      - gridcell "Tuesday, May 19, 2026" [ref=e536]:
+                        - button "Tuesday, May 19, 2026" [ref=e537] [cursor=pointer]: "19"
+                      - gridcell "Wednesday, May 20, 2026" [ref=e538]:
+                        - button "Wednesday, May 20, 2026" [ref=e539] [cursor=pointer]: "20"
+                      - gridcell "Thursday, May 21, 2026" [ref=e540]:
+                        - button "Thursday, May 21, 2026" [ref=e541] [cursor=pointer]: "21"
+                      - gridcell "Friday, May 22, 2026" [ref=e542]:
+                        - button "Friday, May 22, 2026" [ref=e543] [cursor=pointer]: "22"
+                      - gridcell "Saturday, May 23, 2026" [ref=e544]:
+                        - button "Saturday, May 23, 2026" [ref=e545] [cursor=pointer]: "23"
+                    - row "Today, Sunday, May 24, 2026 Monday, May 25, 2026 Tuesday, May 26, 2026 Wednesday, May 27, 2026 Thursday, May 28, 2026 Friday, May 29, 2026 Saturday, May 30, 2026" [ref=e546]:
+                      - gridcell "Today, Sunday, May 24, 2026" [ref=e547]:
+                        - button "Today, Sunday, May 24, 2026" [ref=e548] [cursor=pointer]: "24"
+                      - gridcell "Monday, May 25, 2026" [ref=e549]:
+                        - button "Monday, May 25, 2026" [ref=e550] [cursor=pointer]: "25"
+                      - gridcell "Tuesday, May 26, 2026" [ref=e551]:
+                        - button "Tuesday, May 26, 2026" [ref=e552] [cursor=pointer]: "26"
+                      - gridcell "Wednesday, May 27, 2026" [ref=e553]:
+                        - button "Wednesday, May 27, 2026" [ref=e554] [cursor=pointer]: "27"
+                      - gridcell "Thursday, May 28, 2026" [ref=e555]:
+                        - button "Thursday, May 28, 2026" [ref=e556] [cursor=pointer]: "28"
+                      - gridcell "Friday, May 29, 2026" [ref=e557]:
+                        - button "Friday, May 29, 2026" [ref=e558] [cursor=pointer]: "29"
+                      - gridcell "Saturday, May 30, 2026" [ref=e559]:
+                        - button "Saturday, May 30, 2026" [ref=e560] [cursor=pointer]: "30"
+                    - row "Sunday, May 31, 2026 Monday, June 1, 2026 Tuesday, June 2, 2026 Wednesday, June 3, 2026 Thursday, June 4, 2026 Friday, June 5, 2026 Saturday, June 6, 2026" [ref=e561]:
+                      - gridcell "Sunday, May 31, 2026" [ref=e562]:
+                        - button "Sunday, May 31, 2026" [ref=e563] [cursor=pointer]: "31"
+                      - gridcell "Monday, June 1, 2026" [disabled] [ref=e564]:
+                        - button "Monday, June 1, 2026" [disabled]: "1"
+                      - gridcell "Tuesday, June 2, 2026" [disabled] [ref=e565]:
+                        - button "Tuesday, June 2, 2026" [disabled]: "2"
+                      - gridcell "Wednesday, June 3, 2026" [disabled] [ref=e566]:
+                        - button "Wednesday, June 3, 2026" [disabled]: "3"
+                      - gridcell "Thursday, June 4, 2026" [disabled] [ref=e567]:
+                        - button "Thursday, June 4, 2026" [disabled]: "4"
+                      - gridcell "Friday, June 5, 2026" [disabled] [ref=e568]:
+                        - button "Friday, June 5, 2026" [disabled]: "5"
+                      - gridcell "Saturday, June 6, 2026" [disabled] [ref=e569]:
+                        - button "Saturday, June 6, 2026" [disabled]: "6"
+                - generic [ref=e570]:
+                  - button "Next"
+          - alert [ref=e571]:
+            - img [ref=e573]
+            - heading "Date arithmetic" [level=5] [ref=e575]
+            - paragraph [ref=e577]:
+              - text: Use the chainable helpers from
+              - code [ref=e578]: "@internationalized/date"
+              - text: —
+              - code [ref=e579]: "date.add({ days: 7 })"
+              - text: ","
+              - code [ref=e580]: date.cycle(‘day’, 1)
+              - text: ","
+              - code [ref=e581]: "date.set({ month: 1 })"
+              - text: . They’re DST-safe and locale-aware.
+          - heading "API" [level=2] [ref=e582]
+          - paragraph [ref=e583]:
+            - text: Calendar accepts the props of react-aria-components’
+            - code [ref=e584]: Calendar
+            - text: — see
+            - link "the RAC docs" [ref=e585] [cursor=pointer]:
+              - /url: https://react-spectrum.adobe.com/react-aria/Calendar.html
+            - text: for the full list including
+            - code [ref=e586]: value
+            - text: ","
+            - code [ref=e587]: defaultValue
+            - text: ","
+            - code [ref=e588]: onChange
+            - text: ","
+            - code [ref=e589]: minValue
+            - text: ","
+            - code [ref=e590]: maxValue
+            - text: ","
+            - code [ref=e591]: isDateUnavailable
+            - text: ","
+            - code [ref=e592]: pageBehavior
+            - text: .
+          - paragraph [ref=e593]: "The wrapper adds:"
+          - list [ref=e594]:
+            - listitem [ref=e595]: LightUI’s surface treatment (hairline border, 24 px padding, sharp corners).
+            - listitem [ref=e596]: Violet selection state for the active day with hover ghost behind keyboard focus.
+            - listitem [ref=e597]:
+              - text: Animation through the shared
+              - code [ref=e598]: lui-overlay-anim
+              - text: utility when wrapped in a popover.
+    - complementary [ref=e599]:
+      - generic [ref=e601]:
+        - paragraph [ref=e602]: On this page
+        - list [ref=e603]:
+          - listitem [ref=e604]:
+            - link "Installation" [ref=e605] [cursor=pointer]:
+              - /url: "#installation"
+          - listitem [ref=e606]:
+            - link "Usage" [ref=e607] [cursor=pointer]:
+              - /url: "#usage"
+          - listitem [ref=e608]:
+            - link "Controlled" [ref=e609] [cursor=pointer]:
+              - /url: "#controlled"
+          - listitem [ref=e610]:
+            - link "Range" [ref=e611] [cursor=pointer]:
+              - /url: "#range"
+          - listitem [ref=e612]:
+            - link "API" [ref=e613] [cursor=pointer]:
+              - /url: "#api"
+  - generic:
+    - region "Notifications alt+T"
+  - generic [ref=e616]:
+    - button "Menu" [ref=e617]:
+      - img [ref=e619]
+      - generic: Menu
+    - button "Inspect" [ref=e623]:
+      - img [ref=e625]
+      - generic: Inspect
+    - button "Audit" [ref=e627]:
+      - generic [ref=e628]:
+        - img [ref=e629]
+        - img [ref=e632]
+      - generic: Audit
+    - button "Settings" [ref=e635]:
+      - img [ref=e637]
+      - generic: Settings

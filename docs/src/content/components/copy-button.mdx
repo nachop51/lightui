@@ -1,0 +1,45 @@
+---
+name: Copy Button
+description: A pill-shaped button that copies a value to the clipboard and pulses violet on success.
+group: buttons
+subpath: lightui/copy-button
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/copy-button/default.tsx'
+import DefaultSrc from '../../examples/copy-button/default.tsx?raw'
+
+The CopyButton calls `navigator.clipboard.writeText`, swaps the label to
+"Copied" for 1.4 s, and runs a one-shot violet ring pulse via
+`.anim-copy-pulse`.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { CopyButton } from 'lightui/copy-button'
+
+<CopyButton value="text to copy" />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="copy-button/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'value', type: 'string', required: true, description: 'Text written to the clipboard on click.' },
+  { name: 'copyLabel', type: 'ReactNode', default: '"Copy"', description: 'Label shown at rest.' },
+  { name: 'copiedLabel', type: 'ReactNode', default: '"Copied"', description: 'Label shown for `successDurationMs` after a successful copy.' },
+  { name: 'successDurationMs', type: 'number', default: '1400', description: 'How long the success state stays visible.' },
+  { name: 'onCopy', type: '(value: string) => void', description: 'Fires after a successful clipboard write.' },
+  { name: 'onCopyError', type: '(error: unknown) => void', description: 'Fires if the clipboard write throws.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Suppresses all interaction and dims to 50 %.' },
+]} />

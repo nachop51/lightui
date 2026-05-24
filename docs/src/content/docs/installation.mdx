@@ -1,0 +1,86 @@
+---
+title: Installation
+description: Add LightUI to your React + Tailwind v4 project.
+order: 1
+---
+
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import { Alert } from 'lightui/alert'
+
+LightUI is one npm package with per-component subpath exports. Use the bun
+command or your preferred package manager.
+
+## Install
+
+<HighlightedCode language="sh" client:visible code="bun add lightui" />
+
+## Peer dependencies
+
+You need React 18+ and Tailwind CSS v4 already wired into your app. The library
+declares both as peers so you don't get duplicates.
+
+<HighlightedCode
+  language="sh"
+  client:visible
+  code="bun add react react-dom tailwindcss"
+/>
+
+## Import the stylesheet
+
+LightUI ships its token set, animation utilities, and the `@custom-variant dark`
+binding in one stylesheet. Import it once near your app entry, after
+Tailwind itself.
+
+<HighlightedCode
+  language="css"
+  client:visible
+  code={`@import 'tailwindcss';
+@import 'lightui/styles.css';
+@source "../**/*.{tsx,ts,jsx,js}";`}
+/>
+
+<Alert variant="note" title="Why a single stylesheet?">
+  Every component consumes oklch tokens (<code>--violet</code>,
+  <code>--background</code>, <code>--foreground</code>, …). The stylesheet is
+  also where sharp-corner enforcement lives — Tailwind's bare <code>rounded</code>
+  utility is overridden to 0 globally.
+</Alert>
+
+## Mount the provider
+
+Wrap your app once. The provider gives every component a shared theme state,
+defaults cascade, and Radix `TooltipProvider`.
+
+<HighlightedCode
+  language="tsx"
+  client:visible
+  code={`import { LightUIProvider } from 'lightui/provider'
+import { Toaster } from 'lightui/toast'
+
+export default function App() {
+  return (
+    <LightUIProvider defaultTheme="system">
+      <YourApp />
+      <Toaster />
+    </LightUIProvider>
+  )
+}`}
+/>
+
+## Fonts (optional)
+
+The library ships with neutral system stacks for `--font-sans` and
+`--font-mono`, so it just works without any font setup. To adopt the
+canonical LightUI typography (**Outfit Variable** for sans, **JetBrains
+Mono Variable** for mono), or wire up your own typeface, see
+[Theming → Fonts](/docs/theming#fonts).
+
+That's it — import any component from its subpath and start building.
+
+<HighlightedCode
+  language="tsx"
+  client:visible
+  code={`import { Button } from 'lightui/button'
+
+<Button>Click me</Button>`}
+/>

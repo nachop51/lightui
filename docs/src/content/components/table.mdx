@@ -1,0 +1,68 @@
+---
+name: Table
+description: A bordered hairline table with data, accent, and form variants. Optional sticky header.
+group: data
+subpath: lightui/table
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/table/default.tsx'
+import DefaultSrc from '../../examples/table/default.tsx?raw'
+
+A native `<table>` wrapped in slots. Three variants: `data` (the default,
+with tabular numerals and a violet hover tint), `accent` (whole-table violet
+treatment), and `form` (sans header, looser padding for embedded controls).
+Add `isSticky` for a sticky header.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import {
+  Table, TableHeader, TableBody, TableFooter,
+  TableRow, TableHead, TableCell, TableCaption,
+} from 'lightui/table'
+
+<Table>
+  <TableHeader>
+    <TableRow>
+      <TableHead>...</TableHead>
+      <TableHead>...</TableHead>
+    </TableRow>
+  </TableHeader>
+  <TableBody>
+    <TableRow>
+      <TableCell>...</TableCell>
+      <TableCell>...</TableCell>
+    </TableRow>
+  </TableBody>
+</Table>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="table/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Table (root)
+
+<PropsTable rows={[
+  { name: 'variant', type: '"data" | "accent" | "form"', default: '"data"', description: 'Visual treatment. "data" is the workhorse; "accent" tints with violet; "form" is for embedded controls.' },
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Row height / vertical padding.' },
+  { name: 'isSticky', type: 'boolean', default: 'false', description: 'Position the `<thead>` sticky to the scroll container.' },
+  { name: 'isScrollable', type: 'boolean', default: 'true', description: 'Wraps the table in a scroll container for horizontal overflow.' },
+  { name: 'classNames', type: '{ wrapper?, base?, thead?, tbody?, tfoot?, tr?, th?, td?, caption? }', description: 'Per-slot class overrides cascaded via context.' },
+]} />
+
+### Sub-components
+
+`TableHeader`, `TableBody`, `TableFooter`, `TableRow`, `TableHead`,
+`TableCell`, `TableCaption` accept the native attributes of their underlying
+table elements (`thead`, `tbody`, `tfoot`, `tr`, `th`, `td`, `caption`).

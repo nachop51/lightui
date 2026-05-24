@@ -1,0 +1,55 @@
+---
+name: Alert
+description: An inline status banner — note, tip, warning, destructive. Pale background with saturated foreground text.
+group: feedback
+subpath: lightui/alert
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/alert/default.tsx'
+import DefaultSrc from '../../examples/alert/default.tsx?raw'
+
+Inline status banners. Four variants — `note`, `tip`, `warning`,
+`destructive` — plus a `neutral` option. Each pairs a pale background tint
+with saturated foreground text per STYLE-GUIDE §2.4.
+
+For modal critical confirmations, see [AlertDialog](/components/alert-dialog) —
+unrelated despite the similar name.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Alert, AlertTitle, AlertDescription } from 'lightui/alert'
+
+<Alert variant="note" title="Heads up">
+  Inline status banner content.
+</Alert>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="alert/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Alert
+
+<PropsTable rows={[
+  { name: 'variant', type: '"note" | "tip" | "warning" | "destructive" | "neutral"', default: '"note"', description: 'Color treatment.' },
+  { name: 'title', type: 'ReactNode', description: 'Convenience shortcut for `<AlertTitle>`. Render manually for richer content.' },
+  { name: 'icon', type: 'ReactNode | null', description: 'Override the variant-default icon. Pass `null` to drop it.' },
+  { name: 'isCompact', type: 'boolean', default: 'false', description: 'Single-column layout (no icon, tighter spacing).' },
+  { name: 'classNames', type: '{ root?, icon?, title?, description? }', description: 'Per-slot class overrides.' },
+]} />
+
+### AlertTitle / AlertDescription
+
+Both accept the native props of their underlying elements (`h5`, `div`) plus
+`className`. Use them directly for richer content than the `title` shortcut.

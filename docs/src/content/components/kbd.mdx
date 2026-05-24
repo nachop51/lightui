@@ -1,0 +1,42 @@
+---
+name: Kbd
+description: A 10-px monospace pill for representing a keyboard key. Accepts a single key or a multi-key combo.
+group: feedback
+subpath: lightui/kbd
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/kbd/default.tsx'
+import DefaultSrc from '../../examples/kbd/default.tsx?raw'
+
+A keyboard-key chip. Pass `children` for a single key or `keys={['⌘', 'K']}`
+for a multi-key combo (rendered as separate chips joined by a separator).
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Kbd } from 'lightui/kbd'
+
+<Kbd>K</Kbd>
+<Kbd keys={['⌘', 'K']} />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="kbd/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md"', default: '"sm"', description: 'Pill height: 16 / 20 px.' },
+  { name: 'keys', type: 'string[]', description: 'Multi-key combo. Renders one chip per entry, joined by `separator`.' },
+  { name: 'separator', type: 'ReactNode', default: '"+"', description: 'Element rendered between keys when `keys` is used.' },
+  { name: 'children', type: 'ReactNode', description: 'Single-key content. Ignored if `keys` is provided.' },
+]} />

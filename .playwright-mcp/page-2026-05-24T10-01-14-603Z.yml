@@ -1,0 +1,235 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "light ui" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - text: light
+        - generic [ref=e7]: ui
+      - navigation [ref=e8]:
+        - link "Docs" [ref=e9] [cursor=pointer]:
+          - /url: /docs/installation
+        - link "Components" [ref=e10] [cursor=pointer]:
+          - /url: /components
+      - generic [ref=e11]:
+        - button "Search components… ⌘ K" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - generic [ref=e17]: Search components…
+          - generic [ref=e19]:
+            - generic [ref=e20]: ⌘
+            - generic [ref=e21]: +
+            - generic [ref=e22]: K
+        - link "GitHub repository" [ref=e23] [cursor=pointer]:
+          - /url: https://github.com/nachop51/lightui
+          - img [ref=e24]
+        - button "Switch to dark mode" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+  - generic [ref=e29]:
+    - complementary [ref=e30]:
+      - navigation [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e36]: Getting Started
+          - list [ref=e37]:
+            - listitem [ref=e38]:
+              - link "Introduction" [ref=e39] [cursor=pointer]:
+                - /url: /
+                - text: Introduction
+            - listitem [ref=e41]:
+              - link "Installation" [ref=e42] [cursor=pointer]:
+                - /url: /docs/installation
+            - listitem [ref=e43]:
+              - link "Provider" [ref=e44] [cursor=pointer]:
+                - /url: /docs/provider
+            - listitem [ref=e45]:
+              - link "Theming" [ref=e46] [cursor=pointer]:
+                - /url: /docs/theming
+            - listitem [ref=e47]:
+              - link "Dark Mode" [ref=e48] [cursor=pointer]:
+                - /url: /docs/dark-mode
+        - generic [ref=e49]:
+          - generic [ref=e52]: Layout
+          - list [ref=e53]:
+            - listitem [ref=e54]:
+              - link "Card" [ref=e55] [cursor=pointer]:
+                - /url: /components/card
+            - listitem [ref=e56]:
+              - link "Separator" [ref=e57] [cursor=pointer]:
+                - /url: /components/separator
+            - listitem [ref=e58]:
+              - link "Skeleton" [ref=e59] [cursor=pointer]:
+                - /url: /components/skeleton
+        - generic [ref=e60]:
+          - generic [ref=e63]: Buttons
+          - list [ref=e64]:
+            - listitem [ref=e65]:
+              - link "Button" [ref=e66] [cursor=pointer]:
+                - /url: /components/button
+            - listitem [ref=e67]:
+              - link "Button Group" [ref=e68] [cursor=pointer]:
+                - /url: /components/button-group
+            - listitem [ref=e69]:
+              - link "Copy Button" [ref=e70] [cursor=pointer]:
+                - /url: /components/copy-button
+        - generic [ref=e71]:
+          - generic [ref=e74]: Forms
+          - list [ref=e75]:
+            - listitem [ref=e76]:
+              - link "Input" [ref=e77] [cursor=pointer]:
+                - /url: /components/input
+            - listitem [ref=e78]:
+              - link "Textarea" [ref=e79] [cursor=pointer]:
+                - /url: /components/textarea
+            - listitem [ref=e80]:
+              - link "Label" [ref=e81] [cursor=pointer]:
+                - /url: /components/label
+            - listitem [ref=e82]:
+              - link "Checkbox" [ref=e83] [cursor=pointer]:
+                - /url: /components/checkbox
+            - listitem [ref=e84]:
+              - link "Radio Group" [ref=e85] [cursor=pointer]:
+                - /url: /components/radio-group
+            - listitem [ref=e86]:
+              - link "Switch" [ref=e87] [cursor=pointer]:
+                - /url: /components/switch
+            - listitem [ref=e88]:
+              - link "Select" [ref=e89] [cursor=pointer]:
+                - /url: /components/select
+            - listitem [ref=e90]:
+              - link "Segmented Control" [ref=e91] [cursor=pointer]:
+                - /url: /components/segmented-control
+        - generic [ref=e92]:
+          - generic [ref=e95]: Date & Time
+          - list [ref=e96]:
+            - listitem [ref=e97]:
+              - link "Calendar" [ref=e98] [cursor=pointer]:
+                - /url: /components/calendar
+            - listitem [ref=e99]:
+              - link "Date Input" [ref=e100] [cursor=pointer]:
+                - /url: /components/date-input
+            - listitem [ref=e101]:
+              - link "Date Picker" [ref=e102] [cursor=pointer]:
+                - /url: /components/date-picker
+            - listitem [ref=e103]:
+              - link "Date Range Input" [ref=e104] [cursor=pointer]:
+                - /url: /components/date-range-input
+            - listitem [ref=e105]:
+              - link "Date Range Picker" [ref=e106] [cursor=pointer]:
+                - /url: /components/date-range-picker
+            - listitem [ref=e107]:
+              - link "Time Input" [ref=e108] [cursor=pointer]:
+                - /url: /components/time-input
+            - listitem [ref=e109]:
+              - link "Time Picker" [ref=e110] [cursor=pointer]:
+                - /url: /components/time-picker
+            - listitem [ref=e111]:
+              - link "Time Range Picker" [ref=e112] [cursor=pointer]:
+                - /url: /components/time-range-picker
+        - generic [ref=e113]:
+          - generic [ref=e116]: Overlays
+          - list [ref=e117]:
+            - listitem [ref=e118]:
+              - link "Dialog" [ref=e119] [cursor=pointer]:
+                - /url: /components/dialog
+            - listitem [ref=e120]:
+              - link "Alert Dialog" [ref=e121] [cursor=pointer]:
+                - /url: /components/alert-dialog
+            - listitem [ref=e122]:
+              - link "Sheet" [ref=e123] [cursor=pointer]:
+                - /url: /components/sheet
+            - listitem [ref=e124]:
+              - link "Drawer" [ref=e125] [cursor=pointer]:
+                - /url: /components/drawer
+            - listitem [ref=e126]:
+              - link "Popover" [ref=e127] [cursor=pointer]:
+                - /url: /components/popover
+            - listitem [ref=e128]:
+              - link "Tooltip" [ref=e129] [cursor=pointer]:
+                - /url: /components/tooltip
+            - listitem [ref=e130]:
+              - link "Dropdown Menu" [ref=e131] [cursor=pointer]:
+                - /url: /components/dropdown-menu
+            - listitem [ref=e132]:
+              - link "Command" [ref=e133] [cursor=pointer]:
+                - /url: /components/command
+        - generic [ref=e134]:
+          - generic [ref=e137]: Navigation
+          - list [ref=e138]:
+            - listitem [ref=e139]:
+              - link "Tabs" [ref=e140] [cursor=pointer]:
+                - /url: /components/tabs
+            - listitem [ref=e141]:
+              - link "Accordion" [ref=e142] [cursor=pointer]:
+                - /url: /components/accordion
+            - listitem [ref=e143]:
+              - link "Breadcrumb" [ref=e144] [cursor=pointer]:
+                - /url: /components/breadcrumb
+        - generic [ref=e145]:
+          - generic [ref=e148]: Feedback
+          - list [ref=e149]:
+            - listitem [ref=e150]:
+              - link "Alert" [ref=e151] [cursor=pointer]:
+                - /url: /components/alert
+            - listitem [ref=e152]:
+              - link "Badge" [ref=e153] [cursor=pointer]:
+                - /url: /components/badge
+            - listitem [ref=e154]:
+              - link "Kbd" [ref=e155] [cursor=pointer]:
+                - /url: /components/kbd
+            - listitem [ref=e156]:
+              - link "Progress" [ref=e157] [cursor=pointer]:
+                - /url: /components/progress
+            - listitem [ref=e158]:
+              - link "Toast" [ref=e159] [cursor=pointer]:
+                - /url: /components/toast
+        - generic [ref=e160]:
+          - generic [ref=e163]: Data
+          - list [ref=e164]:
+            - listitem [ref=e165]:
+              - link "Table" [ref=e166] [cursor=pointer]:
+                - /url: /components/table
+            - listitem [ref=e167]:
+              - link "Code Block" [ref=e168] [cursor=pointer]:
+                - /url: /components/code-block
+    - main [ref=e169]:
+      - generic [ref=e170]:
+        - generic [ref=e172]:
+          - paragraph [ref=e173]: Component library
+          - heading "LightUI" [level=1] [ref=e175]
+          - paragraph [ref=e176]: Minimalistic, sharp, animated React UI library — violet accent, oklch tokens, Tailwind v4.
+        - article [ref=e177]:
+          - generic [ref=e179]:
+            - link "Get started →" [ref=e180] [cursor=pointer]:
+              - /url: /docs/installation
+              - text: Get started
+              - generic [ref=e181]: →
+            - link "Browse components" [ref=e182] [cursor=pointer]:
+              - /url: /components
+          - generic [ref=e183]:
+            - generic [ref=e186]: Components · 3
+            - generic [ref=e187]:
+              - link "Button Trigger an action. The button is the default tool for primary, secondary, and tertiary actions across the surface." [ref=e188] [cursor=pointer]:
+                - /url: /components/button
+                - paragraph [ref=e189]: Button
+                - paragraph [ref=e190]: Trigger an action. The button is the default tool for primary, secondary, and tertiary actions across the surface.
+              - link "Calendar A locale-aware date picker grid backed by react-aria-components and @internationalized/date." [ref=e191] [cursor=pointer]:
+                - /url: /components/calendar
+                - paragraph [ref=e192]: Calendar
+                - paragraph [ref=e193]: A locale-aware date picker grid backed by react-aria-components and @internationalized/date.
+              - link "Dialog A modal window that interrupts the user's flow to confirm a decision or collect input." [ref=e194] [cursor=pointer]:
+                - /url: /components/dialog
+                - paragraph [ref=e195]: Dialog
+                - paragraph [ref=e196]: A modal window that interrupts the user's flow to confirm a decision or collect input.
+  - generic:
+    - region "Notifications alt+T"
+  - generic [ref=e199]:
+    - button "Menu" [ref=e200]:
+      - img [ref=e202]
+      - generic: Menu
+    - button "Inspect" [ref=e206]:
+      - img [ref=e208]
+      - generic: Inspect
+    - button "Audit" [ref=e210]:
+      - img [ref=e212]
+      - generic: Audit
+    - button "Settings" [ref=e215]:
+      - img [ref=e217]
+      - generic: Settings

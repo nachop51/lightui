@@ -1,0 +1,114 @@
+---
+title: Provider
+description: One root component handles theme state, component defaults, and the Tooltip provider.
+order: 2
+---
+
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import { Alert } from 'lightui/alert'
+
+`LightUIProvider` is the single root component for LightUI. It wires three
+contexts:
+
+- **Theme state** — `light` / `dark` / `system`, persisted to `localStorage`.
+- **Component defaults** — app-wide defaults for any component prop.
+- **Tooltip provider** — Radix's `TooltipProvider`, giving the skip-delay grace
+  period a single source of truth across the app.
+
+## Minimum
+
+<HighlightedCode
+  language="tsx"
+  client:visible
+  code={`import { LightUIProvider } from 'lightui/provider'
+
+<LightUIProvider>
+  <App />
+</LightUIProvider>`}
+/>
+
+## Defaults cascade
+
+Every component reads its slot of `defaults` and merges them with user props.
+**User props always win.**
+
+<HighlightedCode
+  language="tsx"
+  client:visible
+  code={`<LightUIProvider
+  defaultTheme="dark"
+  defaults={{
+    Button: { ripple: false, size: 'sm' },
+    Input: { size: 'lg' },
+    DialogContent: { size: 'sm' },
+  }}
+>
+  <App />
+</LightUIProvider>`}
+/>
+
+## Nesting
+
+A nested `LightUIProvider` shallow-merges its `defaults` with the parent — per
+component key. The nested provider skips re-mounting the theme + tooltip
+contexts so there's only one of each per tree.
+
+<HighlightedCode
+  language="tsx"
+  client:visible
+  code={`<LightUIProvider defaults={{ Button: { ripple: true } }}>
+  <Page />
+  <LightUIProvider defaults={{ Button: { ripple: false } }}>
+    <NoRippleSubtree />
+  </LightUIProvider>
+</LightUIProvider>`}
+/>
+
+<Alert variant="tip" title="Component defaults key naming">
+  For overlay primitives, the key is the <code>*Content</code> sub-component
+  (e.g. <code>DialogContent</code>, <code>SheetContent</code>) — that's where
+  the visual props live. For everything else the key matches the root
+  component.
+</Alert>
+
+## Tooltip configuration
+
+<HighlightedCode
+  language="tsx"
+  client:visible
+  code={`<LightUIProvider
+  tooltipDelayDuration={300}
+  tooltipSkipDelayDuration={400}
+>
+  <App />
+</LightUIProvider>`}
+/>
+
+Disable the built-in TooltipProvider if you mount your own:
+
+<HighlightedCode
+  language="tsx"
+  client:visible
+  code={`<LightUIProvider disableTooltipProvider>
+  <App />
+</LightUIProvider>`}
+/>
+
+## Hooks
+
+<HighlightedCode
+  language="tsx"
+  client:visible
+  code={`import { useTheme, useComponentDefaults } from 'lightui/provider'
+
+function ThemeBadge() {
+  const { theme, resolvedTheme, setTheme } = useTheme()
+  return <span>{resolvedTheme}</span>
+}
+
+function MyButton(props) {
+  const defaults = useComponentDefaults('Button')
+  const merged = { ...defaults, ...props }
+  return <Button {...merged} />
+}`}
+/>

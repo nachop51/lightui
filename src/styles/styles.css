@@ -1,0 +1,606 @@
+/*
+ * LightUI — design tokens, animations, baseline.
+ * Tailwind v4. Import once at the consumer's app entry:
+ *   import 'lightui/styles.css'
+ *
+ * Fonts: the library ships with neutral system stacks so it just works without
+ * any font setup. To adopt the canonical LightUI typography (Outfit + JetBrains
+ * Mono), override the variables in your own stylesheet AFTER importing this
+ * file, e.g.:
+ *
+ *   :root {
+ *     --font-sans: 'Outfit Variable', ui-sans-serif, system-ui, sans-serif;
+ *     --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+ *   }
+ *
+ * Pair that with whatever font-loading mechanism your app already uses
+ * (@fontsource, Google Fonts <link>, self-hosted @font-face, etc.).
+ */
+
+@import 'tailwindcss';
+
+/*
+ * Tell Tailwind v4 to scan our component source. Paths are relative to this
+ * file. Two extension sets cover both modes:
+ *   - dev (this file at src/styles/styles.css → ../components/ = src/components/): .ts/.tsx
+ *   - consumer (this file at node_modules/lightui/dist/styles.css → ../components/ = dist/components/): .js/.mjs
+ * Same lines work for both because Tailwind silently skips paths that don't exist.
+ */
+@source "../components/**/*.{ts,tsx,js,mjs}";
+@source "../theme/**/*.{ts,tsx,js,mjs}";
+
+/* Rewire `dark:` to a `.dark` class flip, not prefers-color-scheme. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /*
+   * Neutral system stacks by default — the library never forces a font.
+   * Override these in your own CSS to adopt a specific typeface.
+   */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas,
+    'Liberation Mono', monospace;
+}
+
+@theme inline {
+  --color-background: oklch(var(--background));
+  --color-foreground: oklch(var(--foreground));
+  --color-muted: oklch(var(--muted));
+  --color-muted-foreground: oklch(var(--muted-foreground));
+  --color-popover: oklch(var(--popover));
+  --color-popover-foreground: oklch(var(--popover-foreground));
+  --color-border: oklch(var(--border));
+  --color-input: oklch(var(--input));
+  --color-card: oklch(var(--card));
+  --color-card-foreground: oklch(var(--card-foreground));
+  --color-primary: oklch(var(--primary));
+  --color-primary-foreground: oklch(var(--primary-foreground));
+  --color-secondary: oklch(var(--secondary));
+  --color-secondary-foreground: oklch(var(--secondary-foreground));
+  --color-accent: oklch(var(--accent));
+  --color-accent-foreground: oklch(var(--accent-foreground));
+  --color-violet: oklch(var(--violet));
+  --color-violet-foreground: oklch(var(--violet-foreground));
+  --color-violet-muted: oklch(var(--violet-muted));
+  --color-destructive: oklch(var(--destructive));
+  --color-destructive-foreground: oklch(var(--destructive-foreground));
+  --color-info: oklch(var(--info));
+  --color-info-foreground: oklch(var(--info-foreground));
+  --color-success: oklch(var(--success));
+  --color-success-foreground: oklch(var(--success-foreground));
+  --color-warning: oklch(var(--warning));
+  --color-warning-foreground: oklch(var(--warning-foreground));
+  --color-error: oklch(var(--error));
+  --color-error-foreground: oklch(var(--error-foreground));
+  --color-ring: oklch(var(--ring));
+
+  /* Sharp edges everywhere. `rounded-full` is the only escape hatch. */
+  --radius-xs: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-3xl: 0;
+  --radius-4xl: 0;
+}
+
+@layer base {
+  :root {
+    --background: 1 0 0;
+    --foreground: 0.18 0.005 285;
+
+    --muted: 0.97 0.003 285;
+    --muted-foreground: 0.52 0.008 285;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.005 285;
+
+    --border: 0.92 0.004 285;
+    --input: 0.92 0.004 285;
+
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.005 285;
+
+    --primary: 0.18 0.005 285;
+    --primary-foreground: 0.985 0 0;
+
+    --secondary: 0.97 0.003 285;
+    --secondary-foreground: 0.18 0.005 285;
+
+    --accent: 0.97 0.003 285;
+    --accent-foreground: 0.18 0.005 285;
+
+    --violet: 0.55 0.245 295;
+    --violet-foreground: 0.985 0 0;
+    --violet-muted: 0.96 0.03 295;
+
+    --destructive: 0.62 0.235 27;
+    --destructive-foreground: 0.985 0 0;
+
+    --info: 0.95 0.04 235;
+    --info-foreground: 0.55 0.18 240;
+
+    --success: 0.94 0.06 155;
+    --success-foreground: 0.55 0.16 160;
+
+    --warning: 0.95 0.08 85;
+    --warning-foreground: 0.65 0.18 50;
+
+    --error: 0.95 0.04 25;
+    --error-foreground: 0.6 0.22 25;
+
+    --ring: 0.55 0.245 295;
+  }
+
+  .dark {
+    --background: 0.14 0.005 285;
+    --foreground: 0.985 0 0;
+
+    --muted: 0.21 0.008 285;
+    --muted-foreground: 0.66 0.012 285;
+
+    --accent: 0.21 0.008 285;
+    --accent-foreground: 0.985 0 0;
+
+    --popover: 0.14 0.005 285;
+    --popover-foreground: 0.985 0 0;
+
+    --border: 0.24 0.01 285;
+    --input: 0.24 0.01 285;
+
+    --card: 0.16 0.006 285;
+    --card-foreground: 0.985 0 0;
+
+    --primary: 0.985 0 0;
+    --primary-foreground: 0.18 0.005 285;
+
+    --secondary: 0.21 0.008 285;
+    --secondary-foreground: 0.985 0 0;
+
+    --violet: 0.66 0.235 295;
+    --violet-foreground: 0.14 0.005 285;
+    --violet-muted: 0.26 0.06 295;
+
+    --destructive: 0.45 0.19 27;
+    --destructive-foreground: 0.985 0 0;
+
+    --info: 0.95 0.04 235;
+    --info-foreground: 0.55 0.18 240;
+
+    --success: 0.94 0.06 155;
+    --success-foreground: 0.55 0.16 160;
+
+    --warning: 0.32 0.1 75;
+    --warning-foreground: 0.88 0.16 85;
+
+    --error: 0.95 0.04 25;
+    --error-foreground: 0.6 0.22 25;
+
+    --ring: 0.66 0.235 295;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    transition-property: background-color, color, border-color;
+    transition-duration: 160ms;
+    transition-timing-function: cubic-bezier(0.2, 0, 0.2, 1);
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings:
+      'rlig' 1,
+      'calt' 1;
+    letter-spacing: 0.01em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  ::selection {
+    background: oklch(var(--violet) / 0.25);
+    color: oklch(var(--foreground));
+  }
+}
+
+/* Tailwind v4 hardcodes bare `rounded` to 0.25rem; flatten it too. */
+@utility rounded {
+  border-radius: 0;
+}
+
+/*
+ * Animation utilities — defined via Tailwind v4's `@utility` directive (not
+ * `@layer utilities`) so variants like `data-[state=closed]:anim-fade-out`
+ * apply correctly. Plain `@layer utilities` only registers the class; it
+ * doesn't make Tailwind variant-aware of it.
+ */
+@utility anim-fade-up {
+  animation: fade-up 200ms cubic-bezier(0.2, 0, 0.2, 1) both;
+}
+
+@utility anim-fade-in {
+  animation: fade-in 160ms ease-out both;
+}
+
+/* Overlay close animation. Radix waits for animationend before unmounting,
+   so applying this on `data-[state=closed]` plays the fade-out before the
+   element leaves the tree. */
+@utility anim-fade-out {
+  animation: fade-out 140ms ease-in forwards;
+}
+
+/* Combine with .anim-fade-up; pass --stagger via inline style. */
+@utility anim-stagger {
+  animation-delay: calc(60ms + var(--stagger, 0) * 40ms);
+}
+
+/* CopyButton success ripple. */
+@utility anim-copy-pulse {
+  animation: copy-pulse 380ms cubic-bezier(0.2, 0, 0.2, 1);
+}
+
+/* Material-style click ripple. Used by Button via useRipple — spawned as an
+   absolute-positioned span at the pointer-down location, then auto-removed
+   after the animation. */
+@utility anim-ripple {
+  animation: ripple 750ms cubic-bezier(0.2, 0, 0.2, 1) forwards;
+}
+
+/* "Copied!" pill rising out of a color swatch. */
+@utility anim-color-copied {
+  animation: color-copied 950ms cubic-bezier(0.2, 0, 0.2, 1) both;
+}
+
+@layer utilities {
+  /*
+   * Overlay open/close animation. Used by Dialog/Popover/Dropdown/Tooltip
+   * content via the `lui-overlay-anim` class on the variant. Works for
+   * BOTH Radix overlays (data-state="open|closed") and react-aria-components
+   * overlays (data-entering / data-exiting) — DatePicker/DateRangePicker
+   * use RAC's own Popover.
+   *
+   * Why this isn't pure transitions or pure animations for Radix:
+   *   - Pure transitions interpolate from current value (smooth on rapid
+   *     toggle) but Radix's Presence only waits for CSS animation events
+   *     (animationend), not transitionend. So the close animation would
+   *     never visibly play — Radix would unmount the element immediately.
+   *   - Pure CSS animations are observed by Presence, but they restart
+   *     from their `from` keyframe on every state change, causing visible
+   *     jitter on rapid open/close/open (jumps to opacity 1 mid-fade).
+   *
+   * Hybrid for Radix: transitions drive the visual (smooth interpolation),
+   * and a dummy keyframe animation runs alongside on close. The keyframe
+   * has no visual effect — it animates `--lui-tick` — but Presence sees
+   * an active animation and waits the 200ms before unmounting.
+   *
+   * For RAC: the dummy keyframe isn't needed — RAC's Overlay waits for
+   * either animationend OR transitionend before unmounting. Pure
+   * transitions driven off [data-entering] / [data-exiting] are enough.
+   *
+   * Entry uses `@starting-style` (Radix) and [data-entering] (RAC) so the
+   * transition fires from the closed values on first mount in both.
+   */
+  .lui-overlay-anim {
+    opacity: 1;
+    scale: 1;
+    transition:
+      opacity 200ms ease-out,
+      scale 200ms ease-out;
+  }
+  /* Radix close: keep the dummy keyframe so Presence waits. */
+  .lui-overlay-anim[data-state='closed'] {
+    opacity: 0;
+    scale: 0.95;
+    animation: lui-overlay-hold 200ms forwards;
+  }
+  /* RAC enter/exit: transitions alone — RAC listens for transitionend. */
+  .lui-overlay-anim[data-entering],
+  .lui-overlay-anim[data-exiting] {
+    opacity: 0;
+    scale: 0.95;
+  }
+}
+
+@starting-style {
+  .lui-overlay-anim {
+    opacity: 0;
+    scale: 0.95;
+  }
+}
+
+/* No-op keyframe — runs the clock for Radix Presence; visual change is
+   handled by the transition declared in `.lui-overlay-anim`. */
+@keyframes lui-overlay-hold {
+  from {
+    --lui-tick: 0;
+  }
+  to {
+    --lui-tick: 1;
+  }
+}
+
+@layer utilities {
+  /*
+   * Sheet (edge-anchored Dialog) slide-from-side animation. Same hybrid
+   * transition + dummy-keyframe approach as `.lui-overlay-anim`. The
+   * `data-side` attribute is set on the content element by the Sheet
+   * component (top / right / bottom / left).
+   */
+  .lui-sheet-anim {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    transition:
+      opacity 200ms ease-out,
+      transform 280ms cubic-bezier(0.2, 0, 0.2, 1);
+  }
+  .lui-sheet-anim[data-state='closed'] {
+    opacity: 0;
+    animation: lui-overlay-hold 280ms forwards;
+  }
+  .lui-sheet-anim[data-state='closed'][data-side='right'] {
+    transform: translate3d(100%, 0, 0);
+  }
+  .lui-sheet-anim[data-state='closed'][data-side='left'] {
+    transform: translate3d(-100%, 0, 0);
+  }
+  .lui-sheet-anim[data-state='closed'][data-side='top'] {
+    transform: translate3d(0, -100%, 0);
+  }
+  .lui-sheet-anim[data-state='closed'][data-side='bottom'] {
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+/* First-mount entry. The transition fires from these starting values to the
+   resting (translate3d(0,0,0)) state declared in `.lui-sheet-anim`. */
+@starting-style {
+  .lui-sheet-anim[data-side='right'] {
+    transform: translate3d(100%, 0, 0);
+  }
+  .lui-sheet-anim[data-side='left'] {
+    transform: translate3d(-100%, 0, 0);
+  }
+  .lui-sheet-anim[data-side='top'] {
+    transform: translate3d(0, -100%, 0);
+  }
+  .lui-sheet-anim[data-side='bottom'] {
+    transform: translate3d(0, 100%, 0);
+  }
+}
+
+@layer utilities {
+  /*
+   * Accordion content height animation. Radix exposes
+   * `--radix-accordion-content-height` on the content element while it is
+   * mounted, so keyframe-driven height animations work reliably in both
+   * directions. Pure-keyframe approach (rather than the hybrid trick used
+   * by overlay/sheet) — Radix Presence waits on animationend, and the
+   * height variable is stable across the full transition window.
+   */
+  .lui-accordion-content {
+    overflow: hidden;
+  }
+  .lui-accordion-content[data-state='open'] {
+    animation: lui-accordion-down 220ms cubic-bezier(0.2, 0, 0.2, 1);
+  }
+  .lui-accordion-content[data-state='closed'] {
+    animation: lui-accordion-up 220ms cubic-bezier(0.2, 0, 0.2, 1);
+  }
+}
+
+@keyframes lui-accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes lui-accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+/* Progress indeterminate stripe — slides a translucent bar across the track. */
+@utility lui-progress-indeterminate {
+  animation: lui-progress-stripe 1500ms cubic-bezier(0.45, 0, 0.55, 1) infinite;
+}
+
+@keyframes lui-progress-stripe {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* React Aria's DateSegment uses ARIA spinbutton semantics and applies a
+   focus outline by default. Suppress it — our DateInput field gets its own
+   ring via the wrapping field chrome. */
+[role='spinbutton']:focus {
+  outline: none;
+}
+
+@layer utilities {
+  /* Button press feel: snappy scale-down on press (~90ms), springy release
+     back to scale(1) (~260ms with overshoot). Asymmetric timing — the kind
+     of click HeroUI v2 ships. Bundles the multi-property color transitions
+     in one declaration so they coexist with the transform timing.
+     Stays as a regular utility (not @utility) because it has a compound
+     `:active:not(:disabled)` selector that @utility doesn't support. */
+  .lui-btn-press {
+    transition:
+      background-color 150ms ease-out,
+      color 150ms ease-out,
+      border-color 150ms ease-out,
+      box-shadow 200ms ease-out,
+      transform 260ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  .lui-btn-press:active:not(:disabled) {
+    transform: scale(0.97);
+    transition-property: transform;
+    transition-duration: 90ms;
+    transition-timing-function: cubic-bezier(0.2, 0, 0.2, 1);
+  }
+
+  /* Underline grow used on tool header titles and inline hover affordances.
+     Compound `.is-active` selector keeps it in @layer rather than @utility. */
+  .accent-underline {
+    background-image: linear-gradient(to right, oklch(var(--violet)), oklch(var(--violet)));
+    background-size: 0% 2px;
+    background-repeat: no-repeat;
+    background-position: 0 100%;
+    transition: background-size 220ms cubic-bezier(0.2, 0, 0.2, 1);
+  }
+  .accent-underline.is-active {
+    background-size: 100% 2px;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes copy-pulse {
+  0% {
+    box-shadow: 0 0 0 0 oklch(var(--violet) / 0.5);
+  }
+  100% {
+    box-shadow: 0 0 0 8px oklch(var(--violet) / 0);
+  }
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(0);
+    opacity: 0.35;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 0;
+  }
+}
+
+@keyframes color-copied {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 30%) scale(0.6);
+  }
+  18% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.05);
+  }
+  32% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+  72% {
+    opacity: 1;
+    transform: translate(-50%, -130%) scale(0.95);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, -180%) scale(0.85);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Thin, themed scrollbars — sharp like the rest of the system, no rounding.
+   Applied globally so every overflowing surface (Select viewport, Sheet/Drawer
+   body, popovers, time-picker columns, the page itself) gets the same
+   treatment without per-component overrides. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: oklch(var(--border)) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: oklch(var(--border));
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  transition: background-color 160ms;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: oklch(var(--violet) / 0.55);
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-corner {
+  display: none;
+}
+
+/* Opt-in narrower variant for tight inner panels (time-picker columns, etc.). */
+@layer utilities {
+  .lui-scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: oklch(var(--border)) transparent;
+  }
+  .lui-scroll-thin::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  .lui-scroll-thin::-webkit-scrollbar-thumb {
+    border: 0;
+    background-clip: border-box;
+  }
+
+  /* Hide scrollbars entirely while keeping scroll behavior. */
+  .lui-scroll-hidden {
+    scrollbar-width: none;
+  }
+  .lui-scroll-hidden::-webkit-scrollbar {
+    display: none;
+  }
+}

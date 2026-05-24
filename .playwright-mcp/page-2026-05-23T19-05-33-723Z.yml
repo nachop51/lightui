@@ -1,0 +1,1054 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - region "Notifications alt+T"
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - heading "LightUI" [level=1] [ref=e8]
+        - radiogroup "Theme" [ref=e9]:
+          - radio "Light" [ref=e10] [cursor=pointer]
+          - radio "Dark" [ref=e11] [cursor=pointer]
+          - radio "System (light)" [checked] [ref=e12] [cursor=pointer]
+      - paragraph [ref=e13]: Minimalistic, sharp, animated React components. Violet accent only, sharp corners enforced, oklch tokens, Tailwind v4.
+    - generic [ref=e14]:
+      - generic [ref=e17]: Buttons — variants
+      - generic [ref=e18]:
+        - button "Solid" [ref=e19] [cursor=pointer]
+        - button "Outline" [ref=e20] [cursor=pointer]
+        - button "Ghost" [ref=e21] [cursor=pointer]
+        - button "Link" [ref=e22] [cursor=pointer]
+        - button "Destructive" [ref=e23] [cursor=pointer]
+        - button "Segment" [ref=e24] [cursor=pointer]
+    - generic [ref=e25]:
+      - generic [ref=e28]: Buttons — sizes
+      - generic [ref=e29]:
+        - button "xs" [ref=e30] [cursor=pointer]
+        - button "sm" [ref=e31] [cursor=pointer]
+        - button "md" [ref=e32] [cursor=pointer]
+        - button "lg" [ref=e33] [cursor=pointer]
+        - button "Add" [ref=e34] [cursor=pointer]:
+          - img [ref=e35]
+    - generic [ref=e37]:
+      - generic [ref=e40]: Buttons — states & content
+      - generic [ref=e41]:
+        - button "Loading" [disabled]:
+          - img
+          - text: Loading
+        - button "Disabled" [disabled]
+        - button "New item" [ref=e42] [cursor=pointer]:
+          - img [ref=e43]
+          - text: New item
+        - button "Next step" [ref=e45] [cursor=pointer]:
+          - text: Next step
+          - img [ref=e46]
+        - button "Full width" [ref=e48] [cursor=pointer]
+    - generic [ref=e49]:
+      - generic [ref=e52]: Button group
+      - generic [ref=e54]:
+        - group [ref=e55]:
+          - button "Bold" [ref=e56] [cursor=pointer]
+          - button "Italic" [ref=e57] [cursor=pointer]
+          - button "Underline" [ref=e58] [cursor=pointer]
+          - button "Strike" [ref=e59] [cursor=pointer]
+        - group [ref=e60]:
+          - button "Save" [ref=e61] [cursor=pointer]
+          - button "Save & close" [ref=e62] [cursor=pointer]
+          - button "More" [ref=e63] [cursor=pointer]:
+            - text: More
+            - img [ref=e64]
+        - group [ref=e66]:
+          - button "Top" [ref=e67] [cursor=pointer]
+          - button "Middle" [ref=e68] [cursor=pointer]
+          - button "Bottom" [ref=e69] [cursor=pointer]
+    - generic [ref=e70]:
+      - generic [ref=e73]: Global defaults (LightUIProvider)
+      - generic [ref=e75]:
+        - generic [ref=e76] [cursor=pointer]:
+          - 'switch "Global ripple: true" [checked] [ref=e77]'
+          - generic [ref=e78]: "Global ripple: true"
+        - paragraph [ref=e79]:
+          - text: Toggling this rewrites the root
+          - code [ref=e80]: defaults.Button.ripple
+          - text: "on"
+          - code [ref=e81]: <LightUIProvider>
+          - text: . All buttons below honor it. Any explicit
+          - code [ref=e82]: ripple
+          - text: prop on a single button still wins.
+        - generic [ref=e83]:
+          - button "Inherits global" [ref=e84] [cursor=pointer]
+          - button "Outline (inherits)" [ref=e85] [cursor=pointer]
+          - button "Forced on (ripple)" [ref=e86] [cursor=pointer]
+          - button "Forced off (ripple=false)" [ref=e87] [cursor=pointer]
+        - paragraph [ref=e88]: "Nested provider with its own defaults:"
+        - generic [ref=e89]:
+          - button "Inherits nested" [ref=e90] [cursor=pointer]
+          - button "Outline" [ref=e91] [cursor=pointer]
+          - button "Ghost" [ref=e92] [cursor=pointer]
+    - generic [ref=e93]:
+      - generic [ref=e96]: Label
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - generic [ref=e99]: Default label (sans, 14px medium)
+          - textbox "Default label (sans, 14px medium)" [ref=e100]:
+            - /placeholder: —
+        - generic [ref=e101]:
+          - generic [ref=e102]: Section label (12px uppercase tracked muted)
+          - textbox "Section label (12px uppercase tracked muted)" [ref=e103]:
+            - /placeholder: —
+    - generic [ref=e104]:
+      - generic [ref=e107]: Inputs — basics
+      - generic [ref=e108]:
+        - generic [ref=e109]:
+          - generic [ref=e110]: Email
+          - textbox "Email" [ref=e111]:
+            - /placeholder: you@example.com
+        - generic [ref=e112]:
+          - generic [ref=e113]: Invalid state
+          - textbox "Invalid state" [ref=e114]: not-an-email
+        - generic [ref=e115]:
+          - generic [ref=e116]: With start icon
+          - generic [ref=e117]:
+            - generic:
+              - img
+            - textbox "With start icon" [ref=e118]:
+              - /placeholder: Search…
+        - generic [ref=e119]:
+          - generic [ref=e120]: With end icon
+          - generic [ref=e121]:
+            - textbox "With end icon" [ref=e122]:
+              - /placeholder: "0.00"
+            - generic [ref=e124]: USD
+        - generic [ref=e125]:
+          - generic [ref=e126]: Read-only
+          - textbox "Read-only" [ref=e127]: value@example.com
+        - generic [ref=e128]:
+          - generic [ref=e129]: Disabled
+          - textbox "Disabled" [disabled] [ref=e130]:
+            - /placeholder: —
+    - generic [ref=e131]:
+      - generic [ref=e134]: Inputs — sizes
+      - generic [ref=e135]:
+        - generic [ref=e136]:
+          - generic [ref=e137]: sm
+          - textbox "sm" [ref=e138]:
+            - /placeholder: Small input
+        - generic [ref=e139]:
+          - generic [ref=e140]: md (default)
+          - textbox "md (default)" [ref=e141]:
+            - /placeholder: Default input
+        - generic [ref=e142]:
+          - generic [ref=e143]: lg
+          - textbox "lg" [ref=e144]:
+            - /placeholder: Large input
+        - generic [ref=e145]:
+          - generic [ref=e146]: mono (for code / hex / ids)
+          - textbox "mono (for code / hex / ids)" [ref=e147]:
+            - /placeholder: "0x1A2B3C4D"
+    - generic [ref=e148]:
+      - generic [ref=e151]: Textarea
+      - generic [ref=e153]:
+        - generic [ref=e154]: Notes
+        - textbox "Notes" [ref=e155]:
+          - /placeholder: Type something…
+    - generic [ref=e156]:
+      - generic [ref=e159]: Select
+      - generic [ref=e161]:
+        - generic [ref=e162]: Fruit
+        - combobox [ref=e163]:
+          - generic: Pick a fruit
+          - img [ref=e164]
+    - generic [ref=e166]:
+      - generic [ref=e169]: Card
+      - generic [ref=e171]:
+        - generic [ref=e172]:
+          - heading "Project status" [level=3] [ref=e173]
+          - paragraph [ref=e174]: Updated 2 minutes ago.
+        - paragraph [ref=e176]: Build is green. Coverage steady. Dependencies up to date.
+        - button "View report" [ref=e178] [cursor=pointer]
+    - generic [ref=e179]:
+      - generic [ref=e182]: Checkbox
+      - generic [ref=e183]:
+        - generic [ref=e184] [cursor=pointer]:
+          - checkbox "I agree to the terms" [ref=e185]:
+            - generic:
+              - img
+          - generic [ref=e186]: I agree to the terms
+        - generic [ref=e187] [cursor=pointer]:
+          - checkbox "sm" [checked] [ref=e188]:
+            - generic:
+              - img
+          - generic [ref=e189]: sm
+        - generic [ref=e190] [cursor=pointer]:
+          - checkbox "md" [checked] [ref=e191]:
+            - generic:
+              - img
+          - generic [ref=e192]: md
+        - generic [ref=e193] [cursor=pointer]:
+          - checkbox "lg" [checked] [ref=e194]:
+            - generic:
+              - img
+          - generic [ref=e195]: lg
+        - generic [ref=e196] [cursor=pointer]:
+          - checkbox "Indeterminate" [checked=mixed] [ref=e197]:
+            - generic:
+              - img
+          - generic [ref=e198]: Indeterminate
+        - generic [ref=e199] [cursor=pointer]:
+          - checkbox "Disabled" [disabled] [ref=e200]:
+            - generic:
+              - img
+          - generic [ref=e201]: Disabled
+    - generic [ref=e202]:
+      - generic [ref=e205]: Switch
+      - generic [ref=e206]:
+        - generic [ref=e207] [cursor=pointer]:
+          - switch "Push notifications" [checked] [ref=e208]
+          - generic [ref=e209]: Push notifications
+        - generic [ref=e210] [cursor=pointer]:
+          - switch "sm" [checked] [ref=e211]
+          - generic [ref=e212]: sm
+        - generic [ref=e213] [cursor=pointer]:
+          - switch "md" [checked] [ref=e214]
+          - generic [ref=e215]: md
+        - generic [ref=e216] [cursor=pointer]:
+          - switch "lg" [checked] [ref=e217]
+          - generic [ref=e218]: lg
+        - generic [ref=e219] [cursor=pointer]:
+          - switch "Disabled" [disabled] [ref=e220]
+          - generic [ref=e221]: Disabled
+    - generic [ref=e222]:
+      - generic [ref=e225]: Badge / Chip
+      - generic [ref=e226]:
+        - generic [ref=e227]: Subtle
+        - generic [ref=e228]: Solid
+        - generic [ref=e229]: Outline
+        - generic [ref=e230]: Success
+        - generic [ref=e231]: Warning
+        - generic [ref=e232]: Error
+        - generic [ref=e233]: Info
+        - checkbox "TypeScript" [checked] [ref=e234] [cursor=pointer]:
+          - generic [ref=e235]:
+            - generic:
+              - img
+          - generic [ref=e236]: TypeScript
+        - checkbox "ESM" [ref=e237] [cursor=pointer]:
+          - generic [ref=e238]:
+            - generic:
+              - img
+          - generic [ref=e239]: ESM
+        - checkbox "React Server Components" [ref=e240] [cursor=pointer]:
+          - generic [ref=e241]:
+            - generic:
+              - img
+          - generic [ref=e242]: React Server Components
+    - generic [ref=e243]:
+      - generic [ref=e246]: Segmented control
+      - generic [ref=e248]:
+        - generic [ref=e249]: Framework
+        - radiogroup [ref=e250]:
+          - radio "React" [checked] [ref=e251] [cursor=pointer]
+          - radio "Solid" [ref=e252] [cursor=pointer]
+          - radio "Svelte" [ref=e253] [cursor=pointer]
+    - generic [ref=e254]:
+      - generic [ref=e257]: Tooltip — variants
+      - generic [ref=e258]:
+        - button "Default" [ref=e259] [cursor=pointer]
+        - button "Solid" [ref=e260] [cursor=pointer]
+        - button "Accent" [ref=e261] [cursor=pointer]
+        - button "Muted" [ref=e262] [cursor=pointer]
+    - generic [ref=e263]:
+      - generic [ref=e266]: Tooltip — sizes & sides
+      - generic [ref=e267]:
+        - button "sm tooltip" [ref=e268] [cursor=pointer]
+        - button "md tooltip" [ref=e269] [cursor=pointer]
+        - button "lg tooltip" [ref=e270] [cursor=pointer]
+        - button "top" [ref=e271] [cursor=pointer]
+        - button "right" [ref=e272] [cursor=pointer]
+        - button "bottom" [ref=e273] [cursor=pointer]
+        - button "left" [ref=e274] [cursor=pointer]
+    - generic [ref=e275]:
+      - generic [ref=e278]: CopyButton
+      - generic [ref=e279]:
+        - button "Copy" [ref=e280] [cursor=pointer]:
+          - img [ref=e281]
+          - text: Copy
+        - button "Copy hex" [ref=e284] [cursor=pointer]:
+          - img [ref=e285]
+          - text: Copy hex
+        - button "Copy" [disabled] [ref=e288]:
+          - img [ref=e289]
+          - text: Copy
+    - generic [ref=e292]:
+      - generic [ref=e295]: Separator
+      - generic [ref=e297]:
+        - generic [ref=e298]:
+          - paragraph [ref=e299]: Above the line
+          - paragraph [ref=e300]: Below the line
+        - generic [ref=e301]:
+          - generic [ref=e302]: Left
+          - generic [ref=e303]: Middle
+          - generic [ref=e304]: Right
+    - generic [ref=e305]:
+      - generic [ref=e308]: Dialog — sizes
+      - generic [ref=e309]:
+        - button "sm" [ref=e310] [cursor=pointer]
+        - button "md (default)" [ref=e311] [cursor=pointer]
+        - button "lg" [ref=e312] [cursor=pointer]
+        - button "xl" [ref=e313] [cursor=pointer]
+    - generic [ref=e314]:
+      - generic [ref=e317]: Popover
+      - generic [ref=e318]:
+        - button "md (default)" [ref=e319] [cursor=pointer]
+        - button "sm" [ref=e320] [cursor=pointer]
+        - button "lg" [ref=e321] [cursor=pointer]
+        - button "right side" [ref=e322] [cursor=pointer]
+    - generic [ref=e323]:
+      - generic [ref=e326]: Dropdown menu
+      - button "Sort" [ref=e328] [cursor=pointer]:
+        - text: Sort
+        - img [ref=e329]
+    - generic [ref=e331]:
+      - generic [ref=e334]: Tabs
+      - generic [ref=e336]:
+        - generic [ref=e337]:
+          - tablist [ref=e338]:
+            - tab "Overview" [selected] [ref=e339] [cursor=pointer]
+            - tab "Metrics" [ref=e340] [cursor=pointer]
+            - tab "Activity" [ref=e341] [cursor=pointer]
+          - tabpanel "Overview" [ref=e342]:
+            - paragraph [ref=e343]: Line variant. Active trigger sits over the bottom border.
+        - generic [ref=e344]:
+          - tablist [ref=e345]:
+            - tab "Day" [selected] [ref=e346] [cursor=pointer]
+            - tab "Week" [ref=e347] [cursor=pointer]
+            - tab "Month" [ref=e348] [cursor=pointer]
+          - tabpanel "Day" [ref=e349]: Solid variant. Active trigger is the violet thumb.
+        - generic [ref=e350]:
+          - tablist [ref=e351]:
+            - tab "All" [selected] [ref=e352] [cursor=pointer]
+            - tab "Open" [ref=e353] [cursor=pointer]
+            - tab "Closed" [ref=e354] [cursor=pointer]
+          - tabpanel "All" [ref=e355]:
+            - code [ref=e356]: fullWidth
+            - text: + lg size — triggers split the row.
+    - generic [ref=e357]:
+      - generic [ref=e360]: Radio group
+      - generic [ref=e362]:
+        - generic [ref=e363]:
+          - generic [ref=e364]: Vertical (default)
+          - radiogroup [ref=e365]:
+            - generic [ref=e366] [cursor=pointer]:
+              - radio "Hobby — free" [checked] [ref=e367]
+              - generic [ref=e369]: Hobby — free
+            - generic [ref=e370] [cursor=pointer]:
+              - radio "Pro — $12 / mo" [ref=e371]
+              - generic [ref=e372]: Pro — $12 / mo
+            - generic [ref=e373] [cursor=pointer]:
+              - radio "Team — $24 / user / mo" [ref=e374]
+              - generic [ref=e375]: Team — $24 / user / mo
+        - generic [ref=e376]:
+          - generic [ref=e377]: Horizontal
+          - radiogroup [ref=e378]:
+            - generic [ref=e379] [cursor=pointer]:
+              - radio "Small" [ref=e380]
+              - generic [ref=e381]: Small
+            - generic [ref=e382] [cursor=pointer]:
+              - radio "Medium" [checked] [ref=e383]
+              - generic [ref=e385]: Medium
+            - generic [ref=e386] [cursor=pointer]:
+              - radio "Large" [ref=e387]
+              - generic [ref=e388]: Large
+        - generic [ref=e389]:
+          - generic [ref=e390]: Sizes
+          - generic [ref=e391]:
+            - radiogroup [ref=e392]:
+              - generic [ref=e393] [cursor=pointer]:
+                - radio "sm A" [checked] [ref=e394]
+                - generic [ref=e396]: sm A
+              - generic [ref=e397] [cursor=pointer]:
+                - radio "sm B" [ref=e398]
+                - generic [ref=e399]: sm B
+            - radiogroup [ref=e400]:
+              - generic [ref=e401] [cursor=pointer]:
+                - radio "md A" [checked] [ref=e402]
+                - generic [ref=e404]: md A
+              - generic [ref=e405] [cursor=pointer]:
+                - radio "md B" [ref=e406]
+                - generic [ref=e407]: md B
+            - radiogroup [ref=e408]:
+              - generic [ref=e409] [cursor=pointer]:
+                - radio "lg A" [checked] [ref=e410]
+                - generic [ref=e412]: lg A
+              - generic [ref=e413] [cursor=pointer]:
+                - radio "lg B" [ref=e414]
+                - generic [ref=e415]: lg B
+    - generic [ref=e419]: Skeleton
+    - generic [ref=e430]:
+      - generic [ref=e433]: Progress
+      - generic [ref=e435]:
+        - generic [ref=e436]:
+          - generic [ref=e437]: 25%
+          - progressbar [ref=e438]
+        - generic [ref=e440]:
+          - generic [ref=e441]: 60% sm
+          - progressbar [ref=e442]
+        - generic [ref=e444]:
+          - generic [ref=e445]: 90% lg
+          - progressbar [ref=e446]
+        - generic [ref=e448]:
+          - generic [ref=e449]: success
+          - progressbar [ref=e450]
+        - generic [ref=e452]:
+          - generic [ref=e453]: warning
+          - progressbar [ref=e454]
+        - generic [ref=e456]:
+          - generic [ref=e457]: error
+          - progressbar [ref=e458]
+        - generic [ref=e460]:
+          - generic [ref=e461]: ∞
+          - progressbar [ref=e462]
+    - generic [ref=e464]:
+      - generic [ref=e467]: Accordion
+      - generic [ref=e469]:
+        - generic [ref=e470]:
+          - generic [ref=e471]: Variants — single (default)
+          - generic [ref=e472]:
+            - generic [ref=e473]:
+              - heading "Default — Is it sharp?" [level=3] [ref=e475]:
+                - button "Default — Is it sharp?" [ref=e476] [cursor=pointer]:
+                  - text: Default — Is it sharp?
+                  - img [ref=e477]
+              - heading "Is it animated?" [level=3] [ref=e480]:
+                - button "Is it animated?" [ref=e481] [cursor=pointer]:
+                  - text: Is it animated?
+                  - img [ref=e482]
+              - heading "Single-open by default" [level=3] [ref=e485]:
+                - button "Single-open by default" [ref=e486] [cursor=pointer]:
+                  - text: Single-open by default
+                  - img [ref=e487]
+            - generic [ref=e489]:
+              - heading "Bordered" [level=3] [ref=e491]:
+                - button "Bordered" [ref=e492] [cursor=pointer]:
+                  - text: Bordered
+                  - img [ref=e493]
+              - heading "Heavier chrome" [level=3] [ref=e496]:
+                - button "Heavier chrome" [ref=e497] [cursor=pointer]:
+                  - text: Heavier chrome
+                  - img [ref=e498]
+              - heading "Padded triggers" [level=3] [ref=e501]:
+                - button "Padded triggers" [ref=e502] [cursor=pointer]:
+                  - text: Padded triggers
+                  - img [ref=e503]
+            - generic [ref=e505]:
+              - heading "Ghost" [level=3] [ref=e507]:
+                - button "Ghost" [ref=e508] [cursor=pointer]:
+                  - text: Ghost
+                  - img [ref=e509]
+              - heading "Chrome-free" [level=3] [ref=e512]:
+                - button "Chrome-free" [ref=e513] [cursor=pointer]:
+                  - text: Chrome-free
+                  - img [ref=e514]
+              - heading "Quietest look" [level=3] [ref=e517]:
+                - button "Quietest look" [ref=e518] [cursor=pointer]:
+                  - text: Quietest look
+                  - img [ref=e519]
+        - generic [ref=e521]:
+          - generic [ref=e522]: Multiple — open many at once
+          - generic [ref=e523]:
+            - generic [ref=e524]:
+              - heading "Default + multiple" [level=3] [ref=e526]:
+                - button "Default + multiple" [ref=e527] [cursor=pointer]:
+                  - text: Default + multiple
+                  - img [ref=e528]
+              - heading "Try opening this too" [level=3] [ref=e531]:
+                - button "Try opening this too" [ref=e532] [cursor=pointer]:
+                  - text: Try opening this too
+                  - img [ref=e533]
+            - generic [ref=e535]:
+              - generic [ref=e536]:
+                - heading "Bordered + multiple" [level=3] [ref=e537]:
+                  - button "Bordered + multiple" [expanded] [ref=e538] [cursor=pointer]:
+                    - text: Bordered + multiple
+                    - img [ref=e539]
+                - region "Bordered + multiple" [ref=e541]:
+                  - generic [ref=e542]:
+                    - text: Open by default via
+                    - code [ref=e543]: "defaultValue={['a']}"
+                    - text: .
+              - heading "And another" [level=3] [ref=e545]:
+                - button "And another" [ref=e546] [cursor=pointer]:
+                  - text: And another
+                  - img [ref=e547]
+            - generic [ref=e549]:
+              - heading "Ghost + multiple" [level=3] [ref=e551]:
+                - button "Ghost + multiple" [ref=e552] [cursor=pointer]:
+                  - text: Ghost + multiple
+                  - img [ref=e553]
+              - heading "Both open together" [level=3] [ref=e556]:
+                - button "Both open together" [ref=e557] [cursor=pointer]:
+                  - text: Both open together
+                  - img [ref=e558]
+        - generic [ref=e560]:
+          - generic [ref=e561]: Sizes — sm · md · lg
+          - generic [ref=e562]:
+            - generic [ref=e563]:
+              - heading "Small" [level=3] [ref=e565]:
+                - button "Small" [ref=e566] [cursor=pointer]:
+                  - text: Small
+                  - img [ref=e567]
+              - heading "Compact rows" [level=3] [ref=e570]:
+                - button "Compact rows" [ref=e571] [cursor=pointer]:
+                  - text: Compact rows
+                  - img [ref=e572]
+            - generic [ref=e574]:
+              - heading "Medium" [level=3] [ref=e576]:
+                - button "Medium" [ref=e577] [cursor=pointer]:
+                  - text: Medium
+                  - img [ref=e578]
+              - heading "Balanced" [level=3] [ref=e581]:
+                - button "Balanced" [ref=e582] [cursor=pointer]:
+                  - text: Balanced
+                  - img [ref=e583]
+            - generic [ref=e585]:
+              - heading "Large" [level=3] [ref=e587]:
+                - button "Large" [ref=e588] [cursor=pointer]:
+                  - text: Large
+                  - img [ref=e589]
+              - heading "Hero-style FAQ" [level=3] [ref=e592]:
+                - button "Hero-style FAQ" [ref=e593] [cursor=pointer]:
+                  - text: Hero-style FAQ
+                  - img [ref=e594]
+    - generic [ref=e596]:
+      - generic [ref=e599]: Alert dialog
+      - generic [ref=e601]:
+        - button "Default" [ref=e602] [cursor=pointer]
+        - button "Destructive" [ref=e603] [cursor=pointer]
+    - generic [ref=e604]:
+      - generic [ref=e607]: Toast
+      - generic [ref=e609]:
+        - button "Default" [ref=e610] [cursor=pointer]
+        - button "Success" [ref=e611] [cursor=pointer]
+        - button "Error" [ref=e612] [cursor=pointer]
+        - button "Warning" [ref=e613] [cursor=pointer]
+        - button "Promise" [ref=e614] [cursor=pointer]
+    - generic [ref=e615]:
+      - generic [ref=e618]: Sheet
+      - generic [ref=e620]:
+        - button "From right" [ref=e621] [cursor=pointer]
+        - button "From left" [ref=e622] [cursor=pointer]
+        - button "From top" [ref=e623] [cursor=pointer]
+        - button "From bottom" [ref=e624] [cursor=pointer]
+        - button "Right · lg" [ref=e625] [cursor=pointer]
+    - generic [ref=e626]:
+      - generic [ref=e629]: Drawer
+      - generic [ref=e631]:
+        - button "From bottom" [ref=e632] [cursor=pointer]
+        - button "From top" [ref=e633] [cursor=pointer]
+    - generic [ref=e634]:
+      - generic [ref=e637]: Calendar
+      - generic [ref=e639]:
+        - application "Single date, May 2026" [ref=e640]:
+          - heading "Single date, May 2026" [level=2] [ref=e642]
+          - generic [ref=e643]:
+            - button "Previous month" [ref=e644] [cursor=pointer]:
+              - img [ref=e645]
+            - heading [level=2] [ref=e647]: May 2026
+            - button "Next month" [ref=e648] [cursor=pointer]:
+              - img [ref=e649]
+          - grid "Single date, May 2026" [ref=e651]:
+            - rowgroup [ref=e652]:
+              - row [ref=e653]:
+                - columnheader [ref=e654]: S
+                - columnheader [ref=e655]: M
+                - columnheader [ref=e656]: T
+                - columnheader [ref=e657]: W
+                - columnheader [ref=e658]: T
+                - columnheader [ref=e659]: F
+                - columnheader [ref=e660]: S
+            - rowgroup [ref=e661]:
+              - row "Sunday, April 26, 2026 Monday, April 27, 2026 Tuesday, April 28, 2026 Wednesday, April 29, 2026 Thursday, April 30, 2026 Friday, May 1, 2026 Saturday, May 2, 2026" [ref=e662]:
+                - gridcell "Sunday, April 26, 2026" [disabled] [ref=e663]:
+                  - button "Sunday, April 26, 2026" [disabled]: "26"
+                - gridcell "Monday, April 27, 2026" [disabled] [ref=e664]:
+                  - button "Monday, April 27, 2026" [disabled]: "27"
+                - gridcell "Tuesday, April 28, 2026" [disabled] [ref=e665]:
+                  - button "Tuesday, April 28, 2026" [disabled]: "28"
+                - gridcell "Wednesday, April 29, 2026" [disabled] [ref=e666]:
+                  - button "Wednesday, April 29, 2026" [disabled]: "29"
+                - gridcell "Thursday, April 30, 2026" [disabled] [ref=e667]:
+                  - button "Thursday, April 30, 2026" [disabled]: "30"
+                - gridcell "Friday, May 1, 2026" [ref=e668]:
+                  - button "Friday, May 1, 2026" [ref=e669] [cursor=pointer]: "1"
+                - gridcell "Saturday, May 2, 2026" [ref=e670]:
+                  - button "Saturday, May 2, 2026" [ref=e671] [cursor=pointer]: "2"
+              - row "Sunday, May 3, 2026 Monday, May 4, 2026 Tuesday, May 5, 2026 Wednesday, May 6, 2026 Thursday, May 7, 2026 Friday, May 8, 2026 Saturday, May 9, 2026" [ref=e672]:
+                - gridcell "Sunday, May 3, 2026" [ref=e673]:
+                  - button "Sunday, May 3, 2026" [ref=e674] [cursor=pointer]: "3"
+                - gridcell "Monday, May 4, 2026" [ref=e675]:
+                  - button "Monday, May 4, 2026" [ref=e676] [cursor=pointer]: "4"
+                - gridcell "Tuesday, May 5, 2026" [ref=e677]:
+                  - button "Tuesday, May 5, 2026" [ref=e678] [cursor=pointer]: "5"
+                - gridcell "Wednesday, May 6, 2026" [ref=e679]:
+                  - button "Wednesday, May 6, 2026" [ref=e680] [cursor=pointer]: "6"
+                - gridcell "Thursday, May 7, 2026" [ref=e681]:
+                  - button "Thursday, May 7, 2026" [ref=e682] [cursor=pointer]: "7"
+                - gridcell "Friday, May 8, 2026" [ref=e683]:
+                  - button "Friday, May 8, 2026" [ref=e684] [cursor=pointer]: "8"
+                - gridcell "Saturday, May 9, 2026" [ref=e685]:
+                  - button "Saturday, May 9, 2026" [ref=e686] [cursor=pointer]: "9"
+              - row "Sunday, May 10, 2026 Monday, May 11, 2026 Tuesday, May 12, 2026 Wednesday, May 13, 2026 Thursday, May 14, 2026 Friday, May 15, 2026 Saturday, May 16, 2026" [ref=e687]:
+                - gridcell "Sunday, May 10, 2026" [ref=e688]:
+                  - button "Sunday, May 10, 2026" [ref=e689] [cursor=pointer]: "10"
+                - gridcell "Monday, May 11, 2026" [ref=e690]:
+                  - button "Monday, May 11, 2026" [ref=e691] [cursor=pointer]: "11"
+                - gridcell "Tuesday, May 12, 2026" [ref=e692]:
+                  - button "Tuesday, May 12, 2026" [ref=e693] [cursor=pointer]: "12"
+                - gridcell "Wednesday, May 13, 2026" [ref=e694]:
+                  - button "Wednesday, May 13, 2026" [ref=e695] [cursor=pointer]: "13"
+                - gridcell "Thursday, May 14, 2026" [ref=e696]:
+                  - button "Thursday, May 14, 2026" [ref=e697] [cursor=pointer]: "14"
+                - gridcell "Friday, May 15, 2026" [ref=e698]:
+                  - button "Friday, May 15, 2026" [ref=e699] [cursor=pointer]: "15"
+                - gridcell "Saturday, May 16, 2026" [ref=e700]:
+                  - button "Saturday, May 16, 2026" [ref=e701] [cursor=pointer]: "16"
+              - row "Sunday, May 17, 2026 Monday, May 18, 2026 Tuesday, May 19, 2026 Wednesday, May 20, 2026 Thursday, May 21, 2026 Friday, May 22, 2026 Today, Saturday, May 23, 2026" [ref=e702]:
+                - gridcell "Sunday, May 17, 2026" [ref=e703]:
+                  - button "Sunday, May 17, 2026" [ref=e704] [cursor=pointer]: "17"
+                - gridcell "Monday, May 18, 2026" [ref=e705]:
+                  - button "Monday, May 18, 2026" [ref=e706] [cursor=pointer]: "18"
+                - gridcell "Tuesday, May 19, 2026" [ref=e707]:
+                  - button "Tuesday, May 19, 2026" [ref=e708] [cursor=pointer]: "19"
+                - gridcell "Wednesday, May 20, 2026" [ref=e709]:
+                  - button "Wednesday, May 20, 2026" [ref=e710] [cursor=pointer]: "20"
+                - gridcell "Thursday, May 21, 2026" [ref=e711]:
+                  - button "Thursday, May 21, 2026" [ref=e712] [cursor=pointer]: "21"
+                - gridcell "Friday, May 22, 2026" [ref=e713]:
+                  - button "Friday, May 22, 2026" [ref=e714] [cursor=pointer]: "22"
+                - gridcell "Today, Saturday, May 23, 2026" [ref=e715]:
+                  - button "Today, Saturday, May 23, 2026" [ref=e716] [cursor=pointer]: "23"
+              - row "Sunday, May 24, 2026 Monday, May 25, 2026 Tuesday, May 26, 2026 Wednesday, May 27, 2026 Thursday, May 28, 2026 Friday, May 29, 2026 Saturday, May 30, 2026" [ref=e717]:
+                - gridcell "Sunday, May 24, 2026" [ref=e718]:
+                  - button "Sunday, May 24, 2026" [ref=e719] [cursor=pointer]: "24"
+                - gridcell "Monday, May 25, 2026" [ref=e720]:
+                  - button "Monday, May 25, 2026" [ref=e721] [cursor=pointer]: "25"
+                - gridcell "Tuesday, May 26, 2026" [ref=e722]:
+                  - button "Tuesday, May 26, 2026" [ref=e723] [cursor=pointer]: "26"
+                - gridcell "Wednesday, May 27, 2026" [ref=e724]:
+                  - button "Wednesday, May 27, 2026" [ref=e725] [cursor=pointer]: "27"
+                - gridcell "Thursday, May 28, 2026" [ref=e726]:
+                  - button "Thursday, May 28, 2026" [ref=e727] [cursor=pointer]: "28"
+                - gridcell "Friday, May 29, 2026" [ref=e728]:
+                  - button "Friday, May 29, 2026" [ref=e729] [cursor=pointer]: "29"
+                - gridcell "Saturday, May 30, 2026" [ref=e730]:
+                  - button "Saturday, May 30, 2026" [ref=e731] [cursor=pointer]: "30"
+              - row "Sunday, May 31, 2026 Monday, June 1, 2026 Tuesday, June 2, 2026 Wednesday, June 3, 2026 Thursday, June 4, 2026 Friday, June 5, 2026 Saturday, June 6, 2026" [ref=e732]:
+                - gridcell "Sunday, May 31, 2026" [ref=e733]:
+                  - button "Sunday, May 31, 2026" [ref=e734] [cursor=pointer]: "31"
+                - gridcell "Monday, June 1, 2026" [disabled] [ref=e735]:
+                  - button "Monday, June 1, 2026" [disabled]: "1"
+                - gridcell "Tuesday, June 2, 2026" [disabled] [ref=e736]:
+                  - button "Tuesday, June 2, 2026" [disabled]: "2"
+                - gridcell "Wednesday, June 3, 2026" [disabled] [ref=e737]:
+                  - button "Wednesday, June 3, 2026" [disabled]: "3"
+                - gridcell "Thursday, June 4, 2026" [disabled] [ref=e738]:
+                  - button "Thursday, June 4, 2026" [disabled]: "4"
+                - gridcell "Friday, June 5, 2026" [disabled] [ref=e739]:
+                  - button "Friday, June 5, 2026" [disabled]: "5"
+                - gridcell "Saturday, June 6, 2026" [disabled] [ref=e740]:
+                  - button "Saturday, June 6, 2026" [disabled]: "6"
+          - generic [ref=e741]:
+            - button "Next"
+        - application "Date range, May 2026" [ref=e742]:
+          - heading "Date range, May 2026" [level=2] [ref=e744]
+          - generic [ref=e745]:
+            - button "Previous month" [ref=e746] [cursor=pointer]:
+              - img [ref=e747]
+            - heading [level=2] [ref=e749]: May 2026
+            - button "Next month" [ref=e750] [cursor=pointer]:
+              - img [ref=e751]
+          - grid "Date range, May 2026" [ref=e753]:
+            - rowgroup [ref=e754]:
+              - row [ref=e755]:
+                - columnheader [ref=e756]: S
+                - columnheader [ref=e757]: M
+                - columnheader [ref=e758]: T
+                - columnheader [ref=e759]: W
+                - columnheader [ref=e760]: T
+                - columnheader [ref=e761]: F
+                - columnheader [ref=e762]: S
+            - rowgroup [ref=e763]:
+              - row "Sunday, April 26, 2026 Monday, April 27, 2026 Tuesday, April 28, 2026 Wednesday, April 29, 2026 Thursday, April 30, 2026 Friday, May 1, 2026 Saturday, May 2, 2026" [ref=e764]:
+                - gridcell "Sunday, April 26, 2026" [disabled] [ref=e765]:
+                  - button "Sunday, April 26, 2026" [disabled]: "26"
+                - gridcell "Monday, April 27, 2026" [disabled] [ref=e766]:
+                  - button "Monday, April 27, 2026" [disabled]: "27"
+                - gridcell "Tuesday, April 28, 2026" [disabled] [ref=e767]:
+                  - button "Tuesday, April 28, 2026" [disabled]: "28"
+                - gridcell "Wednesday, April 29, 2026" [disabled] [ref=e768]:
+                  - button "Wednesday, April 29, 2026" [disabled]: "29"
+                - gridcell "Thursday, April 30, 2026" [disabled] [ref=e769]:
+                  - button "Thursday, April 30, 2026" [disabled]: "30"
+                - gridcell "Friday, May 1, 2026" [ref=e770]:
+                  - button "Friday, May 1, 2026" [ref=e771] [cursor=pointer]: "1"
+                - gridcell "Saturday, May 2, 2026" [ref=e772]:
+                  - button "Saturday, May 2, 2026" [ref=e773] [cursor=pointer]: "2"
+              - row "Sunday, May 3, 2026 Monday, May 4, 2026 Tuesday, May 5, 2026 Wednesday, May 6, 2026 Thursday, May 7, 2026 Friday, May 8, 2026 Saturday, May 9, 2026" [ref=e774]:
+                - gridcell "Sunday, May 3, 2026" [ref=e775]:
+                  - button "Sunday, May 3, 2026" [ref=e776] [cursor=pointer]: "3"
+                - gridcell "Monday, May 4, 2026" [ref=e777]:
+                  - button "Monday, May 4, 2026" [ref=e778] [cursor=pointer]: "4"
+                - gridcell "Tuesday, May 5, 2026" [ref=e779]:
+                  - button "Tuesday, May 5, 2026" [ref=e780] [cursor=pointer]: "5"
+                - gridcell "Wednesday, May 6, 2026" [ref=e781]:
+                  - button "Wednesday, May 6, 2026" [ref=e782] [cursor=pointer]: "6"
+                - gridcell "Thursday, May 7, 2026" [ref=e783]:
+                  - button "Thursday, May 7, 2026" [ref=e784] [cursor=pointer]: "7"
+                - gridcell "Friday, May 8, 2026" [ref=e785]:
+                  - button "Friday, May 8, 2026" [ref=e786] [cursor=pointer]: "8"
+                - gridcell "Saturday, May 9, 2026" [ref=e787]:
+                  - button "Saturday, May 9, 2026" [ref=e788] [cursor=pointer]: "9"
+              - row "Sunday, May 10, 2026 Monday, May 11, 2026 Tuesday, May 12, 2026 Wednesday, May 13, 2026 Thursday, May 14, 2026 Friday, May 15, 2026 Saturday, May 16, 2026" [ref=e789]:
+                - gridcell "Sunday, May 10, 2026" [ref=e790]:
+                  - button "Sunday, May 10, 2026" [ref=e791] [cursor=pointer]: "10"
+                - gridcell "Monday, May 11, 2026" [ref=e792]:
+                  - button "Monday, May 11, 2026" [ref=e793] [cursor=pointer]: "11"
+                - gridcell "Tuesday, May 12, 2026" [ref=e794]:
+                  - button "Tuesday, May 12, 2026" [ref=e795] [cursor=pointer]: "12"
+                - gridcell "Wednesday, May 13, 2026" [ref=e796]:
+                  - button "Wednesday, May 13, 2026" [ref=e797] [cursor=pointer]: "13"
+                - gridcell "Thursday, May 14, 2026" [ref=e798]:
+                  - button "Thursday, May 14, 2026" [ref=e799] [cursor=pointer]: "14"
+                - gridcell "Friday, May 15, 2026" [ref=e800]:
+                  - button "Friday, May 15, 2026" [ref=e801] [cursor=pointer]: "15"
+                - gridcell "Saturday, May 16, 2026" [ref=e802]:
+                  - button "Saturday, May 16, 2026" [ref=e803] [cursor=pointer]: "16"
+              - row "Sunday, May 17, 2026 Monday, May 18, 2026 Tuesday, May 19, 2026 Wednesday, May 20, 2026 Thursday, May 21, 2026 Friday, May 22, 2026 Today, Saturday, May 23, 2026" [ref=e804]:
+                - gridcell "Sunday, May 17, 2026" [ref=e805]:
+                  - button "Sunday, May 17, 2026" [ref=e806] [cursor=pointer]: "17"
+                - gridcell "Monday, May 18, 2026" [ref=e807]:
+                  - button "Monday, May 18, 2026" [ref=e808] [cursor=pointer]: "18"
+                - gridcell "Tuesday, May 19, 2026" [ref=e809]:
+                  - button "Tuesday, May 19, 2026" [ref=e810] [cursor=pointer]: "19"
+                - gridcell "Wednesday, May 20, 2026" [ref=e811]:
+                  - button "Wednesday, May 20, 2026" [ref=e812] [cursor=pointer]: "20"
+                - gridcell "Thursday, May 21, 2026" [ref=e813]:
+                  - button "Thursday, May 21, 2026" [ref=e814] [cursor=pointer]: "21"
+                - gridcell "Friday, May 22, 2026" [ref=e815]:
+                  - button "Friday, May 22, 2026" [ref=e816] [cursor=pointer]: "22"
+                - gridcell "Today, Saturday, May 23, 2026" [ref=e817]:
+                  - button "Today, Saturday, May 23, 2026" [ref=e818] [cursor=pointer]: "23"
+              - row "Sunday, May 24, 2026 Monday, May 25, 2026 Tuesday, May 26, 2026 Wednesday, May 27, 2026 Thursday, May 28, 2026 Friday, May 29, 2026 Saturday, May 30, 2026" [ref=e819]:
+                - gridcell "Sunday, May 24, 2026" [ref=e820]:
+                  - button "Sunday, May 24, 2026" [ref=e821] [cursor=pointer]: "24"
+                - gridcell "Monday, May 25, 2026" [ref=e822]:
+                  - button "Monday, May 25, 2026" [ref=e823] [cursor=pointer]: "25"
+                - gridcell "Tuesday, May 26, 2026" [ref=e824]:
+                  - button "Tuesday, May 26, 2026" [ref=e825] [cursor=pointer]: "26"
+                - gridcell "Wednesday, May 27, 2026" [ref=e826]:
+                  - button "Wednesday, May 27, 2026" [ref=e827] [cursor=pointer]: "27"
+                - gridcell "Thursday, May 28, 2026" [ref=e828]:
+                  - button "Thursday, May 28, 2026" [ref=e829] [cursor=pointer]: "28"
+                - gridcell "Friday, May 29, 2026" [ref=e830]:
+                  - button "Friday, May 29, 2026" [ref=e831] [cursor=pointer]: "29"
+                - gridcell "Saturday, May 30, 2026" [ref=e832]:
+                  - button "Saturday, May 30, 2026" [ref=e833] [cursor=pointer]: "30"
+              - row "Sunday, May 31, 2026 Monday, June 1, 2026 Tuesday, June 2, 2026 Wednesday, June 3, 2026 Thursday, June 4, 2026 Friday, June 5, 2026 Saturday, June 6, 2026" [ref=e834]:
+                - gridcell "Sunday, May 31, 2026" [ref=e835]:
+                  - button "Sunday, May 31, 2026" [ref=e836] [cursor=pointer]: "31"
+                - gridcell "Monday, June 1, 2026" [disabled] [ref=e837]:
+                  - button "Monday, June 1, 2026" [disabled]: "1"
+                - gridcell "Tuesday, June 2, 2026" [disabled] [ref=e838]:
+                  - button "Tuesday, June 2, 2026" [disabled]: "2"
+                - gridcell "Wednesday, June 3, 2026" [disabled] [ref=e839]:
+                  - button "Wednesday, June 3, 2026" [disabled]: "3"
+                - gridcell "Thursday, June 4, 2026" [disabled] [ref=e840]:
+                  - button "Thursday, June 4, 2026" [disabled]: "4"
+                - gridcell "Friday, June 5, 2026" [disabled] [ref=e841]:
+                  - button "Friday, June 5, 2026" [disabled]: "5"
+                - gridcell "Saturday, June 6, 2026" [disabled] [ref=e842]:
+                  - button "Saturday, June 6, 2026" [disabled]: "6"
+          - generic [ref=e843]:
+            - button "Next"
+    - generic [ref=e844]:
+      - generic [ref=e847]: Date / time inputs (segmented)
+      - generic [ref=e849]:
+        - generic [ref=e850]:
+          - generic [ref=e851]: Date
+          - group "Date Date" [ref=e853]:
+            - spinbutton "month, Date, Date" [ref=e854]: mm
+            - generic [ref=e855]: /
+            - spinbutton "day, Date, Date" [ref=e856]: dd
+            - generic [ref=e857]: /
+            - spinbutton "year, Date, Date" [ref=e858]: yyyy
+        - textbox [ref=e860]
+        - generic [ref=e861]:
+          - generic [ref=e862]: Time
+          - group "Time Time" [ref=e864]:
+            - spinbutton "hour, Time, Time" [ref=e865]: ––
+            - generic [ref=e866]: ":"
+            - spinbutton "minute, Time, Time" [ref=e867]: ––
+            - spinbutton "AM/PM, Time, Time" [ref=e868]: AM
+        - generic [ref=e869]:
+          - generic [ref=e870]: Date range
+          - group "Date range Date range" [ref=e871]:
+            - generic [ref=e872]:
+              - spinbutton "month, Start Date, Date range Date range" [ref=e873]: mm
+              - generic [ref=e874]: /
+              - spinbutton "day, Start Date, Date range Date range" [ref=e875]: dd
+              - generic [ref=e876]: /
+              - spinbutton "year, Start Date, Date range Date range" [ref=e877]: yyyy
+              - generic [ref=e878]: –
+              - spinbutton "month, End Date, Date range Date range" [ref=e879]: mm
+              - generic [ref=e880]: /
+              - spinbutton "day, End Date, Date range Date range" [ref=e881]: dd
+              - generic [ref=e882]: /
+              - spinbutton "year, End Date, Date range Date range" [ref=e883]: yyyy
+        - generic [ref=e884]:
+          - generic [ref=e885]: With invalid
+          - group "With invalid" [ref=e887]:
+            - spinbutton "month, With invalid" [ref=e888]: mm
+            - generic [ref=e889]: /
+            - spinbutton "day, With invalid" [ref=e890]: dd
+            - generic [ref=e891]: /
+            - spinbutton "year, With invalid" [ref=e892]: yyyy
+          - generic [ref=e893]: Pick another day
+        - textbox [ref=e895]
+        - generic [ref=e896]:
+          - generic [ref=e897]: Disabled
+          - group "Disabled" [disabled] [ref=e899]:
+            - spinbutton "month, Disabled" [disabled] [ref=e900]: mm
+            - generic [ref=e901]: /
+            - spinbutton "day, Disabled" [disabled] [ref=e902]: dd
+            - generic [ref=e903]: /
+            - spinbutton "year, Disabled" [disabled] [ref=e904]: yyyy
+        - textbox [disabled] [ref=e906]
+        - generic [ref=e907]:
+          - generic [ref=e908]: Read-only
+          - group "Read-only" [ref=e910]:
+            - spinbutton "month, Read-only" [ref=e911]: mm
+            - generic [ref=e912]: /
+            - spinbutton "day, Read-only" [ref=e913]: dd
+            - generic [ref=e914]: /
+            - spinbutton "year, Read-only" [ref=e915]: yyyy
+        - textbox [ref=e917]
+    - generic [ref=e918]:
+      - generic [ref=e921]: Date / time pickers (popover)
+      - generic [ref=e923]:
+        - generic [ref=e924]:
+          - generic [ref=e925]: Date picker
+          - group "Date picker" [ref=e926]:
+            - spinbutton "month, Date picker" [ref=e927]: mm
+            - generic [ref=e928]: /
+            - spinbutton "day, Date picker" [ref=e929]: dd
+            - generic [ref=e930]: /
+            - spinbutton "year, Date picker" [ref=e931]: yyyy
+            - button "Open calendar Date picker" [ref=e932] [cursor=pointer]:
+              - img [ref=e933]
+        - textbox [ref=e939]
+        - generic [ref=e940]:
+          - generic [ref=e941]: Date range picker
+          - group "Date range picker" [ref=e942]:
+            - generic [ref=e943]:
+              - spinbutton "month, Start Date, Date range picker" [ref=e944]: mm
+              - generic [ref=e945]: /
+              - spinbutton "day, Start Date, Date range picker" [ref=e946]: dd
+              - generic [ref=e947]: /
+              - spinbutton "year, Start Date, Date range picker" [ref=e948]: yyyy
+              - generic [ref=e949]: –
+              - spinbutton "month, End Date, Date range picker" [ref=e950]: mm
+              - generic [ref=e951]: /
+              - spinbutton "day, End Date, Date range picker" [ref=e952]: dd
+              - generic [ref=e953]: /
+              - spinbutton "year, End Date, Date range picker" [ref=e954]: yyyy
+            - button "Open calendar Date range picker" [ref=e955] [cursor=pointer]:
+              - img [ref=e956]
+        - generic [ref=e961]:
+          - generic [ref=e962]: Time picker (list, 24h)
+          - generic [ref=e963]:
+            - group "Time picker (list, 24h)" [ref=e965]:
+              - spinbutton "hour, Time picker (list, 24h)" [ref=e966]: ––
+              - generic [ref=e967]: ":"
+              - spinbutton "minute, Time picker (list, 24h)" [ref=e968]: ––
+            - button "Open time picker" [ref=e969] [cursor=pointer]:
+              - img [ref=e970]
+        - generic [ref=e973]:
+          - generic [ref=e974]: Clock variant (12h)
+          - generic [ref=e975]:
+            - group "Clock variant (12h)" [ref=e977]:
+              - spinbutton "hour, Clock variant (12h)" [ref=e978]: ––
+              - generic [ref=e979]: ":"
+              - spinbutton "minute, Clock variant (12h)" [ref=e980]: ––
+              - spinbutton "AM/PM, Clock variant (12h)" [ref=e981]: AM
+            - button "Open time picker" [expanded] [ref=e982] [cursor=pointer]:
+              - img [ref=e983]
+        - generic [ref=e986]:
+          - generic [ref=e987]: Clock + seconds (24h)
+          - generic [ref=e988]:
+            - group "Clock + seconds (24h)" [ref=e990]:
+              - spinbutton "hour, Clock + seconds (24h)" [ref=e991]: ––
+              - generic [ref=e992]: ":"
+              - spinbutton "minute, Clock + seconds (24h)" [ref=e993]: ––
+              - generic [ref=e994]: ":"
+              - spinbutton "second, Clock + seconds (24h)" [ref=e995]: ––
+            - button "Open time picker" [ref=e996] [cursor=pointer]:
+              - img [ref=e997]
+        - generic [ref=e1000]:
+          - generic [ref=e1001]: Hour only
+          - generic [ref=e1002]:
+            - group "Hour only" [ref=e1004]:
+              - spinbutton "hour, Hour only" [ref=e1005]: ––
+            - button "Open time picker" [ref=e1006] [cursor=pointer]:
+              - img [ref=e1007]
+        - generic [ref=e1010]:
+          - generic [ref=e1011]: Every 5 min (12h list)
+          - generic [ref=e1012]:
+            - group "Every 5 min (12h list)" [ref=e1014]:
+              - spinbutton "hour, Every 5 min (12h list)" [ref=e1015]: ––
+              - generic [ref=e1016]: ":"
+              - spinbutton "minute, Every 5 min (12h list)" [ref=e1017]: ––
+              - spinbutton "AM/PM, Every 5 min (12h list)" [ref=e1018]: AM
+            - button "Open time picker" [ref=e1019] [cursor=pointer]:
+              - img [ref=e1020]
+        - generic [ref=e1023]:
+          - generic [ref=e1024]: ms · 1 digit
+          - generic [ref=e1025]:
+            - generic [ref=e1026]:
+              - group "ms · 1 digit" [ref=e1027]:
+                - spinbutton "hour, ms · 1 digit" [ref=e1028]: ––
+                - generic [ref=e1029]: ":"
+                - spinbutton "minute, ms · 1 digit" [ref=e1030]: ––
+                - generic [ref=e1031]: ":"
+                - spinbutton "second, ms · 1 digit" [ref=e1032]: ––
+              - generic [ref=e1033]: .
+              - spinbutton "millisecond" [ref=e1034]: —
+            - button "Open time picker" [ref=e1035] [cursor=pointer]:
+              - img [ref=e1036]
+        - generic [ref=e1039]:
+          - generic [ref=e1040]: ms · 2 digits (12h)
+          - generic [ref=e1041]:
+            - generic [ref=e1042]:
+              - group "ms · 2 digits (12h)" [ref=e1043]:
+                - spinbutton "hour, ms · 2 digits (12h)" [ref=e1044]: ––
+                - generic [ref=e1045]: ":"
+                - spinbutton "minute, ms · 2 digits (12h)" [ref=e1046]: ––
+                - generic [ref=e1047]: ":"
+                - spinbutton "second, ms · 2 digits (12h)" [ref=e1048]: ––
+                - spinbutton "AM/PM, ms · 2 digits (12h)" [ref=e1049]: AM
+              - generic [ref=e1050]: .
+              - spinbutton "millisecond" [ref=e1051]: ——
+            - button "Open time picker" [ref=e1052] [cursor=pointer]:
+              - img [ref=e1053]
+        - generic [ref=e1056]:
+          - generic [ref=e1057]: ms · 3 digits
+          - generic [ref=e1058]:
+            - generic [ref=e1059]:
+              - group "ms · 3 digits" [ref=e1060]:
+                - spinbutton "hour, ms · 3 digits" [ref=e1061]: ––
+                - generic [ref=e1062]: ":"
+                - spinbutton "minute, ms · 3 digits" [ref=e1063]: ––
+                - generic [ref=e1064]: ":"
+                - spinbutton "second, ms · 3 digits" [ref=e1065]: ––
+              - generic [ref=e1066]: .
+              - spinbutton "millisecond" [ref=e1067]: ———
+            - button "Open time picker" [ref=e1068] [cursor=pointer]:
+              - img [ref=e1069]
+        - generic [ref=e1072]:
+          - generic [ref=e1073]: Time range (list, 24h)
+          - generic [ref=e1074]:
+            - generic [ref=e1075]:
+              - group "Start time" [ref=e1078]:
+                - spinbutton "hour, Start time" [ref=e1079]: ––
+                - generic [ref=e1080]: ":"
+                - spinbutton "minute, Start time" [ref=e1081]: ––
+              - generic [ref=e1082]: –
+              - group "End time" [ref=e1085]:
+                - spinbutton "hour, End time" [ref=e1086]: ––
+                - generic [ref=e1087]: ":"
+                - spinbutton "minute, End time" [ref=e1088]: ––
+            - button "Open time range picker" [ref=e1089] [cursor=pointer]:
+              - img [ref=e1090]
+        - generic [ref=e1093]:
+          - generic [ref=e1094]: Time range (clock, 12h)
+          - generic [ref=e1095]:
+            - generic [ref=e1096]:
+              - group "Start time" [ref=e1099]:
+                - spinbutton "hour, Start time" [ref=e1100]: ––
+                - generic [ref=e1101]: ":"
+                - spinbutton "minute, Start time" [ref=e1102]: ––
+                - spinbutton "AM/PM, Start time" [ref=e1103]: AM
+              - generic [ref=e1104]: –
+              - group "End time" [ref=e1107]:
+                - spinbutton "hour, End time" [ref=e1108]: ––
+                - generic [ref=e1109]: ":"
+                - spinbutton "minute, End time" [ref=e1110]: ––
+                - spinbutton "AM/PM, End time" [ref=e1111]: AM
+            - button "Open time range picker" [ref=e1112] [cursor=pointer]:
+              - img [ref=e1113]
+        - generic [ref=e1116]:
+          - generic [ref=e1117]: Time range · seconds
+          - generic [ref=e1118]:
+            - generic [ref=e1119]:
+              - group "Start time" [ref=e1122]:
+                - spinbutton "hour, Start time" [ref=e1123]: ––
+                - generic [ref=e1124]: ":"
+                - spinbutton "minute, Start time" [ref=e1125]: ––
+                - generic [ref=e1126]: ":"
+                - spinbutton "second, Start time" [ref=e1127]: ––
+              - generic [ref=e1128]: –
+              - group "End time" [ref=e1131]:
+                - spinbutton "hour, End time" [ref=e1132]: ––
+                - generic [ref=e1133]: ":"
+                - spinbutton "minute, End time" [ref=e1134]: ––
+                - generic [ref=e1135]: ":"
+                - spinbutton "second, End time" [ref=e1136]: ––
+            - button "Open time range picker" [ref=e1137] [cursor=pointer]:
+              - img [ref=e1138]
+        - generic [ref=e1141]:
+          - generic [ref=e1142]: Time range · ms (2 digits, 12h)
+          - generic [ref=e1143]:
+            - generic [ref=e1144]:
+              - generic [ref=e1146]:
+                - group "Start time" [ref=e1147]:
+                  - spinbutton "hour, Start time" [ref=e1148]: ––
+                  - generic [ref=e1149]: ":"
+                  - spinbutton "minute, Start time" [ref=e1150]: ––
+                  - generic [ref=e1151]: ":"
+                  - spinbutton "second, Start time" [ref=e1152]: ––
+                  - spinbutton "AM/PM, Start time" [ref=e1153]: AM
+                - generic [ref=e1154]: .
+                - spinbutton "millisecond" [ref=e1155]: ——
+              - generic [ref=e1156]: –
+              - generic [ref=e1158]:
+                - group "End time" [ref=e1159]:
+                  - spinbutton "hour, End time" [ref=e1160]: ––
+                  - generic [ref=e1161]: ":"
+                  - spinbutton "minute, End time" [ref=e1162]: ––
+                  - generic [ref=e1163]: ":"
+                  - spinbutton "second, End time" [ref=e1164]: ––
+                  - spinbutton "AM/PM, End time" [ref=e1165]: AM
+                - generic [ref=e1166]: .
+                - spinbutton "millisecond" [ref=e1167]: ——
+            - button "Open time range picker" [ref=e1168] [cursor=pointer]:
+              - img [ref=e1169]
+    - contentinfo [ref=e1172]: Crafted with sharp corners and one violet accent.
+  - dialog [ref=e1174]:
+    - generic [ref=e1175]:
+      - generic [ref=e1176]:
+        - button "--" [active] [ref=e1177] [cursor=pointer]
+        - generic [ref=e1178]: ":"
+        - button "--" [ref=e1179] [cursor=pointer]
+        - generic [ref=e1180]:
+          - button "AM" [ref=e1181] [cursor=pointer]
+          - button "PM" [ref=e1182] [cursor=pointer]
+      - generic [ref=e1183]:
+        - button "12" [ref=e1184] [cursor=pointer]
+        - button "1" [ref=e1185] [cursor=pointer]
+        - button "2" [ref=e1186] [cursor=pointer]
+        - button "3" [ref=e1187] [cursor=pointer]
+        - button "4" [ref=e1188] [cursor=pointer]
+        - button "5" [ref=e1189] [cursor=pointer]
+        - button "6" [ref=e1190] [cursor=pointer]
+        - button "7" [ref=e1191] [cursor=pointer]
+        - button "8" [ref=e1192] [cursor=pointer]
+        - button "9" [ref=e1193] [cursor=pointer]
+        - button "10" [ref=e1194] [cursor=pointer]
+        - button "11" [ref=e1195] [cursor=pointer]

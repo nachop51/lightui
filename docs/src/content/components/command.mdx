@@ -1,0 +1,85 @@
+---
+name: Command
+description: A ⌘K-style command palette built on cmdk. Fuzzy filter, keyboard-first, groups + shortcuts.
+group: overlays
+subpath: lightui/command
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/command/default.tsx'
+import DefaultSrc from '../../examples/command/default.tsx?raw'
+
+Command wraps [cmdk](https://cmdk.paco.me/). Provides primitives:
+`Command`, `CommandInput`, `CommandList`, `CommandEmpty`, `CommandGroup`,
+`CommandItem`, `CommandSeparator`, `CommandShortcut`, plus a `CommandDialog`
+convenience that mounts the palette inside a LightUI Dialog so it inherits
+the same overlay animation.
+
+The docs site itself uses this for its ⌘K search.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import {
+  CommandDialog, CommandInput, CommandList, CommandEmpty,
+  CommandGroup, CommandItem, CommandSeparator, CommandShortcut,
+} from 'lightui/command'
+
+<CommandDialog open={open} onOpenChange={setOpen}>
+  <CommandInput placeholder="..." />
+  <CommandList>
+    <CommandEmpty>...</CommandEmpty>
+    <CommandGroup heading="...">
+      <CommandItem onSelect={...}>
+        ...
+        <CommandShortcut>⌘K</CommandShortcut>
+      </CommandItem>
+    </CommandGroup>
+  </CommandList>
+</CommandDialog>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="command/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Command
+
+Inherits all props of cmdk's `Command` (see the
+[cmdk docs](https://cmdk.paco.me/)) — most useful:
+
+<PropsTable rows={[
+  { name: 'value', type: 'string', description: 'Controlled active item value (for keyboard navigation).' },
+  { name: 'onValueChange', type: '(value: string) => void', description: 'Fires when the active item changes.' },
+  { name: 'filter', type: '(value: string, search: string, keywords?: string[]) => number', description: 'Custom score function; return 0 to filter out.' },
+  { name: 'shouldFilter', type: 'boolean', default: 'true', description: 'Set to false if you control filtering server-side.' },
+  { name: 'label', type: 'string', description: 'Accessible label for the listbox.' },
+  { name: 'loop', type: 'boolean', default: 'false', description: 'Wrap keyboard navigation past the ends.' },
+]} />
+
+### CommandItem
+
+<PropsTable rows={[
+  { name: 'onSelect', type: '(value: string) => void', description: 'Fires when the item is chosen (click or Enter).' },
+  { name: 'value', type: 'string', description: 'Searchable text. Defaults to children text content.' },
+  { name: 'keywords', type: 'string[]', description: 'Extra terms that match the item.' },
+  { name: 'disabled', type: 'boolean', default: 'false', description: 'Disable the item.' },
+]} />
+
+### CommandDialog
+
+<PropsTable rows={[
+  { name: 'open', type: 'boolean', description: 'Controlled open state.' },
+  { name: 'onOpenChange', type: '(open: boolean) => void', description: 'Fires when the dialog opens or closes.' },
+  { name: 'label', type: 'string', default: '"Command menu"', description: 'Accessible label for the palette.' },
+  { name: 'contentProps', type: 'DialogContentProps', description: 'Forward props to the inner DialogContent (size, classNames, etc.).' },
+]} />

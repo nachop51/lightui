@@ -1,0 +1,55 @@
+---
+name: Popover
+description: A floating panel anchored to its trigger. Hairline border, soft scale-in animation, transform-origin tracks the trigger.
+group: overlays
+subpath: lightui/popover
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/popover/default.tsx'
+import DefaultSrc from '../../examples/popover/default.tsx?raw'
+
+A non-modal floating panel. Uses the same `lui-overlay-anim` utility as
+Dialog so the open / close timing is consistent across overlays.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Popover, PopoverTrigger, PopoverContent } from 'lightui/popover'
+
+<Popover>
+  <PopoverTrigger>...</PopoverTrigger>
+  <PopoverContent>...</PopoverContent>
+</Popover>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="popover/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Popover (Root)
+
+Re-export of Radix `Popover.Root` — supports `open`, `defaultOpen`,
+`onOpenChange`, `modal`.
+
+### PopoverContent
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Width breakpoint.' },
+  { name: 'side', type: '"top" | "right" | "bottom" | "left"', default: '"bottom"', description: 'Preferred side of the trigger.' },
+  { name: 'align', type: '"start" | "center" | "end"', default: '"center"', description: 'Alignment along the chosen side.' },
+  { name: 'sideOffset', type: 'number', default: '4', description: 'Pixel distance between the trigger and the content.' },
+  { name: 'collisionPadding', type: 'number | { top?, right?, bottom?, left? }', description: 'How close the content can sit to the viewport edge before flipping/shifting.' },
+]} />
+
+Inherits the rest of `Popover.Content` props from
+[Radix Popover](https://www.radix-ui.com/primitives/docs/components/popover#content).

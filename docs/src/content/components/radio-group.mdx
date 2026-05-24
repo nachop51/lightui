@@ -1,0 +1,57 @@
+---
+name: Radio Group
+description: Mutually-exclusive option set. Sharp square dots — intentionally not circles.
+group: forms
+subpath: lightui/radio-group
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/radio-group/default.tsx'
+import DefaultSrc from '../../examples/radio-group/default.tsx?raw'
+
+A radio group built on Radix RadioGroup. The active dot is a square (a
+miniature filled check square) rather than the platform-default circle — a
+deliberate design choice for visual consistency with the rest of the system.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { RadioGroup, RadioGroupItem } from 'lightui/radio-group'
+
+<RadioGroup defaultValue="...">
+  <RadioGroupItem value="..." />
+  <RadioGroupItem value="..." />
+</RadioGroup>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="radio-group/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### RadioGroup
+
+<PropsTable rows={[
+  { name: 'value', type: 'string', description: 'Controlled selected value.' },
+  { name: 'defaultValue', type: 'string', description: 'Uncontrolled initial value.' },
+  { name: 'onValueChange', type: '(value: string) => void', description: 'Fires when the selection changes.' },
+  { name: 'orientation', type: '"horizontal" | "vertical"', default: '"vertical"', description: 'Layout axis.' },
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Indicator size: 14 / 16 / 20 px.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disable the whole group.' },
+  { name: 'name', type: 'string', description: 'Form name (when submitting as a native form).' },
+]} />
+
+### RadioGroupItem
+
+<PropsTable rows={[
+  { name: 'value', type: 'string', required: true, description: 'Unique value identifying the option.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disable just this option.' },
+]} />

@@ -1,0 +1,502 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "light ui" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - text: light
+        - generic [ref=e7]: ui
+      - navigation [ref=e8]:
+        - link "Docs" [ref=e9] [cursor=pointer]:
+          - /url: /docs/installation
+        - link "Components" [ref=e10] [cursor=pointer]:
+          - /url: /components
+      - generic [ref=e11]:
+        - button "Search components… ⌘ K" [ref=e12] [cursor=pointer]:
+          - img [ref=e14]
+          - generic [ref=e17]: Search components…
+          - generic [ref=e19]:
+            - generic [ref=e20]: ⌘
+            - generic [ref=e21]: +
+            - generic [ref=e22]: K
+        - link "GitHub repository" [ref=e23] [cursor=pointer]:
+          - /url: https://github.com/nachop51/lightui
+          - img [ref=e24]
+        - button "Switch to dark mode" [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+  - generic [ref=e29]:
+    - complementary [ref=e30]:
+      - navigation [ref=e32]:
+        - generic [ref=e33]:
+          - generic [ref=e36]: Getting Started
+          - list [ref=e37]:
+            - listitem [ref=e38]:
+              - link "Introduction" [ref=e39] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e40]:
+              - link "Installation" [ref=e41] [cursor=pointer]:
+                - /url: /docs/installation
+            - listitem [ref=e42]:
+              - link "Provider" [ref=e43] [cursor=pointer]:
+                - /url: /docs/provider
+            - listitem [ref=e44]:
+              - link "Theming" [ref=e45] [cursor=pointer]:
+                - /url: /docs/theming
+            - listitem [ref=e46]:
+              - link "Dark Mode" [ref=e47] [cursor=pointer]:
+                - /url: /docs/dark-mode
+        - generic [ref=e48]:
+          - generic [ref=e51]: Layout
+          - list [ref=e52]:
+            - listitem [ref=e53]:
+              - link "Card" [ref=e54] [cursor=pointer]:
+                - /url: /components/card
+            - listitem [ref=e55]:
+              - link "Separator" [ref=e56] [cursor=pointer]:
+                - /url: /components/separator
+            - listitem [ref=e57]:
+              - link "Skeleton" [ref=e58] [cursor=pointer]:
+                - /url: /components/skeleton
+        - generic [ref=e59]:
+          - generic [ref=e62]: Buttons
+          - list [ref=e63]:
+            - listitem [ref=e64]:
+              - link "Button" [ref=e65] [cursor=pointer]:
+                - /url: /components/button
+                - text: Button
+            - listitem [ref=e67]:
+              - link "Button Group" [ref=e68] [cursor=pointer]:
+                - /url: /components/button-group
+            - listitem [ref=e69]:
+              - link "Copy Button" [ref=e70] [cursor=pointer]:
+                - /url: /components/copy-button
+        - generic [ref=e71]:
+          - generic [ref=e74]: Forms
+          - list [ref=e75]:
+            - listitem [ref=e76]:
+              - link "Input" [ref=e77] [cursor=pointer]:
+                - /url: /components/input
+            - listitem [ref=e78]:
+              - link "Textarea" [ref=e79] [cursor=pointer]:
+                - /url: /components/textarea
+            - listitem [ref=e80]:
+              - link "Label" [ref=e81] [cursor=pointer]:
+                - /url: /components/label
+            - listitem [ref=e82]:
+              - link "Checkbox" [ref=e83] [cursor=pointer]:
+                - /url: /components/checkbox
+            - listitem [ref=e84]:
+              - link "Radio Group" [ref=e85] [cursor=pointer]:
+                - /url: /components/radio-group
+            - listitem [ref=e86]:
+              - link "Switch" [ref=e87] [cursor=pointer]:
+                - /url: /components/switch
+            - listitem [ref=e88]:
+              - link "Select" [ref=e89] [cursor=pointer]:
+                - /url: /components/select
+            - listitem [ref=e90]:
+              - link "Segmented Control" [ref=e91] [cursor=pointer]:
+                - /url: /components/segmented-control
+        - generic [ref=e92]:
+          - generic [ref=e95]: Date & Time
+          - list [ref=e96]:
+            - listitem [ref=e97]:
+              - link "Calendar" [ref=e98] [cursor=pointer]:
+                - /url: /components/calendar
+            - listitem [ref=e99]:
+              - link "Date Input" [ref=e100] [cursor=pointer]:
+                - /url: /components/date-input
+            - listitem [ref=e101]:
+              - link "Date Picker" [ref=e102] [cursor=pointer]:
+                - /url: /components/date-picker
+            - listitem [ref=e103]:
+              - link "Date Range Input" [ref=e104] [cursor=pointer]:
+                - /url: /components/date-range-input
+            - listitem [ref=e105]:
+              - link "Date Range Picker" [ref=e106] [cursor=pointer]:
+                - /url: /components/date-range-picker
+            - listitem [ref=e107]:
+              - link "Time Input" [ref=e108] [cursor=pointer]:
+                - /url: /components/time-input
+            - listitem [ref=e109]:
+              - link "Time Picker" [ref=e110] [cursor=pointer]:
+                - /url: /components/time-picker
+            - listitem [ref=e111]:
+              - link "Time Range Picker" [ref=e112] [cursor=pointer]:
+                - /url: /components/time-range-picker
+        - generic [ref=e113]:
+          - generic [ref=e116]: Overlays
+          - list [ref=e117]:
+            - listitem [ref=e118]:
+              - link "Dialog" [ref=e119] [cursor=pointer]:
+                - /url: /components/dialog
+            - listitem [ref=e120]:
+              - link "Alert Dialog" [ref=e121] [cursor=pointer]:
+                - /url: /components/alert-dialog
+            - listitem [ref=e122]:
+              - link "Sheet" [ref=e123] [cursor=pointer]:
+                - /url: /components/sheet
+            - listitem [ref=e124]:
+              - link "Drawer" [ref=e125] [cursor=pointer]:
+                - /url: /components/drawer
+            - listitem [ref=e126]:
+              - link "Popover" [ref=e127] [cursor=pointer]:
+                - /url: /components/popover
+            - listitem [ref=e128]:
+              - link "Tooltip" [ref=e129] [cursor=pointer]:
+                - /url: /components/tooltip
+            - listitem [ref=e130]:
+              - link "Dropdown Menu" [ref=e131] [cursor=pointer]:
+                - /url: /components/dropdown-menu
+            - listitem [ref=e132]:
+              - link "Command" [ref=e133] [cursor=pointer]:
+                - /url: /components/command
+        - generic [ref=e134]:
+          - generic [ref=e137]: Navigation
+          - list [ref=e138]:
+            - listitem [ref=e139]:
+              - link "Tabs" [ref=e140] [cursor=pointer]:
+                - /url: /components/tabs
+            - listitem [ref=e141]:
+              - link "Accordion" [ref=e142] [cursor=pointer]:
+                - /url: /components/accordion
+            - listitem [ref=e143]:
+              - link "Breadcrumb" [ref=e144] [cursor=pointer]:
+                - /url: /components/breadcrumb
+        - generic [ref=e145]:
+          - generic [ref=e148]: Feedback
+          - list [ref=e149]:
+            - listitem [ref=e150]:
+              - link "Alert" [ref=e151] [cursor=pointer]:
+                - /url: /components/alert
+            - listitem [ref=e152]:
+              - link "Badge" [ref=e153] [cursor=pointer]:
+                - /url: /components/badge
+            - listitem [ref=e154]:
+              - link "Kbd" [ref=e155] [cursor=pointer]:
+                - /url: /components/kbd
+            - listitem [ref=e156]:
+              - link "Progress" [ref=e157] [cursor=pointer]:
+                - /url: /components/progress
+            - listitem [ref=e158]:
+              - link "Toast" [ref=e159] [cursor=pointer]:
+                - /url: /components/toast
+        - generic [ref=e160]:
+          - generic [ref=e163]: Data
+          - list [ref=e164]:
+            - listitem [ref=e165]:
+              - link "Table" [ref=e166] [cursor=pointer]:
+                - /url: /components/table
+            - listitem [ref=e167]:
+              - link "Code Block" [ref=e168] [cursor=pointer]:
+                - /url: /components/code-block
+    - main [ref=e169]:
+      - generic [ref=e170]:
+        - generic [ref=e172]:
+          - navigation "breadcrumb" [ref=e173]:
+            - list [ref=e174]:
+              - listitem [ref=e175]:
+                - link "Home" [ref=e176] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e177]:
+                - img [ref=e178]
+              - listitem [ref=e180]:
+                - link "Components" [ref=e181] [cursor=pointer]:
+                  - /url: /components
+              - listitem [ref=e182]:
+                - img [ref=e183]
+              - listitem [ref=e185]:
+                - generic [ref=e186]: buttons
+              - listitem [ref=e187]:
+                - img [ref=e188]
+              - listitem [ref=e190]:
+                - link "Button" [disabled] [ref=e191]
+          - heading "Button" [level=1] [ref=e194]
+          - paragraph [ref=e195]: Trigger an action. The button is the default tool for primary, secondary, and tertiary actions across the surface.
+        - article [ref=e196]:
+          - paragraph [ref=e197]:
+            - text: The Button conveys an action the user can take. It always renders a real
+            - code [ref=e198]: <button>
+            - text: element (or whatever you pass via
+            - code [ref=e199]: as
+            - text: ), uses a Material-style click ripple, and ships with a press-feel transform that scales down 90 ms on press and springs back over 260 ms.
+          - heading "Installation" [level=2] [ref=e200]
+          - paragraph [ref=e201]: The library is one package. Each component imports from its own subpath so nothing else gets pulled in.
+          - generic [ref=e204]:
+            - generic [ref=e206]: sh
+            - code [ref=e208]: bun add lightui
+            - button "Copy" [ref=e210] [cursor=pointer]:
+              - img [ref=e211]
+              - text: Copy
+          - generic [ref=e216]:
+            - generic [ref=e218]: tsx
+            - code [ref=e220]: "import { Button } from 'lightui/button'"
+            - button "Copy" [ref=e222] [cursor=pointer]:
+              - img [ref=e223]
+              - text: Copy
+          - heading "Usage" [level=2] [ref=e226]
+          - generic [ref=e228]:
+            - tablist [ref=e229]:
+              - tab "Preview" [selected] [ref=e230] [cursor=pointer]
+              - tab "Code" [ref=e231] [cursor=pointer]
+            - tabpanel "Preview" [ref=e232]:
+              - button "Click me" [ref=e236] [cursor=pointer]
+          - heading "Variants" [level=2] [ref=e237]
+          - paragraph [ref=e238]:
+            - text: Five built-in variants. All share the same press feel and focus ring. There is no
+            - code [ref=e239]: color
+            - text: prop — violet is the only accent color by design.
+          - generic [ref=e241]:
+            - tablist [ref=e242]:
+              - tab "Preview" [selected] [ref=e243] [cursor=pointer]
+              - tab "Code" [ref=e244] [cursor=pointer]
+            - tabpanel "Preview" [ref=e245]:
+              - generic [ref=e248]:
+                - button "Solid" [ref=e249] [cursor=pointer]
+                - button "Outline" [ref=e250] [cursor=pointer]
+                - button "Ghost" [ref=e251] [cursor=pointer]
+                - button "Link" [ref=e252] [cursor=pointer]
+                - button "Destructive" [ref=e253] [cursor=pointer]
+          - heading "Sizes" [level=2] [ref=e254]
+          - paragraph [ref=e255]:
+            - text: Four heights plus an icon-only
+            - code [ref=e256]: size="icon"
+            - text: for square buttons. Pair
+            - code [ref=e257]: icon
+            - text: size with an
+            - code [ref=e258]: aria-label
+            - text: .
+          - generic [ref=e260]:
+            - tablist [ref=e261]:
+              - tab "Preview" [selected] [ref=e262] [cursor=pointer]
+              - tab "Code" [ref=e263] [cursor=pointer]
+            - tabpanel "Preview" [ref=e264]:
+              - generic [ref=e267]:
+                - button "Extra small" [ref=e268] [cursor=pointer]
+                - button "Small" [ref=e269] [cursor=pointer]
+                - button "Medium" [ref=e270] [cursor=pointer]
+                - button "Large" [ref=e271] [cursor=pointer]
+          - heading "With icons" [level=2] [ref=e272]
+          - paragraph [ref=e273]:
+            - text: Use
+            - code [ref=e274]: startContent
+            - text: /
+            - code [ref=e275]: endContent
+            - text: to insert affixes. Inline SVGs are normalized to 16 px.
+          - generic [ref=e277]:
+            - tablist [ref=e278]:
+              - tab "Preview" [selected] [ref=e279] [cursor=pointer]
+              - tab "Code" [ref=e280] [cursor=pointer]
+            - tabpanel "Preview" [ref=e281]:
+              - generic [ref=e284]:
+                - button "With start icon" [ref=e285] [cursor=pointer]:
+                  - img [ref=e286]
+                  - text: With start icon
+                - button "Continue" [ref=e288] [cursor=pointer]:
+                  - text: Continue
+                  - img [ref=e289]
+                - button "Forward" [ref=e291] [cursor=pointer]:
+                  - img [ref=e292]
+          - heading "Loading and disabled" [level=2] [ref=e294]
+          - paragraph [ref=e295]:
+            - code [ref=e296]: isLoading
+            - text: swaps the icon slot for a spinner and locks the cursor.
+            - code [ref=e297]: isDisabled
+            - text: dims the surface to 50 % and disables interactivity. Both states also disable the ripple.
+          - generic [ref=e299]:
+            - tablist [ref=e300]:
+              - tab "Preview" [selected] [ref=e301] [cursor=pointer]
+              - tab "Code" [ref=e302] [cursor=pointer]
+            - tabpanel "Preview" [ref=e303]:
+              - generic [ref=e306]:
+                - button "Saving…" [disabled]:
+                  - img
+                  - text: Saving…
+                - button "Loading" [disabled]:
+                  - img
+                  - text: Loading
+                - button "Disabled" [disabled]
+          - heading "Grouped" [level=2] [ref=e307]
+          - paragraph [ref=e308]:
+            - text: Adjacent buttons in a
+            - code [ref=e309]: ButtonGroup
+            - text: overlap their borders so hairlines stay one pixel wide. The group cascades
+            - code [ref=e310]: variant
+            - text: ","
+            - code [ref=e311]: size
+            - text: ", and"
+            - code [ref=e312]: isDisabled
+            - text: down to its children via context.
+          - generic [ref=e314]:
+            - tablist [ref=e315]:
+              - tab "Preview" [selected] [ref=e316] [cursor=pointer]
+              - tab "Code" [ref=e317] [cursor=pointer]
+            - tabpanel "Preview" [ref=e318]:
+              - group [ref=e322]:
+                - button "Day" [ref=e323] [cursor=pointer]
+                - button "Week" [ref=e324] [cursor=pointer]
+                - button "Month" [ref=e325] [cursor=pointer]
+                - button "Year" [ref=e326] [cursor=pointer]
+          - alert [ref=e327]:
+            - img [ref=e329]
+            - heading "Polymorphism" [level=5] [ref=e331]
+            - paragraph [ref=e333]:
+              - text: Need a link that looks like a button? Pass
+              - code [ref=e334]: as=“a”
+              - text: and href — the component preserves the
+              - code [ref=e335]: <a>
+              - text: element’s typing.
+          - heading "API" [level=2] [ref=e336]
+          - heading "Button" [level=3] [ref=e337]
+          - table [ref=e339]:
+            - rowgroup [ref=e340]:
+              - row "Prop Type Default Description" [ref=e341]:
+                - columnheader "Prop" [ref=e342]
+                - columnheader "Type" [ref=e343]
+                - columnheader "Default" [ref=e344]
+                - columnheader "Description" [ref=e345]
+            - rowgroup [ref=e346]:
+              - row "variant ”solid” | “outline” | “ghost” | “link” | “destructive” | “segment\" \"solid” Visual variant." [ref=e347]:
+                - cell "variant" [ref=e348]:
+                  - code [ref=e349]: variant
+                - cell "”solid” | “outline” | “ghost” | “link” | “destructive” | “segment\"" [ref=e350]:
+                  - code [ref=e351]: ”solid” | “outline” | “ghost” | “link” | “destructive” | “segment"
+                - cell "\"solid”" [ref=e352]:
+                  - code [ref=e353]: "\"solid”"
+                - cell "Visual variant." [ref=e354]
+              - row "size ”xs” | “sm” | “md” | “lg” | “icon\" \"md” Height + horizontal padding." [ref=e355]:
+                - cell "size" [ref=e356]:
+                  - code [ref=e357]: size
+                - cell "”xs” | “sm” | “md” | “lg” | “icon\"" [ref=e358]:
+                  - code [ref=e359]: ”xs” | “sm” | “md” | “lg” | “icon"
+                - cell "\"md”" [ref=e360]:
+                  - code [ref=e361]: "\"md”"
+                - cell "Height + horizontal padding." [ref=e362]
+              - row "isDisabled boolean false Disables interactivity, dims to 50 %." [ref=e363]:
+                - cell "isDisabled" [ref=e364]:
+                  - code [ref=e365]: isDisabled
+                - cell "boolean" [ref=e366]:
+                  - code [ref=e367]: boolean
+                - cell "false" [ref=e368]:
+                  - code [ref=e369]: "false"
+                - cell "Disables interactivity, dims to 50 %." [ref=e370]
+              - row "isLoading boolean false Swaps the start slot for a spinner, locks the cursor." [ref=e371]:
+                - cell "isLoading" [ref=e372]:
+                  - code [ref=e373]: isLoading
+                - cell "boolean" [ref=e374]:
+                  - code [ref=e375]: boolean
+                - cell "false" [ref=e376]:
+                  - code [ref=e377]: "false"
+                - cell "Swaps the start slot for a spinner, locks the cursor." [ref=e378]
+              - row "isIconOnly boolean false Drops horizontal padding for icon-only buttons." [ref=e379]:
+                - cell "isIconOnly" [ref=e380]:
+                  - code [ref=e381]: isIconOnly
+                - cell "boolean" [ref=e382]:
+                  - code [ref=e383]: boolean
+                - cell "false" [ref=e384]:
+                  - code [ref=e385]: "false"
+                - cell "Drops horizontal padding for icon-only buttons." [ref=e386]
+              - row "fullWidth boolean false Fills the parent’s available width." [ref=e387]:
+                - cell "fullWidth" [ref=e388]:
+                  - code [ref=e389]: fullWidth
+                - cell "boolean" [ref=e390]:
+                  - code [ref=e391]: boolean
+                - cell "false" [ref=e392]:
+                  - code [ref=e393]: "false"
+                - cell "Fills the parent’s available width." [ref=e394]
+              - row "startContent ReactNode — Element rendered before the children." [ref=e395]:
+                - cell "startContent" [ref=e396]:
+                  - code [ref=e397]: startContent
+                - cell "ReactNode" [ref=e398]:
+                  - code [ref=e399]: ReactNode
+                - cell "—" [ref=e400]
+                - cell "Element rendered before the children." [ref=e401]
+              - row "endContent ReactNode — Element rendered after the children." [ref=e402]:
+                - cell "endContent" [ref=e403]:
+                  - code [ref=e404]: endContent
+                - cell "ReactNode" [ref=e405]:
+                  - code [ref=e406]: ReactNode
+                - cell "—" [ref=e407]
+                - cell "Element rendered after the children." [ref=e408]
+              - row "spinner ReactNode built-in svg Override the loading indicator." [ref=e409]:
+                - cell "spinner" [ref=e410]:
+                  - code [ref=e411]: spinner
+                - cell "ReactNode" [ref=e412]:
+                  - code [ref=e413]: ReactNode
+                - cell "built-in svg" [ref=e414]
+                - cell "Override the loading indicator." [ref=e415]
+              - row "ripple boolean true Click ripple animation. Off automatically for variant=“link”, disabled, loading." [ref=e416]:
+                - cell "ripple" [ref=e417]:
+                  - code [ref=e418]: ripple
+                - cell "boolean" [ref=e419]:
+                  - code [ref=e420]: boolean
+                - cell "true" [ref=e421]:
+                  - code [ref=e422]: "true"
+                - cell "Click ripple animation. Off automatically for variant=“link”, disabled, loading." [ref=e423]:
+                  - text: Click ripple animation. Off automatically for
+                  - code [ref=e424]: variant=“link”
+                  - text: ", disabled, loading."
+              - row "as ElementType ”button” Render as a different element while preserving prop typing." [ref=e425]:
+                - cell "as" [ref=e426]:
+                  - code [ref=e427]: as
+                - cell "ElementType" [ref=e428]:
+                  - code [ref=e429]: ElementType
+                - cell "”button”" [ref=e430]:
+                  - code [ref=e431]: ”button”
+                - cell "Render as a different element while preserving prop typing." [ref=e432]
+          - heading "Defaults" [level=2] [ref=e433]
+          - paragraph [ref=e434]: Wire app-wide defaults via the provider. User props always win.
+          - generic [ref=e437]:
+            - generic [ref=e439]: tsx
+            - code [ref=e441]: "<LightUIProvider defaults={{ Button: { ripple: false, size: 'sm' } }}> <App /> </LightUIProvider>"
+            - button "Copy" [ref=e443] [cursor=pointer]:
+              - img [ref=e444]
+              - text: Copy
+    - complementary [ref=e447]:
+      - generic [ref=e449]:
+        - paragraph [ref=e450]: On this page
+        - list [ref=e451]:
+          - listitem [ref=e452]:
+            - link "Installation" [ref=e453] [cursor=pointer]:
+              - /url: "#installation"
+          - listitem [ref=e454]:
+            - link "Usage" [ref=e455] [cursor=pointer]:
+              - /url: "#usage"
+          - listitem [ref=e456]:
+            - link "Variants" [ref=e457] [cursor=pointer]:
+              - /url: "#variants"
+          - listitem [ref=e458]:
+            - link "Sizes" [ref=e459] [cursor=pointer]:
+              - /url: "#sizes"
+          - listitem [ref=e460]:
+            - link "With icons" [ref=e461] [cursor=pointer]:
+              - /url: "#with-icons"
+          - listitem [ref=e462]:
+            - link "Loading and disabled" [ref=e463] [cursor=pointer]:
+              - /url: "#loading-and-disabled"
+          - listitem [ref=e464]:
+            - link "Grouped" [ref=e465] [cursor=pointer]:
+              - /url: "#grouped"
+          - listitem [ref=e466]:
+            - link "API" [ref=e467] [cursor=pointer]:
+              - /url: "#api"
+          - listitem [ref=e468]:
+            - link "Button" [ref=e469] [cursor=pointer]:
+              - /url: "#button"
+          - listitem [ref=e470]:
+            - link "Defaults" [ref=e471] [cursor=pointer]:
+              - /url: "#defaults"
+  - generic:
+    - region "Notifications alt+T"
+  - generic [ref=e474]:
+    - button "Menu" [ref=e475]:
+      - img [ref=e477]
+      - generic: Menu
+    - button "Inspect" [ref=e481]:
+      - img [ref=e483]
+      - generic: Inspect
+    - button "Audit" [ref=e485]:
+      - img [ref=e487]
+      - generic: Audit
+    - button "Settings" [ref=e490]:
+      - img [ref=e492]
+      - generic: Settings

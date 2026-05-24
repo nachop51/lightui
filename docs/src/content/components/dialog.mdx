@@ -1,0 +1,84 @@
+---
+name: Dialog
+description: A modal window that interrupts the user's flow to confirm a decision or collect input.
+group: overlays
+subpath: lightui/dialog
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import Default from '../../examples/dialog/default.tsx'
+import DefaultSrc from '../../examples/dialog/default.tsx?raw'
+import Sizes from '../../examples/dialog/sizes.tsx'
+import SizesSrc from '../../examples/dialog/sizes.tsx?raw'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import { Alert } from 'lightui/alert'
+
+The Dialog wraps [Radix Dialog](https://www.radix-ui.com/primitives/docs/components/dialog)
+with the LightUI surface: hairline border, 24 px padding, slot-based header /
+body / footer, built-in close button, and a focus trap. Open/close animations
+use the `lui-overlay-anim` utility which transitions opacity + scale while a
+dummy keyframe keeps Radix `Presence` waiting until the close finishes.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import {
+  Dialog, DialogTrigger, DialogContent,
+  DialogHeader, DialogTitle, DialogDescription,
+  DialogBody, DialogFooter, DialogClose,
+} from 'lightui/dialog'
+
+<Dialog>
+  <DialogTrigger>...</DialogTrigger>
+  <DialogContent>
+    <DialogHeader>
+      <DialogTitle>...</DialogTitle>
+      <DialogDescription>...</DialogDescription>
+    </DialogHeader>
+    <DialogBody>...</DialogBody>
+    <DialogFooter>
+      <DialogClose>...</DialogClose>
+    </DialogFooter>
+  </DialogContent>
+</Dialog>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="dialog/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## Sizes
+
+Four width breakpoints. The dialog stays centered both axes.
+
+<ExampleFrame client:load source={SizesSrc} filename="dialog/sizes.tsx">
+  <Sizes client:load />
+</ExampleFrame>
+
+<Alert variant="note" title="Anatomy">
+  <code>DialogContent</code> is the slot where the visual props live. Use the
+  <code>classNames</code> map to override the overlay, content, header, title,
+  description, body, footer, or close button slots individually.
+</Alert>
+
+## API
+
+### Dialog (Root)
+
+Re-export of Radix `Dialog.Root` — see [Radix docs](https://www.radix-ui.com/primitives/docs/components/dialog#root)
+for the full prop list: `open`, `defaultOpen`, `onOpenChange`, `modal`.
+
+### DialogContent
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md" | "lg" | "xl"', default: '"md"', description: 'Max-width breakpoint.' },
+  { name: 'showCloseButton', type: 'boolean', default: 'true', description: 'Render the built-in top-right close X.' },
+  { name: 'closeButtonLabel', type: 'string', default: '"Close"', description: 'Accessible label for the close button.' },
+  { name: 'classNames', type: '{ overlay?, content?, header?, title?, description?, body?, footer?, closeButton? }', description: 'Per-slot class overrides.' },
+]} />

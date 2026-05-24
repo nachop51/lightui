@@ -1,0 +1,49 @@
+---
+name: Code Block
+description: A violet-tinted code surface with built-in copy button. Bring your own highlighter (Shiki, Prism, etc.) via the html prop.
+group: data
+subpath: lightui/code-block
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/code-block/default.tsx'
+import DefaultSrc from '../../examples/code-block/default.tsx?raw'
+
+CodeBlock is the surface — `bg-violet/5`, `border-violet/30`, sharp corners,
+mono font, built-in CopyButton in the top-right. It stays small by NOT
+bundling a syntax highlighter; pass pre-highlighted markup via the `html`
+prop (e.g. from Shiki). Without `html` it renders plain text.
+
+This documentation site uses Shiki on top — see the `HighlightedCode` wrapper
+in `docs/src/islands/HighlightedCode.tsx` for the pattern.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { CodeBlock } from 'lightui/code-block'
+
+<CodeBlock code="..." language="tsx" filename="..." />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="code-block/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'code', type: 'string', required: true, description: 'Raw source text. Always passed to the CopyButton.' },
+  { name: 'html', type: 'string', description: 'Pre-highlighted HTML (e.g. from Shiki). Renders via `dangerouslySetInnerHTML` when provided.' },
+  { name: 'language', type: 'string', description: 'Display label for the language ribbon and CSS hint class.' },
+  { name: 'filename', type: 'string', description: 'Filename shown in the header strip.' },
+  { name: 'showCopyButton', type: 'boolean', default: 'true', description: 'Render the integrated copy button.' },
+  { name: 'copyButtonProps', type: 'CopyButtonProps', description: 'Override props on the built-in CopyButton.' },
+  { name: 'classNames', type: '{ root?, header?, filename?, language?, copyButton?, pre?, code? }', description: 'Per-slot class overrides.' },
+]} />

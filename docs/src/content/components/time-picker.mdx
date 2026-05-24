@@ -1,0 +1,45 @@
+---
+name: Time Picker
+description: A segmented TimeInput paired with a list or clock popover for visual selection.
+group: date-time
+subpath: lightui/time-picker
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/time-picker/default.tsx'
+import DefaultSrc from '../../examples/time-picker/default.tsx?raw'
+
+TimePicker pairs a TimeInput with a popover. Two visual variants: `list` (a
+scrollable column of times) and `clock` (an analog face). Uses Radix Popover
+internally — TimeField has no popover-state coupling like DatePicker does.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { TimePicker } from 'lightui/time-picker'
+
+<TimePicker label="..." />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="time-picker/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+Inherits every [`TimeInput`](/components/time-input) prop, plus:
+
+<PropsTable rows={[
+  { name: 'variant', type: '"list" | "clock"', default: '"list"', description: 'Popover style: scroll list vs analog clock face.' },
+  { name: 'isOpen', type: 'boolean', description: 'Controlled popover open state.' },
+  { name: 'defaultOpen', type: 'boolean', default: 'false', description: 'Uncontrolled initial open state.' },
+  { name: 'onOpenChange', type: '(open: boolean) => void', description: 'Fires when the popover opens or closes.' },
+  { name: 'placement', type: '"top" | "right" | "bottom" | "left"', default: '"bottom"', description: 'Preferred popover side.' },
+]} />

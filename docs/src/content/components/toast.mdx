@@ -1,0 +1,73 @@
+---
+name: Toast
+description: Transient notifications driven imperatively. Powered by Sonner with LightUI's surface treatment.
+group: feedback
+subpath: lightui/toast
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/toast/default.tsx'
+import DefaultSrc from '../../examples/toast/default.tsx?raw'
+
+Toast wraps [Sonner](https://sonner.emilkowal.ski/) — the `<Toaster />`
+component mounts once near your app root and `toast()` fires notifications
+imperatively. The Toaster reads the current theme from `useTheme()` and
+forwards it to Sonner so colors stay synced.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Toaster, toast } from 'lightui/toast'
+
+// Mount once near the app root:
+<Toaster />
+
+// Fire imperatively from anywhere:
+toast('Saved!')`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="toast/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Toaster
+
+Inherits every Sonner `Toaster` prop. The LightUI wrapper sets the default
+position, theme syncing, and surface styling. The most useful props:
+
+<PropsTable rows={[
+  { name: 'position', type: '"top-left" | "top-center" | "top-right" | "bottom-left" | "bottom-center" | "bottom-right"', default: '"bottom-right"', description: 'Where toasts stack on the screen.' },
+  { name: 'expand', type: 'boolean', default: 'false', description: 'Show all toasts stacked instead of just the top one.' },
+  { name: 'richColors', type: 'boolean', default: 'true', description: 'Use LightUI status tints (success/error/warning/info) on data-typed toasts.' },
+  { name: 'closeButton', type: 'boolean', default: 'false', description: 'Render a close X on each toast.' },
+  { name: 'duration', type: 'number', default: '4000', description: 'Default visible duration in ms.' },
+  { name: 'visibleToasts', type: 'number', default: '3', description: 'Max number of toasts shown at once.' },
+]} />
+
+### toast()
+
+Imperative API re-exported from Sonner — same shape as Sonner's. Common
+forms:
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`toast('Saved!')
+toast.success('Profile updated')
+toast.error('Network error', { description: 'Check your connection.' })
+toast.promise(savePromise, {
+  loading: 'Saving…',
+  success: 'Saved',
+  error: 'Failed to save',
+})
+toast.custom((id) => <YourCustomToast id={id} />)`}
+/>

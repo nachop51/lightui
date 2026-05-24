@@ -1,0 +1,47 @@
+---
+name: Button Group
+description: Adjacent buttons that share a single hairline border and cascade their variant/size/disabled state.
+group: buttons
+subpath: lightui/button-group
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/button-group/default.tsx'
+import DefaultSrc from '../../examples/button-group/default.tsx?raw'
+
+`ButtonGroup` overlaps adjacent borders by 1 px so the visual edge stays
+exactly 1 px wide. The group cascades `variant`, `size`, and `isDisabled` to
+its child `Button`s via context (`useButtonGroup`).
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { ButtonGroup } from 'lightui/button-group'
+import { Button } from 'lightui/button'
+
+<ButtonGroup>
+  <Button>...</Button>
+  <Button>...</Button>
+</ButtonGroup>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="button-group/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+<PropsTable rows={[
+  { name: 'orientation', type: '"horizontal" | "vertical"', default: '"horizontal"', description: 'Layout axis. Vertical adds `self-start` so the group doesn’t stretch in a flex-col parent.' },
+  { name: 'variant', type: 'ButtonProps["variant"]', description: 'Cascades to every child Button via context.' },
+  { name: 'size', type: 'ButtonProps["size"]', description: 'Cascades to every child Button.' },
+  { name: 'isDisabled', type: 'boolean', description: 'Cascades to every child Button.' },
+  { name: 'fullWidth', type: 'boolean', default: 'false', description: 'Stretches the group to fill its parent.' },
+]} />

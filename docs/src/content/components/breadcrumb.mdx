@@ -1,0 +1,70 @@
+---
+name: Breadcrumb
+description: A row of links representing the user's location in the navigation hierarchy, with chevron separators.
+group: navigation
+subpath: lightui/breadcrumb
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/breadcrumb/default.tsx'
+import DefaultSrc from '../../examples/breadcrumb/default.tsx?raw'
+
+Sub-components: `Breadcrumb`, `BreadcrumbList`, `BreadcrumbItem`,
+`BreadcrumbLink`, `BreadcrumbSeparator`, `BreadcrumbPage`,
+`BreadcrumbEllipsis`. The current page is rendered as `<BreadcrumbPage>`
+(non-link, `aria-current="page"`).
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import {
+  Breadcrumb, BreadcrumbList, BreadcrumbItem, BreadcrumbLink,
+  BreadcrumbSeparator, BreadcrumbPage, BreadcrumbEllipsis,
+} from 'lightui/breadcrumb'
+
+<Breadcrumb>
+  <BreadcrumbList>
+    <BreadcrumbItem>
+      <BreadcrumbLink href="/">...</BreadcrumbLink>
+    </BreadcrumbItem>
+    <BreadcrumbSeparator />
+    <BreadcrumbItem>
+      <BreadcrumbPage>...</BreadcrumbPage>
+    </BreadcrumbItem>
+  </BreadcrumbList>
+</Breadcrumb>`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="breadcrumb/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+### Breadcrumb (root)
+
+<PropsTable rows={[
+  { name: 'separator', type: 'ReactNode', description: 'Override the default chevron separator for every BreadcrumbSeparator descendant.' },
+  { name: 'classNames', type: '{ root?, list?, item?, link?, separator?, page? }', description: 'Per-slot class overrides cascaded via context.' },
+]} />
+
+### BreadcrumbLink
+
+<PropsTable rows={[
+  { name: 'asChild', type: 'boolean', default: 'false', description: 'Render as the immediate child element (e.g. a router Link) while inheriting the link styles.' },
+  { name: 'href', type: 'string', description: 'Native `<a>` href when not using `asChild`.' },
+]} />
+
+### Other sub-components
+
+`BreadcrumbList`, `BreadcrumbItem`, `BreadcrumbPage`, `BreadcrumbSeparator`,
+`BreadcrumbEllipsis` accept the native props of their underlying elements
+(`ol`, `li`, `span`, `li`, `span`). Pass `children` to BreadcrumbSeparator to
+override just one separator.

@@ -1,0 +1,43 @@
+---
+name: Checkbox
+description: A square check control with violet fill on check. Sharp corners by design — refuses the rounded default.
+group: forms
+subpath: lightui/checkbox
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/checkbox/default.tsx'
+import DefaultSrc from '../../examples/checkbox/default.tsx?raw'
+
+The Checkbox wraps Radix Checkbox. Like the rest of the system, the check
+square stays sharp — `rounded-full` is the only escape hatch for circles.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Checkbox } from 'lightui/checkbox'
+
+<Checkbox />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="checkbox/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+Accepts every Radix Checkbox prop (`checked`, `defaultChecked`,
+`onCheckedChange`, `required`, `name`, `value`), plus:
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Indicator size: 14 / 16 / 20 px.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables interactivity, dims to 50 %.' },
+  { name: 'classNames', type: '{ root?, indicator?, label? }', description: 'Per-slot class overrides.' },
+]} />

@@ -1,0 +1,91 @@
+---
+import '@fontsource-variable/outfit'
+import '@fontsource-variable/jetbrains-mono'
+import '../styles/global.css'
+import TopBar from '../islands/TopBar.tsx'
+import { Sidebar } from '../islands/Sidebar.tsx'
+import CommandPaletteMount from '../islands/CommandPaletteMount.tsx'
+import { OnThisPage } from '../islands/OnThisPage.tsx'
+import { PageHeader } from '../islands/PageHeader.tsx'
+import ToasterMount from '../islands/ToasterMount.tsx'
+import { SIDEBAR } from '../lib/nav'
+
+interface Props {
+  title: string
+  description?: string
+  pathname: string
+  headings?: { depth: number; text: string; slug: string }[]
+  kind?: 'component' | 'docs' | 'home'
+  group?: string
+}
+
+const {
+  title,
+  description,
+  pathname,
+  headings = [],
+  kind = 'docs',
+  group,
+} = Astro.props
+---
+
+<!doctype html>
+<html lang="en" class="bg-background text-foreground">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title} · LightUI</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <script is:inline>
+      ;(function () {
+        try {
+          var s = localStorage.getItem('theme') || 'system'
+          var dark =
+            s === 'dark' ||
+            (s === 'system' &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches)
+          document.documentElement.classList.toggle('dark', dark)
+        } catch (_) {}
+      })()
+    </script>
+  </head>
+  <body class="font-sans antialiased">
+    <TopBar client:load />
+
+    <div class="mx-auto flex w-full max-w-7xl px-4 lg:px-6">
+      <aside class="sticky top-14 hidden h-[calc(100vh-3.5rem)] w-60 shrink-0 overflow-y-auto border-r border-border py-6 pr-4 lg:block">
+        <Sidebar client:load groups={SIDEBAR} pathname={pathname} />
+      </aside>
+
+      <main class="min-w-0 flex-1 px-0 py-8 lg:px-10">
+        <div class="mx-auto flex w-full max-w-3xl flex-col gap-6">
+          <PageHeader
+            client:load
+            meta={{ title, description, kind, group, headings }}
+            pathname={pathname}
+          />
+          <article class="prose-lui">
+            <slot />
+          </article>
+        </div>
+      </main>
+
+      {headings.length > 0 && (
+        <aside class="sticky top-14 hidden h-[calc(100vh-3.5rem)] w-56 shrink-0 overflow-y-auto py-6 pl-6 xl:block">
+          <OnThisPage client:load headings={headings} />
+        </aside>
+      )}
+    </div>
+
+    <CommandPaletteMount client:load />
+    <ToasterMount client:load />
+  </body>
+</html>
+
+<style is:global>
+  html { scroll-behavior: smooth; }
+  body { min-height: 100vh; }
+</style>

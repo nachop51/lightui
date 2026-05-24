@@ -1,0 +1,42 @@
+---
+name: Textarea
+description: A multi-line text field with vertical resize handle and the same edge treatment as Input.
+group: forms
+subpath: lightui/textarea
+status: stable
+---
+
+import ExampleFrame from '../../islands/ExampleFrame.tsx'
+import HighlightedCode from '../../islands/HighlightedCode.tsx'
+import PropsTable from '../../islands/PropsTable.tsx'
+import Default from '../../examples/textarea/default.tsx'
+import DefaultSrc from '../../examples/textarea/default.tsx?raw'
+
+The Textarea wraps a native `<textarea>` with the same border, focus, and
+invalid state treatment as `Input`. Minimum height 80 px by default.
+
+## Structure
+
+<HighlightedCode
+  client:visible
+  language="tsx"
+  code={`import { Textarea } from 'lightui/textarea'
+
+<Textarea placeholder="..." />`}
+/>
+
+## Usage
+
+<ExampleFrame client:load source={DefaultSrc} filename="textarea/default.tsx">
+  <Default client:load />
+</ExampleFrame>
+
+## API
+
+Accepts every native `<textarea>` attribute, plus:
+
+<PropsTable rows={[
+  { name: 'size', type: '"sm" | "md" | "lg"', default: '"md"', description: 'Minimum height: 64 / 80 / 192 px.' },
+  { name: 'isInvalid', type: 'boolean', default: 'false', description: 'Switches border + text to the error palette.' },
+  { name: 'isDisabled', type: 'boolean', default: 'false', description: 'Disables interactivity, dims to 50 %.' },
+]} />
